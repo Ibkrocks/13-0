@@ -1,0 +1,138 @@
+import { describe, it, expect, beforeEach } from 'vitest'
+import { useGameStore } from '@/store/gameStore'
+import type { ClubSeason, Player } from '@/types/game'
+
+function mkPlayer(id: string, position: Player['position'], rating = 85): Player {
+  return { id, name: id, nationality: 'XX', position, rating, cl_appearances: 5, rating_source: 'estimated' }
+}
+
+const testClub: ClubSeason = {
+  club: 'Test FC',
+  country: 'Testland',
+  season: '2020-21',
+  players: [
+    mkPlayer('t-gk', 'GK'),
+    mkPlayer('t-cb', 'CB'),
+    mkPlayer('t-st', 'ST'),
+    mkPlayer('t-cm', 'CM'),
+  ],
+}
+
+beforeEach(() => {
+  useGameStore.getState().resetGame()
+})
+
+describe('difficulty and respins', () => {
+  it('defaults to normal', () => {
+    expect(useGameStore.getState().difficulty).toBe('normal')
+  })
+
+  it('locks in the respin budget when formation is selected', () => {
+    useGameStore.getState().setDifficulty('hard')
+    useGameStore.getState().selectFormation('4-3-3')
+    expect(useGameStore.getState().respinsLeft).toBe(0)
+
+    useGameStore.getState().resetGame()
+    useGameStore.getState().setDifficulty('easy')
+    useGameStore.getState().selectFormation('4-3-3')
+    expect(useGameStore.getState().respinsLeft).toBe(Infinity)
+  })
+
+  it('spendRespin decrements a finite budget and clears the spin', () => {
+    useGameStore.getState().setDifficulty('normal')
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().spendRespin()
+    expect(useGameStore.getState().respinsLeft).toBe(2)
+    expect(useGameStore.getState().currentSpin).toBeNull()
+  })
+
+  it('spendRespin does nothing when the budget is 0', () => {
+    useGameStore.getState().setDifficulty('hard')
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().spendRespin()
+    expect(useGameStore.getState().respinsLeft).toBe(0)
+    expect(useGameStore.getState().currentSpin).not.toBeNull()
+  })
+
+  it('clearSpin clears without touching the budget', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().clearSpin()
+    expect(useGameStore.getState().respinsLeft).toBe(3)
+    expect(useGameStore.getState().currentSpin).toBeNull()
+  })
+})
+
+describe('draftPlayerToSlot', () => {
+  it('places an eligible player into the chosen empty slot', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    const gkSlot = useGameStore.getState().draftSlots.find((s) => s.position === 'GK')!
+    useGameStore.getState().draftPlayerToSlot('t-gk', gkSlot.slotId)
+
+    const slot = useGameStore.getState().draftSlots.find((s) => s.slotId === gkSlot.slotId)!
+    expect(slot.player?.id).toBe('t-gk')
+    expect(useGameStore.getState().currentSpin).toBeNull()
+  })
+
+  it('rejects an ineligible placement (ST into CB slot)', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    const cbSlot = useGameStore.getState().draftSlots.find((s) => s.position === 'CB')!
+    useGameStore.getState().draftPlayerToSlot('t-st', cbSlot.slotId)
+
+    const slot = useGameStore.getState().draftSlots.find((s) => s.slotId === cbSlot.slotId)!
+    expect(slot.player).toBeNull()
+    // spin is NOT consumed by a rejected placement
+    expect(useGameStore.getState().currentSpin).not.toBeNull()
+  })
+
+  it('rejects placement into an occupied slot', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    useGameStore.getState().setCurrentSpin(testClub)
+    const gkSlot = useGameStore.getState().draftSlots.find((s) => s.position === 'GK')!
+    useGameStore.getState().draftPlayerToSlot('t-gk', gkSlot.slotId)
+
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().draftPlayerToSlot('t-gk', gkSlot.slotId)
+    // still the first placement, second was a no-op (also a duplicate player)
+    const filled = useGameStore.getState().draftSlots.filter((s) => s.player !== null)
+    expect(filled).toHaveLength(1)
+  })
+
+  it('advances to reordering when the 11th slot fills', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    const slots = useGameStore.getState().draftSlots
+    // fill all slots with matching-position players via separate spins
+    for (const slot of slots) {
+      const club: ClubSeason = {
+        ...testClub,
+        players: [mkPlayer(`fill-${slot.slotId}`, slot.position)],
+      }
+      useGameStore.getState().setCurrentSpin(club)
+      useGameStore.getState().draftPlayerToSlot(`fill-${slot.slotId}`, slot.slotId)
+    }
+    expect(useGameStore.getState().phase).toBe('reordering')
+  })
+})
+
+describe('swapPositions eligibility guard', () => {
+  it('blocks swaps that would put a player in a position he cannot play', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    const slots = useGameStore.getState().draftSlots
+    const gkSlot = slots.find((s) => s.position === 'GK')!
+    const stSlot = slots.find((s) => s.position === 'ST')!
+
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().draftPlayerToSlot('t-gk', gkSlot.slotId)
+    useGameStore.getState().setCurrentSpin(testClub)
+    useGameStore.getState().draftPlayerToSlot('t-st', stSlot.slotId)
+
+    useGameStore.getState().swapPositions(gkSlot.slotId, stSlot.slotId)
+    const after = useGameStore.getState().draftSlots
+    expect(after.find((s) => s.slotId === gkSlot.slotId)!.player?.id).toBe('t-gk')
+    expect(after.find((s) => s.slotId === stSlot.slotId)!.player?.id).toBe('t-st')
+  })
+})

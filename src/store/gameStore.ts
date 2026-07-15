@@ -1,30 +1,43 @@
 import { create } from 'zustand'
 import type {
   GamePhase,
+  Difficulty,
   FormationName,
   FormationDefinition,
   DraftSlot,
   ClubSeason,
-  MatchResult,
   SimulationResult,
 } from '@/types/game'
 import { getFormation } from '@/data/formations'
+import { isEligibleFor } from '@/lib/eligibility'
+
+const RESPIN_BUDGET: Record<Difficulty, number> = {
+  easy: Infinity,
+  normal: 3,
+  hard: 0,
+}
 
 type GameStore = {
   // ── Phase ──────────────────────────────────────────────────────────────────
   phase: GamePhase
   setPhase: (phase: GamePhase) => void
 
+  // ── Difficulty ─────────────────────────────────────────────────────────────
+  difficulty: Difficulty
+  setDifficulty: (d: Difficulty) => void
+  respinsLeft: number
+  spendRespin: () => void
+  clearSpin: () => void
+
   // ── Formation ──────────────────────────────────────────────────────────────
   selectedFormation: FormationDefinition | null
   selectFormation: (name: FormationName) => void
 
   // ── Draft ──────────────────────────────────────────────────────────────────
-  draftSlots: DraftSlot[]           // the 11 slots, filled as drafting progresses
-  currentSlotIndex: number          // which slot we're filling right now
-  currentSpin: ClubSeason | null    // result of the latest spin
+  draftSlots: DraftSlot[]
+  currentSpin: ClubSeason | null
   setCurrentSpin: (cs: ClubSeason) => void
-  draftPlayer: (playerId: string) => void
+  draftPlayerToSlot: (playerId: string, slotId: string) => void
   isDraftComplete: () => boolean
 
   // ── Position swap (reordering phase) ──────────────────────────────────────
@@ -43,6 +56,22 @@ export const useGameStore = create<GameStore>((set, get) => ({
   phase: 'formation',
   setPhase: (phase) => set({ phase }),
 
+  // ── Difficulty ─────────────────────────────────────────────────────────────
+  difficulty: 'normal',
+  setDifficulty: (d) => set({ difficulty: d }),
+  respinsLeft: RESPIN_BUDGET.normal,
+
+  spendRespin: () => {
+    const { respinsLeft } = get()
+    if (respinsLeft <= 0) return
+    set({
+      respinsLeft: Number.isFinite(respinsLeft) ? respinsLeft - 1 : respinsLeft,
+      currentSpin: null,
+    })
+  },
+
+  clearSpin: () => set({ currentSpin: null }),
+
   // ── Formation ──────────────────────────────────────────────────────────────
   selectedFormation: null,
   selectFormation: (name) => {
@@ -59,37 +88,37 @@ export const useGameStore = create<GameStore>((set, get) => ({
     set({
       selectedFormation: formation,
       draftSlots,
-      currentSlotIndex: 0,
+      respinsLeft: RESPIN_BUDGET[get().difficulty],
       phase: 'drafting',
     })
   },
 
   // ── Draft ──────────────────────────────────────────────────────────────────
   draftSlots: [],
-  currentSlotIndex: 0,
   currentSpin: null,
 
   setCurrentSpin: (cs) => set({ currentSpin: cs }),
 
-  draftPlayer: (playerId) => {
-    const { currentSpin, draftSlots, currentSlotIndex } = get()
+  draftPlayerToSlot: (playerId, slotId) => {
+    const { currentSpin, draftSlots } = get()
     if (!currentSpin) return
 
     const player = currentSpin.players.find((p) => p.id === playerId)
     if (!player) return
 
-    const updatedSlots = draftSlots.map((slot, i) =>
-      i === currentSlotIndex
-        ? { ...slot, player, clubSeason: currentSpin }
-        : slot
-    )
+    const idx = draftSlots.findIndex((s) => s.slotId === slotId)
+    if (idx === -1) return
+    if (draftSlots[idx].player !== null) return
+    if (!isEligibleFor(player, draftSlots[idx].position)) return
+    if (draftSlots.some((s) => s.player?.id === playerId)) return
 
-    const nextIndex = currentSlotIndex + 1
-    const isDone = nextIndex >= updatedSlots.length
+    const updatedSlots = draftSlots.map((slot, i) =>
+      i === idx ? { ...slot, player, clubSeason: currentSpin } : slot
+    )
+    const isDone = updatedSlots.every((s) => s.player !== null)
 
     set({
       draftSlots: updatedSlots,
-      currentSlotIndex: nextIndex,
       currentSpin: null,
       phase: isDone ? 'reordering' : 'drafting',
     })
@@ -107,11 +136,15 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const idxB = draftSlots.findIndex((s) => s.slotId === slotIdB)
     if (idxA === -1 || idxB === -1) return
 
+    const a = draftSlots[idxA]
+    const b = draftSlots[idxB]
+    // Both players (when present) must be able to play the other slot
+    if (a.player && !isEligibleFor(a.player, b.position)) return
+    if (b.player && !isEligibleFor(b.player, a.position)) return
+
     const updated = [...draftSlots]
-    const playerA = updated[idxA].player
-    const csA = updated[idxA].clubSeason
-    updated[idxA] = { ...updated[idxA], player: updated[idxB].player, clubSeason: updated[idxB].clubSeason }
-    updated[idxB] = { ...updated[idxB], player: playerA, clubSeason: csA }
+    updated[idxA] = { ...a, player: b.player, clubSeason: b.clubSeason }
+    updated[idxB] = { ...b, player: a.player, clubSeason: a.clubSeason }
 
     set({ draftSlots: updated })
   },
@@ -124,9 +157,10 @@ export const useGameStore = create<GameStore>((set, get) => ({
   resetGame: () =>
     set({
       phase: 'formation',
+      difficulty: 'normal',
+      respinsLeft: RESPIN_BUDGET.normal,
       selectedFormation: null,
       draftSlots: [],
-      currentSlotIndex: 0,
       currentSpin: null,
       simulationResult: null,
     }),
