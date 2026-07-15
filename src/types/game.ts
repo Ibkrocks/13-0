@@ -1,0 +1,111 @@
+// ─── Data types (matches players.json shape) ───────────────────────────────
+
+export type RatingSource = 'fifaindex' | 'fm_db' | 'estimated'
+
+export type Position =
+  | 'GK'
+  | 'CB' | 'LB' | 'RB'
+  | 'CDM' | 'CM' | 'CAM' | 'LM' | 'RM'
+  | 'LW' | 'RW' | 'ST'
+
+export type Player = {
+  id: string
+  name: string
+  nationality: string
+  position: Position
+  rating: number
+  cl_appearances: number
+  rating_source: RatingSource
+}
+
+export type ClubSeason = {
+  club: string
+  country: string
+  season: string
+  players: Player[]
+}
+
+// ─── Formation types ────────────────────────────────────────────────────────
+
+export type FormationName =
+  | '4-3-3'
+  | '4-2-3-1'
+  | '4-1-2-1-2'
+  | '3-4-3'
+  | '3-5-2'
+  | '4-5-1'
+
+// A slot is one position on the pitch that needs to be filled by drafting
+export type PositionSlot = {
+  id: string           // unique, e.g. "cb1", "cb2", "st"
+  position: Position   // the position type required
+  x: number           // % from left (0–100) for pitch rendering
+  y: number           // % from top (0–100) for pitch rendering
+}
+
+export type FormationDefinition = {
+  name: FormationName
+  slots: PositionSlot[]
+}
+
+// ─── Game state types ───────────────────────────────────────────────────────
+
+export type DraftSlot = {
+  slotId: string
+  position: Position
+  player: Player | null
+  clubSeason: ClubSeason | null   // which club-season this player came from
+}
+
+export type GamePhase =
+  | 'formation'    // picking a formation
+  | 'drafting'     // spinning + picking players
+  | 'reordering'   // swapping positions before simulating
+  | 'simulating'   // running the 13 games
+  | 'results'      // showing the final outcome
+
+export type MatchStage =
+  | 'group_1' | 'group_2' | 'group_3'
+  | 'group_4' | 'group_5' | 'group_6'
+  | 'r16_leg1' | 'r16_leg2'
+  | 'qf_leg1' | 'qf_leg2'
+  | 'sf_leg1' | 'sf_leg2'
+  | 'final'
+
+export type MatchResult = {
+  stage: MatchStage
+  opponent: string            // club name
+  opponentRating: number      // average rating 0–99
+  yourGoals: number
+  opponentGoals: number
+  extraTime: boolean
+  penalties: boolean
+  penaltyWin: boolean | null  // null if no penalties
+  aggregateOut: boolean       // knocked out on aggregate in 2-leg ties
+}
+
+// ─── Simulation types ────────────────────────────────────────────────────────
+
+export type TeamStrength = {
+  overall: number    // weighted composite
+  attack: number     // avg rating of ATT players
+  defense: number    // weighted avg of GK + DEF
+  midfield: number   // avg rating of MID players
+}
+
+export type SimulationOutcome = 'champion' | 'eliminated' | 'group_exit'
+
+export type SimulationResult = {
+  teamStrength: TeamStrength
+  matches: MatchResult[]
+  outcome: SimulationOutcome
+  exitStage?: MatchStage        // which stage they went out at (if eliminated)
+  is13and0: boolean             // true only if every match won in 90 min, no ET/pens
+  finalRecord: {
+    wins: number
+    draws: number
+    losses: number
+    goalsFor: number
+    goalsAgainst: number
+  }
+}

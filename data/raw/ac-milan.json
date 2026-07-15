@@ -1,0 +1,123 @@
+[
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2009-10",
+    "players": [
+      { "id": "ac-milan-2009-10-dida", "name": "Dida", "nationality": "Brazil", "position": "GK", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-abbiati", "name": "Christian Abbiati", "nationality": "Italy", "position": "GK", "rating": 73, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-nesta", "name": "Alessandro Nesta", "nationality": "Italy", "position": "CB", "rating": 84, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-thiago-silva", "name": "Thiago Silva", "nationality": "Brazil", "position": "CB", "rating": 79, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-zambrotta", "name": "Gianluca Zambrotta", "nationality": "Italy", "position": "RB", "rating": 79, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-jankulovski", "name": "Marek Jankulovski", "nationality": "Czech Republic", "position": "LB", "rating": 77, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-bonera", "name": "Daniele Bonera", "nationality": "Italy", "position": "CB", "rating": 74, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-favalli", "name": "Giuseppe Favalli", "nationality": "Italy", "position": "LB", "rating": 72, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-pirlo", "name": "Andrea Pirlo", "nationality": "Italy", "position": "CM", "rating": 85, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-seedorf", "name": "Clarence Seedorf", "nationality": "Netherlands", "position": "CM", "rating": 81, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-ambrosini", "name": "Massimo Ambrosini", "nationality": "Italy", "position": "CDM", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-beckham", "name": "David Beckham", "nationality": "England", "position": "RM", "rating": 82, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-flamini", "name": "Mathieu Flamini", "nationality": "France", "position": "CDM", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-ronaldinho", "name": "Ronaldinho", "nationality": "Brazil", "position": "CAM", "rating": 84, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-pato", "name": "Alexandre Pato", "nationality": "Brazil", "position": "ST", "rating": 84, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-borriello", "name": "Marco Borriello", "nationality": "Italy", "position": "ST", "rating": 77, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-inzaghi", "name": "Filippo Inzaghi", "nationality": "Italy", "position": "ST", "rating": 75, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2009-10-huntelaar", "name": "Klaas-Jan Huntelaar", "nationality": "Netherlands", "position": "ST", "rating": 83, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2010-11",
+    "players": [
+      { "id": "ac-milan-2010-11-abbiati", "name": "Christian Abbiati", "nationality": "Italy", "position": "GK", "rating": 75, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-nesta", "name": "Alessandro Nesta", "nationality": "Italy", "position": "CB", "rating": 84, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-thiago-silva", "name": "Thiago Silva", "nationality": "Brazil", "position": "CB", "rating": 83, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-zambrotta", "name": "Gianluca Zambrotta", "nationality": "Italy", "position": "RB", "rating": 77, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-abate", "name": "Ignazio Abate", "nationality": "Italy", "position": "RB", "rating": 76, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-jankulovski", "name": "Marek Jankulovski", "nationality": "Czech Republic", "position": "LB", "rating": 75, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-bonera", "name": "Daniele Bonera", "nationality": "Italy", "position": "CB", "rating": 74, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-pirlo", "name": "Andrea Pirlo", "nationality": "Italy", "position": "CM", "rating": 82, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-seedorf", "name": "Clarence Seedorf", "nationality": "Netherlands", "position": "CM", "rating": 80, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-ambrosini", "name": "Massimo Ambrosini", "nationality": "Italy", "position": "CDM", "rating": 77, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-gattuso", "name": "Gennaro Gattuso", "nationality": "Italy", "position": "CDM", "rating": 78, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-flamini", "name": "Mathieu Flamini", "nationality": "France", "position": "CDM", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-ronaldinho", "name": "Ronaldinho", "nationality": "Brazil", "position": "CAM", "rating": 82, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-ibrahimovic", "name": "Zlatan Ibrahimovic", "nationality": "Sweden", "position": "ST", "rating": 85, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-robinho", "name": "Robinho", "nationality": "Brazil", "position": "LW", "rating": 82, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-pato", "name": "Alexandre Pato", "nationality": "Brazil", "position": "ST", "rating": 83, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2010-11-inzaghi", "name": "Filippo Inzaghi", "nationality": "Italy", "position": "ST", "rating": 73, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2011-12",
+    "players": [
+      { "id": "ac-milan-2011-12-abbiati", "name": "Christian Abbiati", "nationality": "Italy", "position": "GK", "rating": 77, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-nesta", "name": "Alessandro Nesta", "nationality": "Italy", "position": "CB", "rating": 84, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-thiago-silva", "name": "Thiago Silva", "nationality": "Brazil", "position": "CB", "rating": 87, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-mexes", "name": "Philippe Mexes", "nationality": "France", "position": "CB", "rating": 80, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-abate", "name": "Ignazio Abate", "nationality": "Italy", "position": "RB", "rating": 78, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-antonini", "name": "Luca Antonini", "nationality": "Italy", "position": "LB", "rating": 73, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-bonera", "name": "Daniele Bonera", "nationality": "Italy", "position": "CB", "rating": 74, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-seedorf", "name": "Clarence Seedorf", "nationality": "Netherlands", "position": "CM", "rating": 80, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-ambrosini", "name": "Massimo Ambrosini", "nationality": "Italy", "position": "CDM", "rating": 77, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-nocerino", "name": "Antonio Nocerino", "nationality": "Italy", "position": "CM", "rating": 75, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-van-bommel", "name": "Mark van Bommel", "nationality": "Netherlands", "position": "CM", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-aquilani", "name": "Alberto Aquilani", "nationality": "Italy", "position": "CM", "rating": 79, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-boateng-kp", "name": "Kevin-Prince Boateng", "nationality": "Ghana", "position": "CAM", "rating": 78, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-ibrahimovic", "name": "Zlatan Ibrahimovic", "nationality": "Sweden", "position": "ST", "rating": 88, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-robinho", "name": "Robinho", "nationality": "Brazil", "position": "LW", "rating": 81, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-pato", "name": "Alexandre Pato", "nationality": "Brazil", "position": "ST", "rating": 83, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2011-12-cassano", "name": "Antonio Cassano", "nationality": "Italy", "position": "ST", "rating": 82, "cl_appearances": 5, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2012-13",
+    "players": [
+      { "id": "ac-milan-2012-13-abbiati", "name": "Christian Abbiati", "nationality": "Italy", "position": "GK", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-amelia", "name": "Marco Amelia", "nationality": "Italy", "position": "GK", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-mexes", "name": "Philippe Mexes", "nationality": "France", "position": "CB", "rating": 80, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-zapata", "name": "Cristian Zapata", "nationality": "Colombia", "position": "CB", "rating": 78, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-de-sciglio", "name": "Mattia De Sciglio", "nationality": "Italy", "position": "RB", "rating": 73, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-abate", "name": "Ignazio Abate", "nationality": "Italy", "position": "RB", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-constant", "name": "Kevin Constant", "nationality": "Guinea", "position": "LB", "rating": 73, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-bonera", "name": "Daniele Bonera", "nationality": "Italy", "position": "CB", "rating": 73, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-montolivo", "name": "Riccardo Montolivo", "nationality": "Italy", "position": "CM", "rating": 81, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-ambrosini", "name": "Massimo Ambrosini", "nationality": "Italy", "position": "CDM", "rating": 76, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-nocerino", "name": "Antonio Nocerino", "nationality": "Italy", "position": "CM", "rating": 78, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-flamini", "name": "Mathieu Flamini", "nationality": "France", "position": "CDM", "rating": 75, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-boateng-kp", "name": "Kevin-Prince Boateng", "nationality": "Ghana", "position": "CAM", "rating": 80, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-el-shaarawy", "name": "Stephan El Shaarawy", "nationality": "Italy", "position": "LW", "rating": 82, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-robinho", "name": "Robinho", "nationality": "Brazil", "position": "LW", "rating": 80, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-pazzini", "name": "Giampaolo Pazzini", "nationality": "Italy", "position": "ST", "rating": 79, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2012-13-niang", "name": "M'Baye Niang", "nationality": "France", "position": "ST", "rating": 70, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2013-14",
+    "players": [
+      { "id": "ac-milan-2013-14-abbiati", "name": "Christian Abbiati", "nationality": "Italy", "position": "GK", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-mexes", "name": "Philippe Mexes", "nationality": "France", "position": "CB", "rating": 79, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-zapata", "name": "Cristian Zapata", "nationality": "Colombia", "position": "CB", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-de-sciglio", "name": "Mattia De Sciglio", "nationality": "Italy", "position": "RB", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-abate", "name": "Ignazio Abate", "nationality": "Italy", "position": "RB", "rating": 79, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-constant", "name": "Kevin Constant", "nationality": "Guinea", "position": "LB", "rating": 73, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-bonera", "name": "Daniele Bonera", "nationality": "Italy", "position": "CB", "rating": 72, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-emanuelson", "name": "Urby Emanuelson", "nationality": "Netherlands", "position": "LB", "rating": 73, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-montolivo", "name": "Riccardo Montolivo", "nationality": "Italy", "position": "CM", "rating": 82, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-de-jong", "name": "Nigel de Jong", "nationality": "Netherlands", "position": "CDM", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-poli", "name": "Andrea Poli", "nationality": "Italy", "position": "CM", "rating": 75, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-kaka-return", "name": "Kaka", "nationality": "Brazil", "position": "CAM", "rating": 81, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-honda", "name": "Keisuke Honda", "nationality": "Japan", "position": "CAM", "rating": 79, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-balotelli", "name": "Mario Balotelli", "nationality": "Italy", "position": "ST", "rating": 83, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-el-shaarawy", "name": "Stephan El Shaarawy", "nationality": "Italy", "position": "LW", "rating": 80, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-robinho", "name": "Robinho", "nationality": "Brazil", "position": "LW", "rating": 79, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ac-milan-2013-14-pazzini", "name": "Giampaolo Pazzini", "nationality": "Italy", "position": "ST", "rating": 78, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2009-10",
+    "players": [
+      { "id": "juventus-2009-10-buffon", "name": "Gianluigi Buffon", "nationality": "Italy", "position": "GK", "rating": 88, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-chiellini", "name": "Giorgio Chiellini", "nationality": "Italy", "position": "CB", "rating": 82, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-cannavaro", "name": "Fabio Cannavaro", "nationality": "Italy", "position": "CB", "rating": 80, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-legrottaglie", "name": "Nicola Legrottaglie", "nationality": "Italy", "position": "CB", "rating": 76, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-grosso", "name": "Fabio Grosso", "nationality": "Italy", "position": "LB", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-zebina", "name": "Jonathan Zebina", "nationality": "France", "position": "RB", "rating": 73, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-grygera", "name": "Zdenek Grygera", "nationality": "Czech Republic", "position": "RB", "rating": 74, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-camoranesi", "name": "Mauro Camoranesi", "nationality": "Italy", "position": "RM", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-sissoko", "name": "Mohamed Sissoko", "nationality": "Mali", "position": "CDM", "rating": 77, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-marchisio", "name": "Claudio Marchisio", "nationality": "Italy", "position": "CM", "rating": 76, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-poulsen", "name": "Christian Poulsen", "nationality": "Denmark", "position": "CDM", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-felipe-melo", "name": "Felipe Melo", "nationality": "Brazil", "position": "CM", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-diego", "name": "Diego", "nationality": "Brazil", "position": "CAM", "rating": 83, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-del-piero", "name": "Alessandro Del Piero", "nationality": "Italy", "position": "ST", "rating": 82, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-trezeguet", "name": "David Trezeguet", "nationality": "France", "position": "ST", "rating": 80, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-iaquinta", "name": "Vincenzo Iaquinta", "nationality": "Italy", "position": "ST", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2009-10-amauri", "name": "Amauri", "nationality": "Italy", "position": "ST", "rating": 78, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2012-13",
+    "players": [
+      { "id": "juventus-2012-13-buffon", "name": "Gianluigi Buffon", "nationality": "Italy", "position": "GK", "rating": 86, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-chiellini", "name": "Giorgio Chiellini", "nationality": "Italy", "position": "CB", "rating": 85, "cl_appearances": 9, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-barzagli", "name": "Andrea Barzagli", "nationality": "Italy", "position": "CB", "rating": 84, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-bonucci", "name": "Leonardo Bonucci", "nationality": "Italy", "position": "CB", "rating": 82, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-lichtsteiner", "name": "Stephan Lichtsteiner", "nationality": "Switzerland", "position": "RB", "rating": 80, "cl_appearances": 9, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-asamoah", "name": "Kwadwo Asamoah", "nationality": "Ghana", "position": "LB", "rating": 78, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-caceres", "name": "Martin Caceres", "nationality": "Uruguay", "position": "CB", "rating": 79, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-pirlo", "name": "Andrea Pirlo", "nationality": "Italy", "position": "CM", "rating": 87, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-vidal", "name": "Arturo Vidal", "nationality": "Chile", "position": "CM", "rating": 84, "cl_appearances": 10, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-marchisio", "name": "Claudio Marchisio", "nationality": "Italy", "position": "CM", "rating": 82, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-pogba", "name": "Paul Pogba", "nationality": "France", "position": "CM", "rating": 76, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-vucinic", "name": "Mirko Vucinic", "nationality": "Montenegro", "position": "ST", "rating": 81, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-matri", "name": "Alessandro Matri", "nationality": "Italy", "position": "ST", "rating": 78, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-quagliarella", "name": "Fabio Quagliarella", "nationality": "Italy", "position": "ST", "rating": 79, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "juventus-2012-13-giovinco", "name": "Sebastian Giovinco", "nationality": "Italy", "position": "CAM", "rating": 79, "cl_appearances": 5, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2013-14",
+    "players": [
+      { "id": "juventus-2013-14-buffon", "name": "Gianluigi Buffon", "nationality": "Italy", "position": "GK", "rating": 86, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-chiellini", "name": "Giorgio Chiellini", "nationality": "Italy", "position": "CB", "rating": 85, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-barzagli", "name": "Andrea Barzagli", "nationality": "Italy", "position": "CB", "rating": 84, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-bonucci", "name": "Leonardo Bonucci", "nationality": "Italy", "position": "CB", "rating": 83, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-lichtsteiner", "name": "Stephan Lichtsteiner", "nationality": "Switzerland", "position": "RB", "rating": 81, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-asamoah", "name": "Kwadwo Asamoah", "nationality": "Ghana", "position": "LB", "rating": 78, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-caceres", "name": "Martin Caceres", "nationality": "Uruguay", "position": "CB", "rating": 79, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-pirlo", "name": "Andrea Pirlo", "nationality": "Italy", "position": "CM", "rating": 84, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-vidal", "name": "Arturo Vidal", "nationality": "Chile", "position": "CM", "rating": 85, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-marchisio", "name": "Claudio Marchisio", "nationality": "Italy", "position": "CM", "rating": 82, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-pogba", "name": "Paul Pogba", "nationality": "France", "position": "CM", "rating": 80, "cl_appearances": 7, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-tevez", "name": "Carlos Tevez", "nationality": "Argentina", "position": "ST", "rating": 86, "cl_appearances": 8, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-llorente", "name": "Fernando Llorente", "nationality": "Spain", "position": "ST", "rating": 82, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-vucinic", "name": "Mirko Vucinic", "nationality": "Montenegro", "position": "ST", "rating": 80, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "juventus-2013-14-giovinco", "name": "Sebastian Giovinco", "nationality": "Italy", "position": "CAM", "rating": 79, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  }
+]

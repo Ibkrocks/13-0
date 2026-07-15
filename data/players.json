@@ -1,0 +1,7175 @@
+[
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "ac-milan-2009-10-dida",
+        "name": "Dida",
+        "nationality": "Brazil",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-abbiati",
+        "name": "Christian Abbiati",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 73,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-nesta",
+        "name": "Alessandro Nesta",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-thiago-silva",
+        "name": "Thiago Silva",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-zambrotta",
+        "name": "Gianluca Zambrotta",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-jankulovski",
+        "name": "Marek Jankulovski",
+        "nationality": "Czech Republic",
+        "position": "LB",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-bonera",
+        "name": "Daniele Bonera",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-favalli",
+        "name": "Giuseppe Favalli",
+        "nationality": "Italy",
+        "position": "LB",
+        "rating": 72,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-pirlo",
+        "name": "Andrea Pirlo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-seedorf",
+        "name": "Clarence Seedorf",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-ambrosini",
+        "name": "Massimo Ambrosini",
+        "nationality": "Italy",
+        "position": "CDM",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-beckham",
+        "name": "David Beckham",
+        "nationality": "England",
+        "position": "RM",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-flamini",
+        "name": "Mathieu Flamini",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-ronaldinho",
+        "name": "Ronaldinho",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-pato",
+        "name": "Alexandre Pato",
+        "nationality": "Brazil",
+        "position": "ST",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-borriello",
+        "name": "Marco Borriello",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-inzaghi",
+        "name": "Filippo Inzaghi",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2009-10-huntelaar",
+        "name": "Klaas-Jan Huntelaar",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Arsenal",
+    "country": "England",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "arsenal-2009-10-almunia",
+        "name": "Manuel Almunia",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-vermaelen",
+        "name": "Thomas Vermaelen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-gallas",
+        "name": "William Gallas",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-sagna",
+        "name": "Bacary Sagna",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-clichy",
+        "name": "Gael Clichy",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-campbell",
+        "name": "Sol Campbell",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-silvestre",
+        "name": "Mikael Silvestre",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 75,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-fabregas",
+        "name": "Cesc Fabregas",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-song",
+        "name": "Alex Song",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-diaby",
+        "name": "Abou Diaby",
+        "nationality": "France",
+        "position": "CM",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-denilson",
+        "name": "Denilson",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-nasri",
+        "name": "Samir Nasri",
+        "nationality": "France",
+        "position": "CAM",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-rosicky",
+        "name": "Tomas Rosicky",
+        "nationality": "Czech Republic",
+        "position": "CAM",
+        "rating": 81,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-arshavin",
+        "name": "Andrey Arshavin",
+        "nationality": "Russia",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-van-persie",
+        "name": "Robin van Persie",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-walcott",
+        "name": "Theo Walcott",
+        "nationality": "England",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-bendtner",
+        "name": "Nicklas Bendtner",
+        "nationality": "Denmark",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2009-10-eboue",
+        "name": "Emmanuel Eboue",
+        "nationality": "Ivory Coast",
+        "position": "RB",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Barcelona",
+    "country": "Spain",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "barcelona-2009-10-valdes",
+        "name": "Victor Valdes",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-puyol",
+        "name": "Carles Puyol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 88,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-pique",
+        "name": "Gerard Pique",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-dani-alves",
+        "name": "Dani Alves",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-abidal",
+        "name": "Eric Abidal",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-maxwell",
+        "name": "Maxwell",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 77,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-milito",
+        "name": "Gabriel Milito",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-xavi",
+        "name": "Xavi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-iniesta",
+        "name": "Andres Iniesta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-busquets",
+        "name": "Sergio Busquets",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-toure-yaya",
+        "name": "Yaya Toure",
+        "nationality": "Ivory Coast",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-keita",
+        "name": "Seydou Keita",
+        "nationality": "Mali",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "position": "RW",
+        "rating": 90,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-ibrahimovic",
+        "name": "Zlatan Ibrahimovic",
+        "nationality": "Sweden",
+        "position": "ST",
+        "rating": 88,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-henry",
+        "name": "Thierry Henry",
+        "nationality": "France",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-pedro",
+        "name": "Pedro",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2009-10-bojan",
+        "name": "Bojan Krkic",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Bayern Munich",
+    "country": "Germany",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "bayern-2009-10-butt",
+        "name": "Hans-Jorg Butt",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 77,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-rensing",
+        "name": "Michael Rensing",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-lahm",
+        "name": "Philipp Lahm",
+        "nationality": "Germany",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-lucio",
+        "name": "Lucio",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-demichelis",
+        "name": "Martin Demichelis",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-van-buyten",
+        "name": "Daniel Van Buyten",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-badstuber",
+        "name": "Holger Badstuber",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-contento",
+        "name": "Diego Contento",
+        "nationality": "Germany",
+        "position": "LB",
+        "rating": 66,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-ribery",
+        "name": "Franck Ribery",
+        "nationality": "France",
+        "position": "LM",
+        "rating": 88,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-robben",
+        "name": "Arjen Robben",
+        "nationality": "Netherlands",
+        "position": "RW",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-schweinsteiger",
+        "name": "Bastian Schweinsteiger",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-van-bommel",
+        "name": "Mark van Bommel",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-altintop",
+        "name": "Hamit Altintop",
+        "nationality": "Turkey",
+        "position": "RM",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-mueller",
+        "name": "Thomas Mueller",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 71,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-pranjic",
+        "name": "Danijel Pranjic",
+        "nationality": "Croatia",
+        "position": "LM",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-ottl",
+        "name": "Andreas Ottl",
+        "nationality": "Germany",
+        "position": "CDM",
+        "rating": 71,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-olic",
+        "name": "Ivica Olic",
+        "nationality": "Croatia",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-klose",
+        "name": "Miroslav Klose",
+        "nationality": "Germany",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2009-10-gomez",
+        "name": "Mario Gomez",
+        "nationality": "Germany",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Chelsea",
+    "country": "England",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "chelsea-2009-10-cech",
+        "name": "Petr Cech",
+        "nationality": "Czech Republic",
+        "position": "GK",
+        "rating": 88,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-terry",
+        "name": "John Terry",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-alex",
+        "name": "Alex",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-ashley-cole",
+        "name": "Ashley Cole",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-ivanovic",
+        "name": "Branislav Ivanovic",
+        "nationality": "Serbia",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-carvalho",
+        "name": "Ricardo Carvalho",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-bosingwa",
+        "name": "Jose Bosingwa",
+        "nationality": "Portugal",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-zhirkov",
+        "name": "Yuri Zhirkov",
+        "nationality": "Russia",
+        "position": "LM",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-lampard",
+        "name": "Frank Lampard",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-ballack",
+        "name": "Michael Ballack",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 85,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-mikel",
+        "name": "John Obi Mikel",
+        "nationality": "Nigeria",
+        "position": "CDM",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-essien",
+        "name": "Michael Essien",
+        "nationality": "Ghana",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-deco",
+        "name": "Deco",
+        "nationality": "Portugal",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-drogba",
+        "name": "Didier Drogba",
+        "nationality": "Ivory Coast",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-anelka",
+        "name": "Nicolas Anelka",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-malouda",
+        "name": "Florent Malouda",
+        "nationality": "France",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2009-10-kalou",
+        "name": "Salomon Kalou",
+        "nationality": "Ivory Coast",
+        "position": "LW",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Inter Milan",
+    "country": "Italy",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "inter-2009-10-julio-cesar",
+        "name": "Julio Cesar",
+        "nationality": "Brazil",
+        "position": "GK",
+        "rating": 89,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-maicon",
+        "name": "Maicon",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-lucio",
+        "name": "Lucio",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-samuel",
+        "name": "Walter Samuel",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-chivu",
+        "name": "Cristian Chivu",
+        "nationality": "Romania",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-zanetti",
+        "name": "Javier Zanetti",
+        "nationality": "Argentina",
+        "position": "RB",
+        "rating": 84,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-cordoba",
+        "name": "Ivan Cordoba",
+        "nationality": "Colombia",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-materazzi",
+        "name": "Marco Materazzi",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-santon",
+        "name": "Davide Santon",
+        "nationality": "Italy",
+        "position": "LB",
+        "rating": 72,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-cambiasso",
+        "name": "Esteban Cambiasso",
+        "nationality": "Argentina",
+        "position": "CDM",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-sneijder",
+        "name": "Wesley Sneijder",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-stankovic",
+        "name": "Dejan Stankovic",
+        "nationality": "Serbia",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-thiago-motta",
+        "name": "Thiago Motta",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-muntari",
+        "name": "Sulley Muntari",
+        "nationality": "Ghana",
+        "position": "CM",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-etoo",
+        "name": "Samuel Eto'o",
+        "nationality": "Cameroon",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-milito",
+        "name": "Diego Milito",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-pandev",
+        "name": "Goran Pandev",
+        "nationality": "North Macedonia",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2009-10-balotelli",
+        "name": "Mario Balotelli",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "juventus-2009-10-buffon",
+        "name": "Gianluigi Buffon",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 88,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-chiellini",
+        "name": "Giorgio Chiellini",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-cannavaro",
+        "name": "Fabio Cannavaro",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-legrottaglie",
+        "name": "Nicola Legrottaglie",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-grosso",
+        "name": "Fabio Grosso",
+        "nationality": "Italy",
+        "position": "LB",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-zebina",
+        "name": "Jonathan Zebina",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 73,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-grygera",
+        "name": "Zdenek Grygera",
+        "nationality": "Czech Republic",
+        "position": "RB",
+        "rating": 74,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-camoranesi",
+        "name": "Mauro Camoranesi",
+        "nationality": "Italy",
+        "position": "RM",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-sissoko",
+        "name": "Mohamed Sissoko",
+        "nationality": "Mali",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-marchisio",
+        "name": "Claudio Marchisio",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-poulsen",
+        "name": "Christian Poulsen",
+        "nationality": "Denmark",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-felipe-melo",
+        "name": "Felipe Melo",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-diego",
+        "name": "Diego",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-del-piero",
+        "name": "Alessandro Del Piero",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-trezeguet",
+        "name": "David Trezeguet",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-iaquinta",
+        "name": "Vincenzo Iaquinta",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2009-10-amauri",
+        "name": "Amauri",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Manchester United",
+    "country": "England",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "man-utd-2009-10-van-der-sar",
+        "name": "Edwin van der Sar",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-foster",
+        "name": "Ben Foster",
+        "nationality": "England",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-vidic",
+        "name": "Nemanja Vidic",
+        "nationality": "Serbia",
+        "position": "CB",
+        "rating": 88,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-ferdinand",
+        "name": "Rio Ferdinand",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 86,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-evra",
+        "name": "Patrice Evra",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-o-shea",
+        "name": "John O'Shea",
+        "nationality": "Ireland",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-rafael",
+        "name": "Rafael",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-brown",
+        "name": "Wes Brown",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 77,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 87,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-giggs",
+        "name": "Ryan Giggs",
+        "nationality": "Wales",
+        "position": "LM",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-scholes",
+        "name": "Paul Scholes",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-carrick",
+        "name": "Michael Carrick",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-fletcher",
+        "name": "Darren Fletcher",
+        "nationality": "Scotland",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-nani",
+        "name": "Nani",
+        "nationality": "Portugal",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-valencia",
+        "name": "Antonio Valencia",
+        "nationality": "Ecuador",
+        "position": "RM",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-park",
+        "name": "Park Ji-Sung",
+        "nationality": "South Korea",
+        "position": "LM",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-berbatov",
+        "name": "Dimitar Berbatov",
+        "nationality": "Bulgaria",
+        "position": "ST",
+        "rating": 84,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2009-10-owen",
+        "name": "Michael Owen",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Spain",
+    "season": "2009-10",
+    "players": [
+      {
+        "id": "real-madrid-2009-10-casillas",
+        "name": "Iker Casillas",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 90,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-dudek",
+        "name": "Jerzy Dudek",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 74,
+        "cl_appearances": 1,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-sergio-ramos",
+        "name": "Sergio Ramos",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-pepe",
+        "name": "Pepe",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-albiol",
+        "name": "Raul Albiol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-arbeloa",
+        "name": "Alvaro Arbeloa",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-marcelo",
+        "name": "Marcelo",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-garay",
+        "name": "Ezequiel Garay",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-xabi-alonso",
+        "name": "Xabi Alonso",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-lass-diarra",
+        "name": "Lassana Diarra",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-guti",
+        "name": "Guti",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-van-der-vaart",
+        "name": "Rafael van der Vaart",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-kaka",
+        "name": "Kaka",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 88,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-gago",
+        "name": "Fernando Gago",
+        "nationality": "Argentina",
+        "position": "CM",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-granero",
+        "name": "Esteban Granero",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-diarra-m",
+        "name": "Mahamadou Diarra",
+        "nationality": "Mali",
+        "position": "CDM",
+        "rating": 79,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "position": "LW",
+        "rating": 89,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-higuain",
+        "name": "Gonzalo Higuain",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-benzema",
+        "name": "Karim Benzema",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2009-10-raul",
+        "name": "Raul",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "ac-milan-2010-11-abbiati",
+        "name": "Christian Abbiati",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 75,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-nesta",
+        "name": "Alessandro Nesta",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-thiago-silva",
+        "name": "Thiago Silva",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-zambrotta",
+        "name": "Gianluca Zambrotta",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-abate",
+        "name": "Ignazio Abate",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-jankulovski",
+        "name": "Marek Jankulovski",
+        "nationality": "Czech Republic",
+        "position": "LB",
+        "rating": 75,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-bonera",
+        "name": "Daniele Bonera",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-pirlo",
+        "name": "Andrea Pirlo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-seedorf",
+        "name": "Clarence Seedorf",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-ambrosini",
+        "name": "Massimo Ambrosini",
+        "nationality": "Italy",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-gattuso",
+        "name": "Gennaro Gattuso",
+        "nationality": "Italy",
+        "position": "CDM",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-flamini",
+        "name": "Mathieu Flamini",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-ronaldinho",
+        "name": "Ronaldinho",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-ibrahimovic",
+        "name": "Zlatan Ibrahimovic",
+        "nationality": "Sweden",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-robinho",
+        "name": "Robinho",
+        "nationality": "Brazil",
+        "position": "LW",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-pato",
+        "name": "Alexandre Pato",
+        "nationality": "Brazil",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2010-11-inzaghi",
+        "name": "Filippo Inzaghi",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 73,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "ajax-2010-11-stekelenburg",
+        "name": "Maarten Stekelenburg",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-vertonghen",
+        "name": "Jan Vertonghen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-alderweireld",
+        "name": "Toby Alderweireld",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 73,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-anita",
+        "name": "Vurnon Anita",
+        "nationality": "Netherlands",
+        "position": "RB",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-van-der-wiel",
+        "name": "Gregory van der Wiel",
+        "nationality": "Netherlands",
+        "position": "RB",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-blind",
+        "name": "Daley Blind",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 66,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-oleguer",
+        "name": "Oleguer",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 71,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-de-jong",
+        "name": "Siem de Jong",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 74,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-sulejmani",
+        "name": "Miralem Sulejmani",
+        "nationality": "Serbia",
+        "position": "LW",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-eriksen",
+        "name": "Christian Eriksen",
+        "nationality": "Denmark",
+        "position": "CAM",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-ebecilio",
+        "name": "Lorenzo Ebecilio",
+        "nationality": "Netherlands",
+        "position": "RM",
+        "rating": 64,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-enoh",
+        "name": "Eyong Enoh",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-el-hamdaoui",
+        "name": "Mounir El Hamdaoui",
+        "nationality": "Morocco",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-suarez",
+        "name": "Luis Suarez",
+        "nationality": "Uruguay",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2010-11-pantelic",
+        "name": "Marko Pantelic",
+        "nationality": "Serbia",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Arsenal",
+    "country": "England",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "arsenal-2010-11-szczesny",
+        "name": "Wojciech Szczesny",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 72,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-fabianski",
+        "name": "Lukasz Fabianski",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-vermaelen",
+        "name": "Thomas Vermaelen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-koscielny",
+        "name": "Laurent Koscielny",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-sagna",
+        "name": "Bacary Sagna",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-clichy",
+        "name": "Gael Clichy",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-djourou",
+        "name": "Johan Djourou",
+        "nationality": "Switzerland",
+        "position": "CB",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-fabregas",
+        "name": "Cesc Fabregas",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 86,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-song",
+        "name": "Alex Song",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-wilshere",
+        "name": "Jack Wilshere",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-nasri",
+        "name": "Samir Nasri",
+        "nationality": "France",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-arshavin",
+        "name": "Andrey Arshavin",
+        "nationality": "Russia",
+        "position": "LW",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-van-persie",
+        "name": "Robin van Persie",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-walcott",
+        "name": "Theo Walcott",
+        "nationality": "England",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-chamakh",
+        "name": "Marouane Chamakh",
+        "nationality": "Morocco",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2010-11-bendtner",
+        "name": "Nicklas Bendtner",
+        "nationality": "Denmark",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Barcelona",
+    "country": "Spain",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "barcelona-2010-11-valdes",
+        "name": "Victor Valdes",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-puyol",
+        "name": "Carles Puyol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-pique",
+        "name": "Gerard Pique",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-dani-alves",
+        "name": "Dani Alves",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-abidal",
+        "name": "Eric Abidal",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-adriano",
+        "name": "Adriano",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-mascherano",
+        "name": "Javier Mascherano",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-xavi",
+        "name": "Xavi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-iniesta",
+        "name": "Andres Iniesta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-busquets",
+        "name": "Sergio Busquets",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 82,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-keita",
+        "name": "Seydou Keita",
+        "nationality": "Mali",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "position": "RW",
+        "rating": 90,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-villa",
+        "name": "David Villa",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-pedro",
+        "name": "Pedro",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2010-11-afellay",
+        "name": "Ibrahim Afellay",
+        "nationality": "Netherlands",
+        "position": "LW",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Bayern Munich",
+    "country": "Germany",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "bayern-2010-11-butt",
+        "name": "Hans-Jorg Butt",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 76,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-kraft",
+        "name": "Thomas Kraft",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-lahm",
+        "name": "Philipp Lahm",
+        "nationality": "Germany",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-badstuber",
+        "name": "Holger Badstuber",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-van-buyten",
+        "name": "Daniel Van Buyten",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-contento",
+        "name": "Diego Contento",
+        "nationality": "Germany",
+        "position": "LB",
+        "rating": 70,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-boateng",
+        "name": "Jerome Boateng",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-ribery",
+        "name": "Franck Ribery",
+        "nationality": "France",
+        "position": "LM",
+        "rating": 86,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-robben",
+        "name": "Arjen Robben",
+        "nationality": "Netherlands",
+        "position": "RW",
+        "rating": 87,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-schweinsteiger",
+        "name": "Bastian Schweinsteiger",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-mueller",
+        "name": "Thomas Mueller",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-kroos",
+        "name": "Toni Kroos",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-pranjic",
+        "name": "Danijel Pranjic",
+        "nationality": "Croatia",
+        "position": "LM",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-gustavo",
+        "name": "Luiz Gustavo",
+        "nationality": "Brazil",
+        "position": "CDM",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-gomez",
+        "name": "Mario Gomez",
+        "nationality": "Germany",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2010-11-olic",
+        "name": "Ivica Olic",
+        "nationality": "Croatia",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Chelsea",
+    "country": "England",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "chelsea-2010-11-cech",
+        "name": "Petr Cech",
+        "nationality": "Czech Republic",
+        "position": "GK",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-terry",
+        "name": "John Terry",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 86,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-alex",
+        "name": "Alex",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-ashley-cole",
+        "name": "Ashley Cole",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-ivanovic",
+        "name": "Branislav Ivanovic",
+        "nationality": "Serbia",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-bosingwa",
+        "name": "Jose Bosingwa",
+        "nationality": "Portugal",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-lampard",
+        "name": "Frank Lampard",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-essien",
+        "name": "Michael Essien",
+        "nationality": "Ghana",
+        "position": "CM",
+        "rating": 83,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-mikel",
+        "name": "John Obi Mikel",
+        "nationality": "Nigeria",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-ramires",
+        "name": "Ramires",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-drogba",
+        "name": "Didier Drogba",
+        "nationality": "Ivory Coast",
+        "position": "ST",
+        "rating": 88,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-anelka",
+        "name": "Nicolas Anelka",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-malouda",
+        "name": "Florent Malouda",
+        "nationality": "France",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-kalou",
+        "name": "Salomon Kalou",
+        "nationality": "Ivory Coast",
+        "position": "LW",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2010-11-zhirkov",
+        "name": "Yuri Zhirkov",
+        "nationality": "Russia",
+        "position": "LM",
+        "rating": 77,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Inter Milan",
+    "country": "Italy",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "inter-2010-11-julio-cesar",
+        "name": "Julio Cesar",
+        "nationality": "Brazil",
+        "position": "GK",
+        "rating": 88,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-maicon",
+        "name": "Maicon",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-lucio",
+        "name": "Lucio",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-samuel",
+        "name": "Walter Samuel",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-chivu",
+        "name": "Cristian Chivu",
+        "nationality": "Romania",
+        "position": "LB",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-zanetti",
+        "name": "Javier Zanetti",
+        "nationality": "Argentina",
+        "position": "RB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-ranocchia",
+        "name": "Andrea Ranocchia",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 75,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-cambiasso",
+        "name": "Esteban Cambiasso",
+        "nationality": "Argentina",
+        "position": "CDM",
+        "rating": 84,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-sneijder",
+        "name": "Wesley Sneijder",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-stankovic",
+        "name": "Dejan Stankovic",
+        "nationality": "Serbia",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-thiago-motta",
+        "name": "Thiago Motta",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-muntari",
+        "name": "Sulley Muntari",
+        "nationality": "Ghana",
+        "position": "CM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-etoo",
+        "name": "Samuel Eto'o",
+        "nationality": "Cameroon",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-milito",
+        "name": "Diego Milito",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-pandev",
+        "name": "Goran Pandev",
+        "nationality": "North Macedonia",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2010-11-coutinho",
+        "name": "Philippe Coutinho",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 68,
+        "cl_appearances": 1,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Manchester United",
+    "country": "England",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "man-utd-2010-11-van-der-sar",
+        "name": "Edwin van der Sar",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-vidic",
+        "name": "Nemanja Vidic",
+        "nationality": "Serbia",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-ferdinand",
+        "name": "Rio Ferdinand",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-evra",
+        "name": "Patrice Evra",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-rafael",
+        "name": "Rafael",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 76,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-smalling",
+        "name": "Chris Smalling",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-o-shea",
+        "name": "John O'Shea",
+        "nationality": "Ireland",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 88,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-giggs",
+        "name": "Ryan Giggs",
+        "nationality": "Wales",
+        "position": "LM",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-carrick",
+        "name": "Michael Carrick",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-fletcher",
+        "name": "Darren Fletcher",
+        "nationality": "Scotland",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-nani",
+        "name": "Nani",
+        "nationality": "Portugal",
+        "position": "RW",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-valencia",
+        "name": "Antonio Valencia",
+        "nationality": "Ecuador",
+        "position": "RM",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-park",
+        "name": "Park Ji-Sung",
+        "nationality": "South Korea",
+        "position": "LM",
+        "rating": 78,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-scholes",
+        "name": "Paul Scholes",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-berbatov",
+        "name": "Dimitar Berbatov",
+        "nationality": "Bulgaria",
+        "position": "ST",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2010-11-hernandez",
+        "name": "Javier Hernandez",
+        "nationality": "Mexico",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Spain",
+    "season": "2010-11",
+    "players": [
+      {
+        "id": "real-madrid-2010-11-casillas",
+        "name": "Iker Casillas",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 89,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-adan",
+        "name": "Antonio Adan",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 68,
+        "cl_appearances": 1,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-sergio-ramos",
+        "name": "Sergio Ramos",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-pepe",
+        "name": "Pepe",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-carvalho",
+        "name": "Ricardo Carvalho",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-marcelo",
+        "name": "Marcelo",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 81,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-arbeloa",
+        "name": "Alvaro Arbeloa",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-albiol",
+        "name": "Raul Albiol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-xabi-alonso",
+        "name": "Xabi Alonso",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-khedira",
+        "name": "Sami Khedira",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-ozil",
+        "name": "Mesut Ozil",
+        "nationality": "Germany",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-di-maria",
+        "name": "Angel Di Maria",
+        "nationality": "Argentina",
+        "position": "RM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-lass-diarra",
+        "name": "Lassana Diarra",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 80,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-kaka",
+        "name": "Kaka",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 85,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-pedro-leon",
+        "name": "Pedro Leon",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 77,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "position": "LW",
+        "rating": 89,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-benzema",
+        "name": "Karim Benzema",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-higuain",
+        "name": "Gonzalo Higuain",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2010-11-adebayor",
+        "name": "Emmanuel Adebayor",
+        "nationality": "Togo",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "ac-milan-2011-12-abbiati",
+        "name": "Christian Abbiati",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 77,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-nesta",
+        "name": "Alessandro Nesta",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-thiago-silva",
+        "name": "Thiago Silva",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-mexes",
+        "name": "Philippe Mexes",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-abate",
+        "name": "Ignazio Abate",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-antonini",
+        "name": "Luca Antonini",
+        "nationality": "Italy",
+        "position": "LB",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-bonera",
+        "name": "Daniele Bonera",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-seedorf",
+        "name": "Clarence Seedorf",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-ambrosini",
+        "name": "Massimo Ambrosini",
+        "nationality": "Italy",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-nocerino",
+        "name": "Antonio Nocerino",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 75,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-van-bommel",
+        "name": "Mark van Bommel",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-aquilani",
+        "name": "Alberto Aquilani",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-boateng-kp",
+        "name": "Kevin-Prince Boateng",
+        "nationality": "Ghana",
+        "position": "CAM",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-ibrahimovic",
+        "name": "Zlatan Ibrahimovic",
+        "nationality": "Sweden",
+        "position": "ST",
+        "rating": 88,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-robinho",
+        "name": "Robinho",
+        "nationality": "Brazil",
+        "position": "LW",
+        "rating": 81,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-pato",
+        "name": "Alexandre Pato",
+        "nationality": "Brazil",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2011-12-cassano",
+        "name": "Antonio Cassano",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "ajax-2011-12-vermeer",
+        "name": "Kenneth Vermeer",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 73,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-vertonghen",
+        "name": "Jan Vertonghen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-alderweireld",
+        "name": "Toby Alderweireld",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 75,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-van-der-wiel",
+        "name": "Gregory van der Wiel",
+        "nationality": "Netherlands",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-anita",
+        "name": "Vurnon Anita",
+        "nationality": "Netherlands",
+        "position": "CDM",
+        "rating": 73,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-blind",
+        "name": "Daley Blind",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 68,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-de-jong",
+        "name": "Siem de Jong",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-eriksen",
+        "name": "Christian Eriksen",
+        "nationality": "Denmark",
+        "position": "CAM",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-sulejmani",
+        "name": "Miralem Sulejmani",
+        "nationality": "Serbia",
+        "position": "LW",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-enoh",
+        "name": "Eyong Enoh",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-de-jong-luuk",
+        "name": "Luuk de Jong",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 71,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-el-hamdaoui",
+        "name": "Mounir El Hamdaoui",
+        "nationality": "Morocco",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2011-12-boerrigter",
+        "name": "Derk Boerrigter",
+        "nationality": "Netherlands",
+        "position": "LW",
+        "rating": 70,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Arsenal",
+    "country": "England",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "arsenal-2011-12-szczesny",
+        "name": "Wojciech Szczesny",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-vermaelen",
+        "name": "Thomas Vermaelen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-koscielny",
+        "name": "Laurent Koscielny",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-mertesacker",
+        "name": "Per Mertesacker",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-sagna",
+        "name": "Bacary Sagna",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-gibbs",
+        "name": "Kieran Gibbs",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 74,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-santos",
+        "name": "Andre Santos",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 74,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-song",
+        "name": "Alex Song",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-arteta",
+        "name": "Mikel Arteta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-ramsey",
+        "name": "Aaron Ramsey",
+        "nationality": "Wales",
+        "position": "CM",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-rosicky",
+        "name": "Tomas Rosicky",
+        "nationality": "Czech Republic",
+        "position": "CAM",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-van-persie",
+        "name": "Robin van Persie",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-walcott",
+        "name": "Theo Walcott",
+        "nationality": "England",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-gervinho",
+        "name": "Gervinho",
+        "nationality": "Ivory Coast",
+        "position": "RW",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-oxlade-chamberlain",
+        "name": "Alex Oxlade-Chamberlain",
+        "nationality": "England",
+        "position": "RM",
+        "rating": 72,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2011-12-chamakh",
+        "name": "Marouane Chamakh",
+        "nationality": "Morocco",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Barcelona",
+    "country": "Spain",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "barcelona-2011-12-valdes",
+        "name": "Victor Valdes",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-puyol",
+        "name": "Carles Puyol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 86,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-pique",
+        "name": "Gerard Pique",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 88,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-dani-alves",
+        "name": "Dani Alves",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-abidal",
+        "name": "Eric Abidal",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 80,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-adriano",
+        "name": "Adriano",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-mascherano",
+        "name": "Javier Mascherano",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-xavi",
+        "name": "Xavi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 91,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-iniesta",
+        "name": "Andres Iniesta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 91,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-busquets",
+        "name": "Sergio Busquets",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 84,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-fabregas",
+        "name": "Cesc Fabregas",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 88,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-thiago",
+        "name": "Thiago Alcantara",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "position": "RW",
+        "rating": 94,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-sanchez",
+        "name": "Alexis Sanchez",
+        "nationality": "Chile",
+        "position": "RW",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-pedro",
+        "name": "Pedro",
+        "nationality": "Spain",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-villa",
+        "name": "David Villa",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 87,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2011-12-cuenca",
+        "name": "Isaac Cuenca",
+        "nationality": "Spain",
+        "position": "LW",
+        "rating": 72,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Bayern Munich",
+    "country": "Germany",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "bayern-2011-12-neuer",
+        "name": "Manuel Neuer",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 87,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-lahm",
+        "name": "Philipp Lahm",
+        "nationality": "Germany",
+        "position": "RB",
+        "rating": 87,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-boateng",
+        "name": "Jerome Boateng",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-badstuber",
+        "name": "Holger Badstuber",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-alaba",
+        "name": "David Alaba",
+        "nationality": "Austria",
+        "position": "LB",
+        "rating": 75,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-contento",
+        "name": "Diego Contento",
+        "nationality": "Germany",
+        "position": "LB",
+        "rating": 71,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-van-buyten",
+        "name": "Daniel Van Buyten",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-rafinha",
+        "name": "Rafinha",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-ribery",
+        "name": "Franck Ribery",
+        "nationality": "France",
+        "position": "LM",
+        "rating": 89,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-robben",
+        "name": "Arjen Robben",
+        "nationality": "Netherlands",
+        "position": "RW",
+        "rating": 89,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-schweinsteiger",
+        "name": "Bastian Schweinsteiger",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-kroos",
+        "name": "Toni Kroos",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-mueller",
+        "name": "Thomas Mueller",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 83,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-gustavo",
+        "name": "Luiz Gustavo",
+        "nationality": "Brazil",
+        "position": "CDM",
+        "rating": 78,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-tymoschuk",
+        "name": "Anatoliy Tymoschuk",
+        "nationality": "Ukraine",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-gomez",
+        "name": "Mario Gomez",
+        "nationality": "Germany",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2011-12-olic",
+        "name": "Ivica Olic",
+        "nationality": "Croatia",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Chelsea",
+    "country": "England",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "chelsea-2011-12-cech",
+        "name": "Petr Cech",
+        "nationality": "Czech Republic",
+        "position": "GK",
+        "rating": 87,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-terry",
+        "name": "John Terry",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-cahill",
+        "name": "Gary Cahill",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-luiz",
+        "name": "David Luiz",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-ashley-cole",
+        "name": "Ashley Cole",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 85,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-ivanovic",
+        "name": "Branislav Ivanovic",
+        "nationality": "Serbia",
+        "position": "RB",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-bosingwa",
+        "name": "Jose Bosingwa",
+        "nationality": "Portugal",
+        "position": "RB",
+        "rating": 77,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-lampard",
+        "name": "Frank Lampard",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-mikel",
+        "name": "John Obi Mikel",
+        "nationality": "Nigeria",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-ramires",
+        "name": "Ramires",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-mata",
+        "name": "Juan Mata",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-meireles",
+        "name": "Raul Meireles",
+        "nationality": "Portugal",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-drogba",
+        "name": "Didier Drogba",
+        "nationality": "Ivory Coast",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-torres",
+        "name": "Fernando Torres",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-sturridge",
+        "name": "Daniel Sturridge",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-kalou",
+        "name": "Salomon Kalou",
+        "nationality": "Ivory Coast",
+        "position": "LW",
+        "rating": 77,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2011-12-malouda",
+        "name": "Florent Malouda",
+        "nationality": "France",
+        "position": "LW",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Inter Milan",
+    "country": "Italy",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "inter-2011-12-julio-cesar",
+        "name": "Julio Cesar",
+        "nationality": "Brazil",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-maicon",
+        "name": "Maicon",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-lucio",
+        "name": "Lucio",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-samuel",
+        "name": "Walter Samuel",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-chivu",
+        "name": "Cristian Chivu",
+        "nationality": "Romania",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-zanetti",
+        "name": "Javier Zanetti",
+        "nationality": "Argentina",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-nagatomo",
+        "name": "Yuto Nagatomo",
+        "nationality": "Japan",
+        "position": "LB",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-ranocchia",
+        "name": "Andrea Ranocchia",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-cambiasso",
+        "name": "Esteban Cambiasso",
+        "nationality": "Argentina",
+        "position": "CDM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-sneijder",
+        "name": "Wesley Sneijder",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-stankovic",
+        "name": "Dejan Stankovic",
+        "nationality": "Serbia",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-obi",
+        "name": "Joel Obi",
+        "nationality": "Nigeria",
+        "position": "CM",
+        "rating": 70,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-pazzini",
+        "name": "Giampaolo Pazzini",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-milito",
+        "name": "Diego Milito",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-zarate",
+        "name": "Mauro Zarate",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "inter-2011-12-forlan",
+        "name": "Diego Forlan",
+        "nationality": "Uruguay",
+        "position": "ST",
+        "rating": 84,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Manchester United",
+    "country": "England",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "man-utd-2011-12-de-gea",
+        "name": "David de Gea",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-vidic",
+        "name": "Nemanja Vidic",
+        "nationality": "Serbia",
+        "position": "CB",
+        "rating": 89,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-ferdinand",
+        "name": "Rio Ferdinand",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-evra",
+        "name": "Patrice Evra",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-jones",
+        "name": "Phil Jones",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-smalling",
+        "name": "Chris Smalling",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-rafael",
+        "name": "Rafael",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 90,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-giggs",
+        "name": "Ryan Giggs",
+        "nationality": "Wales",
+        "position": "LM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-carrick",
+        "name": "Michael Carrick",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-nani",
+        "name": "Nani",
+        "nationality": "Portugal",
+        "position": "RW",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-valencia",
+        "name": "Antonio Valencia",
+        "nationality": "Ecuador",
+        "position": "RM",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-park",
+        "name": "Park Ji-Sung",
+        "nationality": "South Korea",
+        "position": "LM",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-young",
+        "name": "Ashley Young",
+        "nationality": "England",
+        "position": "LW",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-hernandez",
+        "name": "Javier Hernandez",
+        "nationality": "Mexico",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2011-12-welbeck",
+        "name": "Danny Welbeck",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Spain",
+    "season": "2011-12",
+    "players": [
+      {
+        "id": "real-madrid-2011-12-casillas",
+        "name": "Iker Casillas",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 89,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-sergio-ramos",
+        "name": "Sergio Ramos",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-pepe",
+        "name": "Pepe",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-marcelo",
+        "name": "Marcelo",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-arbeloa",
+        "name": "Alvaro Arbeloa",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-coentrao",
+        "name": "Fabio Coentrao",
+        "nationality": "Portugal",
+        "position": "LB",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-varane",
+        "name": "Raphael Varane",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 73,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-albiol",
+        "name": "Raul Albiol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 81,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-xabi-alonso",
+        "name": "Xabi Alonso",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-khedira",
+        "name": "Sami Khedira",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-ozil",
+        "name": "Mesut Ozil",
+        "nationality": "Germany",
+        "position": "CAM",
+        "rating": 86,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-di-maria",
+        "name": "Angel Di Maria",
+        "nationality": "Argentina",
+        "position": "RM",
+        "rating": 85,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-kaka",
+        "name": "Kaka",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-callejon",
+        "name": "Jose Callejon",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 75,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-sahin",
+        "name": "Nuri Sahin",
+        "nationality": "Turkey",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "position": "LW",
+        "rating": 92,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-benzema",
+        "name": "Karim Benzema",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2011-12-higuain",
+        "name": "Gonzalo Higuain",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "ac-milan-2012-13-abbiati",
+        "name": "Christian Abbiati",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-amelia",
+        "name": "Marco Amelia",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-mexes",
+        "name": "Philippe Mexes",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-zapata",
+        "name": "Cristian Zapata",
+        "nationality": "Colombia",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-de-sciglio",
+        "name": "Mattia De Sciglio",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 73,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-abate",
+        "name": "Ignazio Abate",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-constant",
+        "name": "Kevin Constant",
+        "nationality": "Guinea",
+        "position": "LB",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-bonera",
+        "name": "Daniele Bonera",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 73,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-montolivo",
+        "name": "Riccardo Montolivo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-ambrosini",
+        "name": "Massimo Ambrosini",
+        "nationality": "Italy",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-nocerino",
+        "name": "Antonio Nocerino",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-flamini",
+        "name": "Mathieu Flamini",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-boateng-kp",
+        "name": "Kevin-Prince Boateng",
+        "nationality": "Ghana",
+        "position": "CAM",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-el-shaarawy",
+        "name": "Stephan El Shaarawy",
+        "nationality": "Italy",
+        "position": "LW",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-robinho",
+        "name": "Robinho",
+        "nationality": "Brazil",
+        "position": "LW",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-pazzini",
+        "name": "Giampaolo Pazzini",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2012-13-niang",
+        "name": "M'Baye Niang",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 70,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "ajax-2012-13-vermeer",
+        "name": "Kenneth Vermeer",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 75,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-moisander",
+        "name": "Niklas Moisander",
+        "nationality": "Finland",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-alderweireld",
+        "name": "Toby Alderweireld",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-van-rhijn",
+        "name": "Ricardo van Rhijn",
+        "nationality": "Netherlands",
+        "position": "RB",
+        "rating": 72,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-blind",
+        "name": "Daley Blind",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 72,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-de-jong",
+        "name": "Siem de Jong",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-eriksen",
+        "name": "Christian Eriksen",
+        "nationality": "Denmark",
+        "position": "CAM",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-schone",
+        "name": "Lasse Schone",
+        "nationality": "Denmark",
+        "position": "CM",
+        "rating": 73,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-poulsen-c",
+        "name": "Christian Poulsen",
+        "nationality": "Denmark",
+        "position": "CDM",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-de-jong-nigel",
+        "name": "Nigel de Jong",
+        "nationality": "Netherlands",
+        "position": "CDM",
+        "rating": 79,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-hoesen",
+        "name": "Danny Hoesen",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 66,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-sigthorrson",
+        "name": "Kolbeinn Sigthorsson",
+        "nationality": "Iceland",
+        "position": "ST",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-de-sa",
+        "name": "Tobias Sana",
+        "nationality": "Sweden",
+        "position": "RW",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2012-13-fischer",
+        "name": "Viktor Fischer",
+        "nationality": "Denmark",
+        "position": "LW",
+        "rating": 70,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Arsenal",
+    "country": "England",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "arsenal-2012-13-szczesny",
+        "name": "Wojciech Szczesny",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 79,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-vermaelen",
+        "name": "Thomas Vermaelen",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-koscielny",
+        "name": "Laurent Koscielny",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-mertesacker",
+        "name": "Per Mertesacker",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-sagna",
+        "name": "Bacary Sagna",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-gibbs",
+        "name": "Kieran Gibbs",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-jenkinson",
+        "name": "Carl Jenkinson",
+        "nationality": "England",
+        "position": "RB",
+        "rating": 68,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-arteta",
+        "name": "Mikel Arteta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-wilshere",
+        "name": "Jack Wilshere",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-ramsey",
+        "name": "Aaron Ramsey",
+        "nationality": "Wales",
+        "position": "CM",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-cazorla",
+        "name": "Santi Cazorla",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 84,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-walcott",
+        "name": "Theo Walcott",
+        "nationality": "England",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-podolski",
+        "name": "Lukas Podolski",
+        "nationality": "Germany",
+        "position": "LW",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-giroud",
+        "name": "Olivier Giroud",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-gervinho",
+        "name": "Gervinho",
+        "nationality": "Ivory Coast",
+        "position": "RW",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2012-13-oxlade-chamberlain",
+        "name": "Alex Oxlade-Chamberlain",
+        "nationality": "England",
+        "position": "RM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Barcelona",
+    "country": "Spain",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "barcelona-2012-13-valdes",
+        "name": "Victor Valdes",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-pinto",
+        "name": "Jose Manuel Pinto",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 75,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-pique",
+        "name": "Gerard Pique",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-puyol",
+        "name": "Carles Puyol",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-dani-alves",
+        "name": "Dani Alves",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-jordi-alba",
+        "name": "Jordi Alba",
+        "nationality": "Spain",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-mascherano",
+        "name": "Javier Mascherano",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-adriano",
+        "name": "Adriano",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-bartra",
+        "name": "Marc Bartra",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 74,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-xavi",
+        "name": "Xavi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 90,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-iniesta",
+        "name": "Andres Iniesta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 90,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-busquets",
+        "name": "Sergio Busquets",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 85,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-fabregas",
+        "name": "Cesc Fabregas",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 86,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-song",
+        "name": "Alex Song",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "position": "RW",
+        "rating": 94,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-pedro",
+        "name": "Pedro",
+        "nationality": "Spain",
+        "position": "LW",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-sanchez",
+        "name": "Alexis Sanchez",
+        "nationality": "Chile",
+        "position": "RW",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-villa",
+        "name": "David Villa",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2012-13-tello",
+        "name": "Cristian Tello",
+        "nationality": "Spain",
+        "position": "LW",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Bayern Munich",
+    "country": "Germany",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "bayern-2012-13-neuer",
+        "name": "Manuel Neuer",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-lahm",
+        "name": "Philipp Lahm",
+        "nationality": "Germany",
+        "position": "RB",
+        "rating": 87,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-boateng",
+        "name": "Jerome Boateng",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-dante",
+        "name": "Dante",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 81,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-alaba",
+        "name": "David Alaba",
+        "nationality": "Austria",
+        "position": "LB",
+        "rating": 80,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-van-buyten",
+        "name": "Daniel Van Buyten",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-rafinha",
+        "name": "Rafinha",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-ribery",
+        "name": "Franck Ribery",
+        "nationality": "France",
+        "position": "LM",
+        "rating": 90,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-robben",
+        "name": "Arjen Robben",
+        "nationality": "Netherlands",
+        "position": "RW",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-schweinsteiger",
+        "name": "Bastian Schweinsteiger",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-kroos",
+        "name": "Toni Kroos",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-mueller",
+        "name": "Thomas Mueller",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 84,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-martinez",
+        "name": "Javi Martinez",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 84,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-gustavo",
+        "name": "Luiz Gustavo",
+        "nationality": "Brazil",
+        "position": "CDM",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-shaqiri",
+        "name": "Xherdan Shaqiri",
+        "nationality": "Switzerland",
+        "position": "RM",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-mandzukic",
+        "name": "Mario Mandzukic",
+        "nationality": "Croatia",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2012-13-gomez",
+        "name": "Mario Gomez",
+        "nationality": "Germany",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Chelsea",
+    "country": "England",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "chelsea-2012-13-cech",
+        "name": "Petr Cech",
+        "nationality": "Czech Republic",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-terry",
+        "name": "John Terry",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-cahill",
+        "name": "Gary Cahill",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-luiz",
+        "name": "David Luiz",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-ashley-cole",
+        "name": "Ashley Cole",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-ivanovic",
+        "name": "Branislav Ivanovic",
+        "nationality": "Serbia",
+        "position": "RB",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-azpilicueta",
+        "name": "Cesar Azpilicueta",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-lampard",
+        "name": "Frank Lampard",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-ramires",
+        "name": "Ramires",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-mikel",
+        "name": "John Obi Mikel",
+        "nationality": "Nigeria",
+        "position": "CDM",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-oscar",
+        "name": "Oscar",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-mata",
+        "name": "Juan Mata",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 86,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-hazard",
+        "name": "Eden Hazard",
+        "nationality": "Belgium",
+        "position": "LW",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-torres",
+        "name": "Fernando Torres",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-moses",
+        "name": "Victor Moses",
+        "nationality": "Nigeria",
+        "position": "RW",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2012-13-ba",
+        "name": "Demba Ba",
+        "nationality": "Senegal",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "juventus-2012-13-buffon",
+        "name": "Gianluigi Buffon",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-chiellini",
+        "name": "Giorgio Chiellini",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-barzagli",
+        "name": "Andrea Barzagli",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-bonucci",
+        "name": "Leonardo Bonucci",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-lichtsteiner",
+        "name": "Stephan Lichtsteiner",
+        "nationality": "Switzerland",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-asamoah",
+        "name": "Kwadwo Asamoah",
+        "nationality": "Ghana",
+        "position": "LB",
+        "rating": 78,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-caceres",
+        "name": "Martin Caceres",
+        "nationality": "Uruguay",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-pirlo",
+        "name": "Andrea Pirlo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-vidal",
+        "name": "Arturo Vidal",
+        "nationality": "Chile",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-marchisio",
+        "name": "Claudio Marchisio",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-pogba",
+        "name": "Paul Pogba",
+        "nationality": "France",
+        "position": "CM",
+        "rating": 76,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-vucinic",
+        "name": "Mirko Vucinic",
+        "nationality": "Montenegro",
+        "position": "ST",
+        "rating": 81,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-matri",
+        "name": "Alessandro Matri",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-quagliarella",
+        "name": "Fabio Quagliarella",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2012-13-giovinco",
+        "name": "Sebastian Giovinco",
+        "nationality": "Italy",
+        "position": "CAM",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Manchester United",
+    "country": "England",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "man-utd-2012-13-de-gea",
+        "name": "David de Gea",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-vidic",
+        "name": "Nemanja Vidic",
+        "nationality": "Serbia",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-ferdinand",
+        "name": "Rio Ferdinand",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-evra",
+        "name": "Patrice Evra",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-rafael",
+        "name": "Rafael",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-jones",
+        "name": "Phil Jones",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-evans",
+        "name": "Jonny Evans",
+        "nationality": "Northern Ireland",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-van-persie",
+        "name": "Robin van Persie",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 89,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-carrick",
+        "name": "Michael Carrick",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-scholes",
+        "name": "Paul Scholes",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-nani",
+        "name": "Nani",
+        "nationality": "Portugal",
+        "position": "RW",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-valencia",
+        "name": "Antonio Valencia",
+        "nationality": "Ecuador",
+        "position": "RM",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-young",
+        "name": "Ashley Young",
+        "nationality": "England",
+        "position": "LW",
+        "rating": 81,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-giggs",
+        "name": "Ryan Giggs",
+        "nationality": "Wales",
+        "position": "LM",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-kagawa",
+        "name": "Shinji Kagawa",
+        "nationality": "Japan",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-hernandez",
+        "name": "Javier Hernandez",
+        "nationality": "Mexico",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2012-13-welbeck",
+        "name": "Danny Welbeck",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Spain",
+    "season": "2012-13",
+    "players": [
+      {
+        "id": "real-madrid-2012-13-casillas",
+        "name": "Iker Casillas",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 87,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-diego-lopez",
+        "name": "Diego Lopez",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-sergio-ramos",
+        "name": "Sergio Ramos",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-pepe",
+        "name": "Pepe",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 86,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-varane",
+        "name": "Raphael Varane",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-marcelo",
+        "name": "Marcelo",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-arbeloa",
+        "name": "Alvaro Arbeloa",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-coentrao",
+        "name": "Fabio Coentrao",
+        "nationality": "Portugal",
+        "position": "LB",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-essien",
+        "name": "Michael Essien",
+        "nationality": "Ghana",
+        "position": "CM",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-xabi-alonso",
+        "name": "Xabi Alonso",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-modric",
+        "name": "Luka Modric",
+        "nationality": "Croatia",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-khedira",
+        "name": "Sami Khedira",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-ozil",
+        "name": "Mesut Ozil",
+        "nationality": "Germany",
+        "position": "CAM",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-di-maria",
+        "name": "Angel Di Maria",
+        "nationality": "Argentina",
+        "position": "RM",
+        "rating": 86,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-callejon",
+        "name": "Jose Callejon",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-kaka",
+        "name": "Kaka",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "position": "LW",
+        "rating": 92,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-benzema",
+        "name": "Karim Benzema",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2012-13-higuain",
+        "name": "Gonzalo Higuain",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 85,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "AC Milan",
+    "country": "Italy",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "ac-milan-2013-14-abbiati",
+        "name": "Christian Abbiati",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-mexes",
+        "name": "Philippe Mexes",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-zapata",
+        "name": "Cristian Zapata",
+        "nationality": "Colombia",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-de-sciglio",
+        "name": "Mattia De Sciglio",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-abate",
+        "name": "Ignazio Abate",
+        "nationality": "Italy",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-constant",
+        "name": "Kevin Constant",
+        "nationality": "Guinea",
+        "position": "LB",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-bonera",
+        "name": "Daniele Bonera",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 72,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-emanuelson",
+        "name": "Urby Emanuelson",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 73,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-montolivo",
+        "name": "Riccardo Montolivo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-de-jong",
+        "name": "Nigel de Jong",
+        "nationality": "Netherlands",
+        "position": "CDM",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-poli",
+        "name": "Andrea Poli",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 75,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-kaka-return",
+        "name": "Kaka",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 81,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-honda",
+        "name": "Keisuke Honda",
+        "nationality": "Japan",
+        "position": "CAM",
+        "rating": 79,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-balotelli",
+        "name": "Mario Balotelli",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-el-shaarawy",
+        "name": "Stephan El Shaarawy",
+        "nationality": "Italy",
+        "position": "LW",
+        "rating": 80,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-robinho",
+        "name": "Robinho",
+        "nationality": "Brazil",
+        "position": "LW",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ac-milan-2013-14-pazzini",
+        "name": "Giampaolo Pazzini",
+        "nationality": "Italy",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "ajax-2013-14-cillessen",
+        "name": "Jasper Cillessen",
+        "nationality": "Netherlands",
+        "position": "GK",
+        "rating": 76,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-moisander",
+        "name": "Niklas Moisander",
+        "nationality": "Finland",
+        "position": "CB",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-veltman",
+        "name": "Joel Veltman",
+        "nationality": "Netherlands",
+        "position": "CB",
+        "rating": 72,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-van-rhijn",
+        "name": "Ricardo van Rhijn",
+        "nationality": "Netherlands",
+        "position": "RB",
+        "rating": 74,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-blind",
+        "name": "Daley Blind",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 74,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-denswil",
+        "name": "Stefano Denswil",
+        "nationality": "Netherlands",
+        "position": "CB",
+        "rating": 66,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-de-jong",
+        "name": "Siem de Jong",
+        "nationality": "Netherlands",
+        "position": "CAM",
+        "rating": 78,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-klaassen",
+        "name": "Davy Klaassen",
+        "nationality": "Netherlands",
+        "position": "CM",
+        "rating": 72,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-schone",
+        "name": "Lasse Schone",
+        "nationality": "Denmark",
+        "position": "CM",
+        "rating": 75,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-blind-mike",
+        "name": "Mike van der Hoorn",
+        "nationality": "Netherlands",
+        "position": "CB",
+        "rating": 68,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-poulsen-c",
+        "name": "Christian Poulsen",
+        "nationality": "Denmark",
+        "position": "CDM",
+        "rating": 72,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-serero",
+        "name": "Thulani Serero",
+        "nationality": "South Africa",
+        "position": "CM",
+        "rating": 73,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-sigthorrson",
+        "name": "Kolbeinn Sigthorsson",
+        "nationality": "Iceland",
+        "position": "ST",
+        "rating": 74,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-fischer",
+        "name": "Viktor Fischer",
+        "nationality": "Denmark",
+        "position": "LW",
+        "rating": 73,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-hoesen",
+        "name": "Danny Hoesen",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 68,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "ajax-2013-14-bojan",
+        "name": "Bojan Krkic",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Arsenal",
+    "country": "England",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "arsenal-2013-14-szczesny",
+        "name": "Wojciech Szczesny",
+        "nationality": "Poland",
+        "position": "GK",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-koscielny",
+        "name": "Laurent Koscielny",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-mertesacker",
+        "name": "Per Mertesacker",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-sagna",
+        "name": "Bacary Sagna",
+        "nationality": "France",
+        "position": "RB",
+        "rating": 80,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-gibbs",
+        "name": "Kieran Gibbs",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 77,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-monreal",
+        "name": "Nacho Monreal",
+        "nationality": "Spain",
+        "position": "LB",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-jenkinson",
+        "name": "Carl Jenkinson",
+        "nationality": "England",
+        "position": "RB",
+        "rating": 70,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-arteta",
+        "name": "Mikel Arteta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-ramsey",
+        "name": "Aaron Ramsey",
+        "nationality": "Wales",
+        "position": "CM",
+        "rating": 77,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-wilshere",
+        "name": "Jack Wilshere",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-flamini",
+        "name": "Mathieu Flamini",
+        "nationality": "France",
+        "position": "CDM",
+        "rating": 75,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-ozil",
+        "name": "Mesut Ozil",
+        "nationality": "Germany",
+        "position": "CAM",
+        "rating": 87,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-cazorla",
+        "name": "Santi Cazorla",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 85,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-walcott",
+        "name": "Theo Walcott",
+        "nationality": "England",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-podolski",
+        "name": "Lukas Podolski",
+        "nationality": "Germany",
+        "position": "LW",
+        "rating": 81,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-giroud",
+        "name": "Olivier Giroud",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-oxlade-chamberlain",
+        "name": "Alex Oxlade-Chamberlain",
+        "nationality": "England",
+        "position": "RM",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "arsenal-2013-14-gnabry",
+        "name": "Serge Gnabry",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 64,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Barcelona",
+    "country": "Spain",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "barcelona-2013-14-valdes",
+        "name": "Victor Valdes",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 85,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-pinto",
+        "name": "Jose Manuel Pinto",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 74,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-pique",
+        "name": "Gerard Pique",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-mascherano",
+        "name": "Javier Mascherano",
+        "nationality": "Argentina",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-dani-alves",
+        "name": "Dani Alves",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-jordi-alba",
+        "name": "Jordi Alba",
+        "nationality": "Spain",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-bartra",
+        "name": "Marc Bartra",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 77,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-adriano",
+        "name": "Adriano",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-montoya",
+        "name": "Martin Montoya",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 76,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-xavi",
+        "name": "Xavi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 89,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-iniesta",
+        "name": "Andres Iniesta",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 89,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-busquets",
+        "name": "Sergio Busquets",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-fabregas",
+        "name": "Cesc Fabregas",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 86,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-song",
+        "name": "Alex Song",
+        "nationality": "Cameroon",
+        "position": "CDM",
+        "rating": 78,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-messi",
+        "name": "Lionel Messi",
+        "nationality": "Argentina",
+        "position": "RW",
+        "rating": 94,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-neymar",
+        "name": "Neymar",
+        "nationality": "Brazil",
+        "position": "LW",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-pedro",
+        "name": "Pedro",
+        "nationality": "Spain",
+        "position": "RW",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-sanchez",
+        "name": "Alexis Sanchez",
+        "nationality": "Chile",
+        "position": "RW",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "barcelona-2013-14-tello",
+        "name": "Cristian Tello",
+        "nationality": "Spain",
+        "position": "LW",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Bayern Munich",
+    "country": "Germany",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "bayern-2013-14-neuer",
+        "name": "Manuel Neuer",
+        "nationality": "Germany",
+        "position": "GK",
+        "rating": 87,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-lahm",
+        "name": "Philipp Lahm",
+        "nationality": "Germany",
+        "position": "RB",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-boateng",
+        "name": "Jerome Boateng",
+        "nationality": "Germany",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-dante",
+        "name": "Dante",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-alaba",
+        "name": "David Alaba",
+        "nationality": "Austria",
+        "position": "LB",
+        "rating": 82,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-rafinha",
+        "name": "Rafinha",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-van-buyten",
+        "name": "Daniel Van Buyten",
+        "nationality": "Belgium",
+        "position": "CB",
+        "rating": 78,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-ribery",
+        "name": "Franck Ribery",
+        "nationality": "France",
+        "position": "LM",
+        "rating": 89,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-robben",
+        "name": "Arjen Robben",
+        "nationality": "Netherlands",
+        "position": "RW",
+        "rating": 88,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-schweinsteiger",
+        "name": "Bastian Schweinsteiger",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 88,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-kroos",
+        "name": "Toni Kroos",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-mueller",
+        "name": "Thomas Mueller",
+        "nationality": "Germany",
+        "position": "RW",
+        "rating": 85,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-martinez",
+        "name": "Javi Martinez",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-goetze",
+        "name": "Mario Gotze",
+        "nationality": "Germany",
+        "position": "CAM",
+        "rating": 84,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-thiago",
+        "name": "Thiago Alcantara",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "bayern-2013-14-mandzukic",
+        "name": "Mario Mandzukic",
+        "nationality": "Croatia",
+        "position": "ST",
+        "rating": 83,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Chelsea",
+    "country": "England",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "chelsea-2013-14-cech",
+        "name": "Petr Cech",
+        "nationality": "Czech Republic",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-schwarzer",
+        "name": "Mark Schwarzer",
+        "nationality": "Australia",
+        "position": "GK",
+        "rating": 75,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-terry",
+        "name": "John Terry",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-cahill",
+        "name": "Gary Cahill",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-luiz",
+        "name": "David Luiz",
+        "nationality": "Brazil",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-ashley-cole",
+        "name": "Ashley Cole",
+        "nationality": "England",
+        "position": "LB",
+        "rating": 83,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-ivanovic",
+        "name": "Branislav Ivanovic",
+        "nationality": "Serbia",
+        "position": "RB",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-azpilicueta",
+        "name": "Cesar Azpilicueta",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-lampard",
+        "name": "Frank Lampard",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-ramires",
+        "name": "Ramires",
+        "nationality": "Brazil",
+        "position": "CM",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-mikel",
+        "name": "John Obi Mikel",
+        "nationality": "Nigeria",
+        "position": "CDM",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-oscar",
+        "name": "Oscar",
+        "nationality": "Brazil",
+        "position": "CAM",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-hazard",
+        "name": "Eden Hazard",
+        "nationality": "Belgium",
+        "position": "LW",
+        "rating": 88,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-willian",
+        "name": "Willian",
+        "nationality": "Brazil",
+        "position": "RW",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-schurrle",
+        "name": "Andre Schurrle",
+        "nationality": "Germany",
+        "position": "LW",
+        "rating": 80,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-eto-o",
+        "name": "Samuel Eto'o",
+        "nationality": "Cameroon",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-torres",
+        "name": "Fernando Torres",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "chelsea-2013-14-ba",
+        "name": "Demba Ba",
+        "nationality": "Senegal",
+        "position": "ST",
+        "rating": 78,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Juventus",
+    "country": "Italy",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "juventus-2013-14-buffon",
+        "name": "Gianluigi Buffon",
+        "nationality": "Italy",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-chiellini",
+        "name": "Giorgio Chiellini",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-barzagli",
+        "name": "Andrea Barzagli",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 84,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-bonucci",
+        "name": "Leonardo Bonucci",
+        "nationality": "Italy",
+        "position": "CB",
+        "rating": 83,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-lichtsteiner",
+        "name": "Stephan Lichtsteiner",
+        "nationality": "Switzerland",
+        "position": "RB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-asamoah",
+        "name": "Kwadwo Asamoah",
+        "nationality": "Ghana",
+        "position": "LB",
+        "rating": 78,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-caceres",
+        "name": "Martin Caceres",
+        "nationality": "Uruguay",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-pirlo",
+        "name": "Andrea Pirlo",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 84,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-vidal",
+        "name": "Arturo Vidal",
+        "nationality": "Chile",
+        "position": "CM",
+        "rating": 85,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-marchisio",
+        "name": "Claudio Marchisio",
+        "nationality": "Italy",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-pogba",
+        "name": "Paul Pogba",
+        "nationality": "France",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-tevez",
+        "name": "Carlos Tevez",
+        "nationality": "Argentina",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-llorente",
+        "name": "Fernando Llorente",
+        "nationality": "Spain",
+        "position": "ST",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-vucinic",
+        "name": "Mirko Vucinic",
+        "nationality": "Montenegro",
+        "position": "ST",
+        "rating": 80,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "juventus-2013-14-giovinco",
+        "name": "Sebastian Giovinco",
+        "nationality": "Italy",
+        "position": "CAM",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Manchester United",
+    "country": "England",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "man-utd-2013-14-de-gea",
+        "name": "David de Gea",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 84,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-vidic",
+        "name": "Nemanja Vidic",
+        "nationality": "Serbia",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-ferdinand",
+        "name": "Rio Ferdinand",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-evra",
+        "name": "Patrice Evra",
+        "nationality": "France",
+        "position": "LB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-rafael",
+        "name": "Rafael",
+        "nationality": "Brazil",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-jones",
+        "name": "Phil Jones",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 79,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-smalling",
+        "name": "Chris Smalling",
+        "nationality": "England",
+        "position": "CB",
+        "rating": 76,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-buttner",
+        "name": "Alexander Buttner",
+        "nationality": "Netherlands",
+        "position": "LB",
+        "rating": 72,
+        "cl_appearances": 2,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-rooney",
+        "name": "Wayne Rooney",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 87,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-van-persie",
+        "name": "Robin van Persie",
+        "nationality": "Netherlands",
+        "position": "ST",
+        "rating": 89,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-carrick",
+        "name": "Michael Carrick",
+        "nationality": "England",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-valencia",
+        "name": "Antonio Valencia",
+        "nationality": "Ecuador",
+        "position": "RM",
+        "rating": 82,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-nani",
+        "name": "Nani",
+        "nationality": "Portugal",
+        "position": "RW",
+        "rating": 81,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-young",
+        "name": "Ashley Young",
+        "nationality": "England",
+        "position": "LW",
+        "rating": 80,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-fellaini",
+        "name": "Marouane Fellaini",
+        "nationality": "Belgium",
+        "position": "CM",
+        "rating": 82,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-kagawa",
+        "name": "Shinji Kagawa",
+        "nationality": "Japan",
+        "position": "CAM",
+        "rating": 81,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-januzaj",
+        "name": "Adnan Januzaj",
+        "nationality": "Belgium",
+        "position": "LW",
+        "rating": 72,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-hernandez",
+        "name": "Javier Hernandez",
+        "nationality": "Mexico",
+        "position": "ST",
+        "rating": 79,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "man-utd-2013-14-welbeck",
+        "name": "Danny Welbeck",
+        "nationality": "England",
+        "position": "ST",
+        "rating": 77,
+        "cl_appearances": 6,
+        "rating_source": "fifaindex"
+      }
+    ]
+  },
+  {
+    "club": "Real Madrid",
+    "country": "Spain",
+    "season": "2013-14",
+    "players": [
+      {
+        "id": "real-madrid-2013-14-casillas",
+        "name": "Iker Casillas",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 86,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-diego-lopez",
+        "name": "Diego Lopez",
+        "nationality": "Spain",
+        "position": "GK",
+        "rating": 83,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-sergio-ramos",
+        "name": "Sergio Ramos",
+        "nationality": "Spain",
+        "position": "CB",
+        "rating": 87,
+        "cl_appearances": 12,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-pepe",
+        "name": "Pepe",
+        "nationality": "Portugal",
+        "position": "CB",
+        "rating": 85,
+        "cl_appearances": 9,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-varane",
+        "name": "Raphael Varane",
+        "nationality": "France",
+        "position": "CB",
+        "rating": 81,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-marcelo",
+        "name": "Marcelo",
+        "nationality": "Brazil",
+        "position": "LB",
+        "rating": 84,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-carvajal",
+        "name": "Dani Carvajal",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 78,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-coentrao",
+        "name": "Fabio Coentrao",
+        "nationality": "Portugal",
+        "position": "LB",
+        "rating": 82,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-arbeloa",
+        "name": "Alvaro Arbeloa",
+        "nationality": "Spain",
+        "position": "RB",
+        "rating": 79,
+        "cl_appearances": 3,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-xabi-alonso",
+        "name": "Xabi Alonso",
+        "nationality": "Spain",
+        "position": "CDM",
+        "rating": 85,
+        "cl_appearances": 7,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-modric",
+        "name": "Luka Modric",
+        "nationality": "Croatia",
+        "position": "CM",
+        "rating": 86,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-khedira",
+        "name": "Sami Khedira",
+        "nationality": "Germany",
+        "position": "CM",
+        "rating": 83,
+        "cl_appearances": 5,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-di-maria",
+        "name": "Angel Di Maria",
+        "nationality": "Argentina",
+        "position": "RM",
+        "rating": 86,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-isco",
+        "name": "Isco",
+        "nationality": "Spain",
+        "position": "CAM",
+        "rating": 82,
+        "cl_appearances": 8,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-illarramendi",
+        "name": "Asier Illarramendi",
+        "nationality": "Spain",
+        "position": "CM",
+        "rating": 80,
+        "cl_appearances": 4,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-bale",
+        "name": "Gareth Bale",
+        "nationality": "Wales",
+        "position": "RW",
+        "rating": 87,
+        "cl_appearances": 10,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-cristiano-ronaldo",
+        "name": "Cristiano Ronaldo",
+        "nationality": "Portugal",
+        "position": "LW",
+        "rating": 92,
+        "cl_appearances": 13,
+        "rating_source": "fifaindex"
+      },
+      {
+        "id": "real-madrid-2013-14-benzema",
+        "name": "Karim Benzema",
+        "nationality": "France",
+        "position": "ST",
+        "rating": 86,
+        "cl_appearances": 11,
+        "rating_source": "fifaindex"
+      }
+    ]
+  }
+]

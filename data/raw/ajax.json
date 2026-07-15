@@ -1,0 +1,88 @@
+[
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2010-11",
+    "players": [
+      { "id": "ajax-2010-11-stekelenburg", "name": "Maarten Stekelenburg", "nationality": "Netherlands", "position": "GK", "rating": 80, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-vertonghen", "name": "Jan Vertonghen", "nationality": "Belgium", "position": "CB", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-alderweireld", "name": "Toby Alderweireld", "nationality": "Belgium", "position": "CB", "rating": 73, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-anita", "name": "Vurnon Anita", "nationality": "Netherlands", "position": "RB", "rating": 72, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-van-der-wiel", "name": "Gregory van der Wiel", "nationality": "Netherlands", "position": "RB", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-blind", "name": "Daley Blind", "nationality": "Netherlands", "position": "LB", "rating": 66, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-oleguer", "name": "Oleguer", "nationality": "Spain", "position": "CB", "rating": 71, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-de-jong", "name": "Siem de Jong", "nationality": "Netherlands", "position": "CAM", "rating": 74, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-sulejmani", "name": "Miralem Sulejmani", "nationality": "Serbia", "position": "LW", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-eriksen", "name": "Christian Eriksen", "nationality": "Denmark", "position": "CAM", "rating": 72, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-ebecilio", "name": "Lorenzo Ebecilio", "nationality": "Netherlands", "position": "RM", "rating": 64, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-enoh", "name": "Eyong Enoh", "nationality": "Cameroon", "position": "CDM", "rating": 72, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-el-hamdaoui", "name": "Mounir El Hamdaoui", "nationality": "Morocco", "position": "ST", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-suarez", "name": "Luis Suarez", "nationality": "Uruguay", "position": "ST", "rating": 80, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2010-11-pantelic", "name": "Marko Pantelic", "nationality": "Serbia", "position": "ST", "rating": 74, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2011-12",
+    "players": [
+      { "id": "ajax-2011-12-vermeer", "name": "Kenneth Vermeer", "nationality": "Netherlands", "position": "GK", "rating": 73, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-vertonghen", "name": "Jan Vertonghen", "nationality": "Belgium", "position": "CB", "rating": 79, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-alderweireld", "name": "Toby Alderweireld", "nationality": "Belgium", "position": "CB", "rating": 75, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-van-der-wiel", "name": "Gregory van der Wiel", "nationality": "Netherlands", "position": "RB", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-anita", "name": "Vurnon Anita", "nationality": "Netherlands", "position": "CDM", "rating": 73, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-blind", "name": "Daley Blind", "nationality": "Netherlands", "position": "LB", "rating": 68, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-de-jong", "name": "Siem de Jong", "nationality": "Netherlands", "position": "CAM", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-eriksen", "name": "Christian Eriksen", "nationality": "Denmark", "position": "CAM", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-sulejmani", "name": "Miralem Sulejmani", "nationality": "Serbia", "position": "LW", "rating": 76, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-enoh", "name": "Eyong Enoh", "nationality": "Cameroon", "position": "CDM", "rating": 73, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-de-jong-luuk", "name": "Luuk de Jong", "nationality": "Netherlands", "position": "ST", "rating": 71, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-el-hamdaoui", "name": "Mounir El Hamdaoui", "nationality": "Morocco", "position": "ST", "rating": 77, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2011-12-boerrigter", "name": "Derk Boerrigter", "nationality": "Netherlands", "position": "LW", "rating": 70, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2012-13",
+    "players": [
+      { "id": "ajax-2012-13-vermeer", "name": "Kenneth Vermeer", "nationality": "Netherlands", "position": "GK", "rating": 75, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-moisander", "name": "Niklas Moisander", "nationality": "Finland", "position": "CB", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-alderweireld", "name": "Toby Alderweireld", "nationality": "Belgium", "position": "CB", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-van-rhijn", "name": "Ricardo van Rhijn", "nationality": "Netherlands", "position": "RB", "rating": 72, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-blind", "name": "Daley Blind", "nationality": "Netherlands", "position": "LB", "rating": 72, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-de-jong", "name": "Siem de Jong", "nationality": "Netherlands", "position": "CAM", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-eriksen", "name": "Christian Eriksen", "nationality": "Denmark", "position": "CAM", "rating": 80, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-schone", "name": "Lasse Schone", "nationality": "Denmark", "position": "CM", "rating": 73, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-poulsen-c", "name": "Christian Poulsen", "nationality": "Denmark", "position": "CDM", "rating": 73, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-de-jong-nigel", "name": "Nigel de Jong", "nationality": "Netherlands", "position": "CDM", "rating": 79, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-hoesen", "name": "Danny Hoesen", "nationality": "Netherlands", "position": "ST", "rating": 66, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-sigthorrson", "name": "Kolbeinn Sigthorsson", "nationality": "Iceland", "position": "ST", "rating": 73, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-de-sa", "name": "Tobias Sana", "nationality": "Sweden", "position": "RW", "rating": 72, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2012-13-fischer", "name": "Viktor Fischer", "nationality": "Denmark", "position": "LW", "rating": 70, "cl_appearances": 3, "rating_source": "fifaindex" }
+    ]
+  },
+  {
+    "club": "Ajax",
+    "country": "Netherlands",
+    "season": "2013-14",
+    "players": [
+      { "id": "ajax-2013-14-cillessen", "name": "Jasper Cillessen", "nationality": "Netherlands", "position": "GK", "rating": 76, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-moisander", "name": "Niklas Moisander", "nationality": "Finland", "position": "CB", "rating": 77, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-veltman", "name": "Joel Veltman", "nationality": "Netherlands", "position": "CB", "rating": 72, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-van-rhijn", "name": "Ricardo van Rhijn", "nationality": "Netherlands", "position": "RB", "rating": 74, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-blind", "name": "Daley Blind", "nationality": "Netherlands", "position": "LB", "rating": 74, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-denswil", "name": "Stefano Denswil", "nationality": "Netherlands", "position": "CB", "rating": 66, "cl_appearances": 2, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-de-jong", "name": "Siem de Jong", "nationality": "Netherlands", "position": "CAM", "rating": 78, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-klaassen", "name": "Davy Klaassen", "nationality": "Netherlands", "position": "CM", "rating": 72, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-schone", "name": "Lasse Schone", "nationality": "Denmark", "position": "CM", "rating": 75, "cl_appearances": 6, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-blind-mike", "name": "Mike van der Hoorn", "nationality": "Netherlands", "position": "CB", "rating": 68, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-poulsen-c", "name": "Christian Poulsen", "nationality": "Denmark", "position": "CDM", "rating": 72, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-serero", "name": "Thulani Serero", "nationality": "South Africa", "position": "CM", "rating": 73, "cl_appearances": 4, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-sigthorrson", "name": "Kolbeinn Sigthorsson", "nationality": "Iceland", "position": "ST", "rating": 74, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-fischer", "name": "Viktor Fischer", "nationality": "Denmark", "position": "LW", "rating": 73, "cl_appearances": 5, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-hoesen", "name": "Danny Hoesen", "nationality": "Netherlands", "position": "ST", "rating": 68, "cl_appearances": 3, "rating_source": "fifaindex" },
+      { "id": "ajax-2013-14-bojan", "name": "Bojan Krkic", "nationality": "Spain", "position": "ST", "rating": 76, "cl_appearances": 4, "rating_source": "fifaindex" }
+    ]
+  }
+]
