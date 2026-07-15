@@ -64,6 +64,8 @@ export type GamePhase =
   | 'simulating'   // running the 13 games
   | 'results'      // showing the final outcome
 
+export type Difficulty = 'easy' | 'normal' | 'hard'
+
 export type MatchStage =
   | 'group_1' | 'group_2' | 'group_3'
   | 'group_4' | 'group_5' | 'group_6'
