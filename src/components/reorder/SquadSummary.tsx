@@ -10,12 +10,13 @@ function avg(ratings: number[]): number {
 export default function SquadSummary() {
   const { draftSlots, selectedFormation } = useGameStore()
 
-  const players = draftSlots.map((s) => s.player).filter(Boolean) as NonNullable<typeof draftSlots[0]['player']>[]
+  const filled = draftSlots.filter((s) => s.player !== null)
+  const players = filled.map((s) => s.player!)
 
   const byGroup = {
-    DEF: players.filter((p) => POSITION_GROUPS[p.position] === 'DEF').map((p) => p.rating),
-    MID: players.filter((p) => POSITION_GROUPS[p.position] === 'MID').map((p) => p.rating),
-    ATT: players.filter((p) => POSITION_GROUPS[p.position] === 'ATT').map((p) => p.rating),
+    DEF: filled.filter((s) => POSITION_GROUPS[s.position] === 'DEF').map((s) => s.player!.rating),
+    MID: filled.filter((s) => POSITION_GROUPS[s.position] === 'MID').map((s) => s.player!.rating),
+    ATT: filled.filter((s) => POSITION_GROUPS[s.position] === 'ATT').map((s) => s.player!.rating),
   }
 
   const overall = avg(players.map((p) => p.rating))

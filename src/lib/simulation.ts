@@ -5,6 +5,7 @@ import type {
   MatchStage,
   TeamStrength,
   SimulationResult,
+  Player,
 } from '@/types/game'
 import { POSITION_GROUPS } from '@/lib/positionUtils'
 import playersData from '../../data/players.json'
@@ -14,14 +15,19 @@ const ALL_CLUB_SEASONS = playersData as ClubSeason[]
 // ─── Team strength ───────────────────────────────────────────────────────────
 
 export function calculateTeamStrength(draftSlots: DraftSlot[]): TeamStrength {
-  const players = draftSlots.map((s) => s.player).filter(Boolean) as NonNullable<DraftSlot['player']>[]
+  const filled = draftSlots.filter((s) => s.player !== null)
 
-  const gkPlayers  = players.filter((p) => POSITION_GROUPS[p.position] === 'GK')
-  const defPlayers = players.filter((p) => POSITION_GROUPS[p.position] === 'DEF')
-  const midPlayers = players.filter((p) => POSITION_GROUPS[p.position] === 'MID')
-  const attPlayers = players.filter((p) => POSITION_GROUPS[p.position] === 'ATT')
+  // Bucket by the SLOT a player occupies, not his natural position —
+  // eligibility allows cross-group placements (e.g. a CM playing LW).
+  const bySlotGroup = (group: 'GK' | 'DEF' | 'MID' | 'ATT') =>
+    filled.filter((s) => POSITION_GROUPS[s.position] === group).map((s) => s.player!)
 
-  const avg = (arr: typeof players) =>
+  const gkPlayers  = bySlotGroup('GK')
+  const defPlayers = bySlotGroup('DEF')
+  const midPlayers = bySlotGroup('MID')
+  const attPlayers = bySlotGroup('ATT')
+
+  const avg = (arr: Player[]) =>
     arr.length ? arr.reduce((s, p) => s + p.rating, 0) / arr.length : 0
 
   const gkRating  = avg(gkPlayers)
