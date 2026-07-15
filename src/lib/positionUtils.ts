@@ -22,16 +22,6 @@ export const POSITION_GROUPS: Record<Position, 'GK' | 'DEF' | 'MID' | 'ATT'> = {
   LW: 'ATT', RW: 'ATT', ST: 'ATT',
 }
 
-/** Returns true if a player's position is an exact match for the slot */
-export function isExactMatch(playerPos: Position, slotPos: Position): boolean {
-  return playerPos === slotPos
-}
-
-/** Returns true if a player's position group matches the slot's group */
-export function isGroupMatch(playerPos: Position, slotPos: Position): boolean {
-  return POSITION_GROUPS[playerPos] === POSITION_GROUPS[slotPos]
-}
-
 /** Rating badge colour */
 export function ratingColor(rating: number): string {
   if (rating >= 90) return 'text-yellow-400 border-yellow-400'

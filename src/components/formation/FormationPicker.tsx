@@ -240,7 +240,7 @@ export default function FormationPicker() {
               `}
             >
               <span className="block">{d.label}</span>
-              <span className={`block text-[10px] font-normal ${difficulty === d.id ? 'text-zinc-600' : 'text-zinc-600'}`}>
+              <span className="block text-[10px] font-normal text-zinc-600">
                 {d.hint}
               </span>
             </button>

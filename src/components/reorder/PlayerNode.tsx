@@ -36,7 +36,7 @@ export default function PlayerNode({ slot, x, y, isSelected, dimmed = false, onT
       whileTap={dimmed ? {} : { scale: 0.94 }}
       transition={{ type: 'spring', stiffness: 400, damping: 22 }}
       style={{ left: `${x}%`, top: `${y}%` }}
-      className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-0.5 z-10 select-none cursor-pointer"
+      className={`absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-0.5 z-10 select-none ${dimmed ? 'cursor-not-allowed' : 'cursor-pointer'}`}
     >
       {/* Main pill */}
       <div
