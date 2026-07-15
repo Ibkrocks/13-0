@@ -1,11 +1,24 @@
 'use client'
 import { useState } from 'react'
 import { useGameStore } from '@/store/gameStore'
+import { isEligibleFor } from '@/lib/eligibility'
 import PlayerNode from './PlayerNode'
 
 export default function PitchView() {
   const { draftSlots, selectedFormation, swapPositions } = useGameStore()
   const [selectedSlotId, setSelectedSlotId] = useState<string | null>(null)
+
+  const selectedSlot = draftSlots.find((s) => s.slotId === selectedSlotId) ?? null
+
+  const canSwapWith = (slotId: string): boolean => {
+    if (!selectedSlot) return true
+    if (slotId === selectedSlot.slotId) return true
+    const target = draftSlots.find((s) => s.slotId === slotId)
+    if (!target) return false
+    if (selectedSlot.player && !isEligibleFor(selectedSlot.player, target.position)) return false
+    if (target.player && !isEligibleFor(target.player, selectedSlot.position)) return false
+    return true
+  }
 
   const handleTap = (slotId: string) => {
     if (!selectedSlotId) {
@@ -18,6 +31,7 @@ export default function PitchView() {
       setSelectedSlotId(null)
       return
     }
+    if (!canSwapWith(slotId)) return
     // Two different slots selected → swap
     swapPositions(selectedSlotId, slotId)
     setSelectedSlotId(null)
@@ -98,6 +112,7 @@ export default function PitchView() {
             x={posSlot.x}
             y={posSlot.y}
             isSelected={selectedSlotId === slot.slotId}
+            dimmed={!!selectedSlotId && !canSwapWith(slot.slotId)}
             onTap={() => handleTap(slot.slotId)}
           />
         )
@@ -106,7 +121,7 @@ export default function PitchView() {
       {/* Swap hint — shown when a player is selected */}
       {selectedSlotId && (
         <div className="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-black/60 backdrop-blur-sm border border-white/20 text-white text-[11px] whitespace-nowrap z-20">
-          Tap another player to swap · tap again to cancel
+          Tap a highlighted player to swap · dimmed players can't play that position
         </div>
       )}
     </div>

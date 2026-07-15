@@ -18,10 +18,11 @@ type Props = {
   x: number          // 0–100 percentage from left
   y: number          // 0–100 percentage from top
   isSelected: boolean
+  dimmed?: boolean   // not a valid swap target for the current selection
   onTap: () => void
 }
 
-export default function PlayerNode({ slot, x, y, isSelected, onTap }: Props) {
+export default function PlayerNode({ slot, x, y, isSelected, dimmed = false, onTap }: Props) {
   if (!slot.player) return null
 
   const lastName = slot.player.name.split(' ').at(-1) ?? slot.player.name
@@ -31,8 +32,8 @@ export default function PlayerNode({ slot, x, y, isSelected, onTap }: Props) {
   return (
     <motion.button
       onClick={onTap}
-      animate={isSelected ? { scale: 1.12 } : { scale: 1 }}
-      whileTap={{ scale: 0.94 }}
+      animate={isSelected ? { scale: 1.12, opacity: 1 } : { scale: 1, opacity: dimmed ? 0.35 : 1 }}
+      whileTap={dimmed ? {} : { scale: 0.94 }}
       transition={{ type: 'spring', stiffness: 400, damping: 22 }}
       style={{ left: `${x}%`, top: `${y}%` }}
       className="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-0.5 z-10 select-none cursor-pointer"
