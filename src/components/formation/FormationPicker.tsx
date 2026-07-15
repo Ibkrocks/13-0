@@ -142,10 +142,18 @@ function FormationCard({
 
 // ─── Formation Picker ───────────────────────────────────────────────────────
 
+const DIFFICULTIES = [
+  { id: 'easy',   label: 'Easy',   hint: '∞ re-spins' },
+  { id: 'normal', label: 'Normal', hint: '3 re-spins' },
+  { id: 'hard',   label: 'Hard',   hint: 'No re-spins' },
+] as const
+
 export default function FormationPicker() {
   const [hoveredFormation, setHoveredFormation] = useState<FormationName | null>(null)
   const [selectedFormation, setSelectedFormation] = useState<FormationName | null>(null)
   const selectFormation = useGameStore((s) => s.selectFormation)
+  const difficulty = useGameStore((s) => s.difficulty)
+  const setDifficulty = useGameStore((s) => s.setDifficulty)
 
   const handleConfirm = () => {
     if (!selectedFormation) return
@@ -206,6 +214,38 @@ export default function FormationPicker() {
             />
           </motion.div>
         ))}
+      </motion.div>
+
+      {/* Difficulty selector */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: 0.5 }}
+        className="mt-8 flex flex-col items-center gap-3"
+      >
+        <span className="text-xs text-zinc-600 uppercase tracking-[0.2em] font-semibold">
+          Difficulty
+        </span>
+        <div className="flex rounded-xl border border-zinc-700/60 bg-zinc-900/50 p-1 gap-1">
+          {DIFFICULTIES.map((d) => (
+            <button
+              key={d.id}
+              onClick={() => setDifficulty(d.id)}
+              className={`
+                px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer
+                ${difficulty === d.id
+                  ? 'bg-white text-zinc-950'
+                  : 'text-zinc-400 hover:text-white hover:bg-white/5'
+                }
+              `}
+            >
+              <span className="block">{d.label}</span>
+              <span className={`block text-[10px] font-normal ${difficulty === d.id ? 'text-zinc-600' : 'text-zinc-600'}`}>
+                {d.hint}
+              </span>
+            </button>
+          ))}
+        </div>
       </motion.div>
 
       {/* CTA Button */}
