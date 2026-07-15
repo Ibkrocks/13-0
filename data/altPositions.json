@@ -255,7 +255,6 @@
   "bayern-2011-12-gustavo": ["CM"],
   "bayern-2011-12-tymoschuk": ["CB"],
 
-  "chelsea-2011-12-cahill": ["RB"],
   "chelsea-2011-12-luiz": ["CDM"],
   "chelsea-2011-12-ivanovic": ["CB"],
   "chelsea-2011-12-lampard": ["CAM"],
@@ -361,7 +360,6 @@
   "bayern-2012-13-shaqiri": ["RW", "CAM"],
   "bayern-2012-13-mandzukic": ["LW"],
 
-  "chelsea-2012-13-cahill": ["RB"],
   "chelsea-2012-13-luiz": ["CDM"],
   "chelsea-2012-13-ivanovic": ["CB"],
   "chelsea-2012-13-azpilicueta": ["LB", "CB"],
@@ -399,7 +397,6 @@
   "man-utd-2012-13-welbeck": ["LW", "RW"],
 
   "real-madrid-2012-13-sergio-ramos": ["RB"],
-  "real-madrid-2012-13-varane": ["CDM"],
   "real-madrid-2012-13-marcelo": ["LM"],
   "real-madrid-2012-13-arbeloa": ["LB"],
   "real-madrid-2012-13-coentrao": ["LM"],
@@ -435,7 +432,6 @@
   "ajax-2013-14-fischer": ["RW"],
   "ajax-2013-14-bojan": ["RW", "LW"],
 
-  "arsenal-2013-14-koscielny": ["RB"],
   "arsenal-2013-14-sagna": ["CB"],
   "arsenal-2013-14-monreal": ["CB"],
   "arsenal-2013-14-arteta": ["CDM", "CAM"],
@@ -476,7 +472,6 @@
   "bayern-2013-14-thiago": ["CDM", "CAM"],
   "bayern-2013-14-mandzukic": ["LW"],
 
-  "chelsea-2013-14-cahill": ["RB"],
   "chelsea-2013-14-luiz": ["CDM"],
   "chelsea-2013-14-ivanovic": ["CB"],
   "chelsea-2013-14-azpilicueta": ["LB", "CB"],
