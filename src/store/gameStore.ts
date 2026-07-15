@@ -110,7 +110,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
     if (idx === -1) return
     if (draftSlots[idx].player !== null) return
     if (!isEligibleFor(player, draftSlots[idx].position)) return
-    if (draftSlots.some((s) => s.player?.id === playerId)) return
+    // Same person can appear under multiple club-seasons with different ids —
+    // dedupe by name so e.g. Schweinsteiger 2012-13 and 2013-14 can't both be drafted
+    if (draftSlots.some((s) => s.player?.id === playerId || s.player?.name === player.name)) return
 
     const updatedSlots = draftSlots.map((slot, i) =>
       i === idx ? { ...slot, player, clubSeason: currentSpin } : slot

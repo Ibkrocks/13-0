@@ -7,15 +7,15 @@ import { getEligiblePositions } from '@/lib/eligibility'
 type Props = {
   clubSeason: ClubSeason
   emptyPositions: Position[]        // positions of the still-empty slots
-  draftedPlayerIds: Set<string>
+  draftedPlayerNames: Set<string>   // by name — same person has a different id per club-season
   onPick: (playerId: string) => void
 }
 
-export default function PlayerList({ clubSeason, emptyPositions, draftedPlayerIds, onPick }: Props) {
+export default function PlayerList({ clubSeason, emptyPositions, draftedPlayerNames, onPick }: Props) {
   const rows = useMemo(() => {
     const emptySet = new Set(emptyPositions)
     const withState = clubSeason.players.map((player) => {
-      const state: PickState = draftedPlayerIds.has(player.id)
+      const state: PickState = draftedPlayerNames.has(player.name)
         ? 'taken'
         : getEligiblePositions(player).some((pos) => emptySet.has(pos))
           ? 'pickable'
@@ -27,7 +27,7 @@ export default function PlayerList({ clubSeason, emptyPositions, draftedPlayerId
       if (order[a.state] !== order[b.state]) return order[a.state] - order[b.state]
       return b.player.rating - a.player.rating
     })
-  }, [clubSeason.players, emptyPositions, draftedPlayerIds])
+  }, [clubSeason.players, emptyPositions, draftedPlayerNames])
 
   return (
     <div className="flex flex-col gap-2 w-full max-w-md max-h-[50vh] overflow-y-auto pr-1">

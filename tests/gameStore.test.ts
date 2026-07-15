@@ -102,6 +102,26 @@ describe('draftPlayerToSlot', () => {
     expect(filled).toHaveLength(1)
   })
 
+  it('rejects the same person from a different club-season (same name, different id)', () => {
+    useGameStore.getState().selectFormation('4-3-3')
+    const slots = useGameStore.getState().draftSlots
+    const cmSlots = slots.filter((s) => s.position === 'CM')
+    expect(cmSlots.length).toBeGreaterThanOrEqual(2)
+
+    const schweini2012: Player = { ...mkPlayer('bayern-2012-13-schweinsteiger', 'CM'), name: 'Bastian Schweinsteiger' }
+    const schweini2013: Player = { ...mkPlayer('bayern-2013-14-schweinsteiger', 'CM'), name: 'Bastian Schweinsteiger' }
+
+    useGameStore.getState().setCurrentSpin({ ...testClub, season: '2012-13', players: [schweini2012] })
+    useGameStore.getState().draftPlayerToSlot(schweini2012.id, cmSlots[0].slotId)
+
+    useGameStore.getState().setCurrentSpin({ ...testClub, season: '2013-14', players: [schweini2013] })
+    useGameStore.getState().draftPlayerToSlot(schweini2013.id, cmSlots[1].slotId)
+
+    const filled = useGameStore.getState().draftSlots.filter((s) => s.player !== null)
+    expect(filled).toHaveLength(1)
+    expect(filled[0].player?.id).toBe('bayern-2012-13-schweinsteiger')
+  })
+
   it('advances to reordering when the 11th slot fills', () => {
     useGameStore.getState().selectFormation('4-3-3')
     const slots = useGameStore.getState().draftSlots

@@ -25,8 +25,9 @@ export default function DraftScreen() {
 
   const filledCount = draftSlots.filter((s) => s.player !== null).length
 
-  const draftedPlayerIds = useMemo(
-    () => new Set(draftSlots.filter((s) => s.player !== null).map((s) => s.player!.id)),
+  // Dedupe by name, not id — the same person has a different id per club-season
+  const draftedPlayerNames = useMemo(
+    () => new Set(draftSlots.filter((s) => s.player !== null).map((s) => s.player!.name)),
     [draftSlots]
   )
 
@@ -41,10 +42,10 @@ export default function DraftScreen() {
     const emptySet = new Set(emptyPositions)
     return !landedCS.players.some(
       (p) =>
-        !draftedPlayerIds.has(p.id) &&
+        !draftedPlayerNames.has(p.name) &&
         getEligiblePositions(p).some((pos) => emptySet.has(pos))
     )
-  }, [landedCS, emptyPositions, draftedPlayerIds])
+  }, [landedCS, emptyPositions, draftedPlayerNames])
 
   const resetMachine = () => {
     setLandedCS(null)
@@ -143,7 +144,7 @@ export default function DraftScreen() {
             <PlayerList
               clubSeason={landedCS}
               emptyPositions={emptyPositions}
-              draftedPlayerIds={draftedPlayerIds}
+              draftedPlayerNames={draftedPlayerNames}
               onPick={handlePickPlayer}
             />
 
