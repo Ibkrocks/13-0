@@ -130,10 +130,12 @@ Top to bottom:
 3. **XI recap**: formation name + all 11 players — name, rating, club-season,
    position slot, and G/A totals.
 4. **Group table** (static repeat of the reveal table).
-5. **Full match list**: every match — stage label, opponent club-season,
+5. **Knockout bracket** (static repeat of your path — only when you reached
+   the knockouts).
+6. **Full match list**: every match — stage label, opponent club-season,
    score, ET/pens/aggregate-out markers. Tapping a match expands it to show
    its scorers ("Ronaldo (Messi)" style rows, one per goal).
-6. **Play Again** button → `resetGame()` → formation screen.
+7. **Play Again** button → `resetGame()` → formation screen.
    (Note: `resetGame` currently resets difficulty to Normal — accepted.)
 
 ## 4. Components (`src/components/results/`)
