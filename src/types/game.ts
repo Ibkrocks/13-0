@@ -111,3 +111,29 @@ export type SimulationResult = {
     goalsAgainst: number
   }
 }
+
+export type MatchGoal = {
+  scorerId: string            // drafted player id
+  assistId: string | null     // null = unassisted; never equals scorerId
+}
+
+export type GroupTableRow = {
+  team: string          // display name; yours is 'Your XI'
+  rating: number        // opponent rating; your team OVR for your row
+  isYou: boolean
+  played: number
+  won: number
+  drawn: number
+  lost: number
+  goalsFor: number
+  goalsAgainst: number
+  goalDifference: number
+  points: number
+}
+
+export type PlayerSeasonStats = {
+  playerId: string
+  name: string
+  goals: number
+  assists: number
+}
