@@ -32,7 +32,6 @@ export default function SimulateScreen() {
 
     const timeout = setTimeout(() => {
       clearInterval(interval)
-      console.log('Simulation Result:', result)
       setSimulationResult(result)
     }, totalDuration)
 

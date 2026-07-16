@@ -4,6 +4,7 @@ import FormationPicker from '@/components/formation/FormationPicker'
 import DraftScreen from '@/components/draft/DraftScreen'
 import ReorderScreen from '@/components/reorder/ReorderScreen'
 import SimulateScreen from '@/components/simulate/SimulateScreen'
+import ResultsScreen from '@/components/results/ResultsScreen'
 
 export default function Home() {
   const phase = useGameStore((s) => s.phase)
@@ -12,6 +13,7 @@ export default function Home() {
   if (phase === 'drafting') return <DraftScreen />
   if (phase === 'reordering') return <ReorderScreen />
   if (phase === 'simulating') return <SimulateScreen />
+  if (phase === 'results') return <ResultsScreen />
 
   // Placeholder for phases we'll build later
   return (
