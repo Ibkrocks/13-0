@@ -46,6 +46,25 @@ describe('buildKnockoutTies', () => {
     expect(ties).toHaveLength(1)
     expect(ties[0]).toMatchObject({ round: 'Final', aggMe: 2, aggOpp: 1, decidedBy: '90min', won: true })
   })
+
+  it('flags aggregate losses', () => {
+    const ties = buildKnockoutTies([
+      ...groupMatches,
+      mkMatch('r16_leg1', 0, 2),
+      mkMatch('r16_leg2', 1, 0, { aggregateOut: true }),
+    ])
+    expect(ties).toHaveLength(1)
+    expect(ties[0]).toMatchObject({ round: 'R16', aggMe: 1, aggOpp: 2, decidedBy: 'aggregate', won: false })
+  })
+
+  it('flags penalty wins from the deciding leg', () => {
+    const ties = buildKnockoutTies([
+      mkMatch('sf_leg1', 1, 1),
+      mkMatch('sf_leg2', 2, 2, { extraTime: true, penalties: true, penaltyWin: true }),
+    ])
+    expect(ties).toHaveLength(1)
+    expect(ties[0]).toMatchObject({ round: 'SF', aggMe: 3, aggOpp: 3, decidedBy: 'pens', won: true })
+  })
 })
 
 describe('labels', () => {

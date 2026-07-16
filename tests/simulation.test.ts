@@ -134,6 +134,12 @@ describe('goal attribution in simulation', () => {
       const totalGoals = r.playerStats.reduce((s, p) => s + p.goals, 0)
       const matchGoals = r.matches.reduce((s, m) => s + m.goals.length, 0)
       expect(totalGoals).toBe(matchGoals)
+      const totalAssists = r.playerStats.reduce((s, p) => s + p.assists, 0)
+      const matchAssists = r.matches.reduce(
+        (s, m) => s + m.goals.filter((g) => g.assistId !== null).length,
+        0,
+      )
+      expect(totalAssists).toBe(matchAssists)
       for (let k = 0; k < r.playerStats.length - 1; k++) {
         const a = r.playerStats[k], b = r.playerStats[k + 1]
         expect(b.goals - a.goals || b.assists - a.assists).toBeLessThanOrEqual(0)

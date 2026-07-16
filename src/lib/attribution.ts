@@ -25,7 +25,7 @@ function weightedPick(pool: Weighted[]): string | null {
   let r = Math.random() * total
   for (const e of pool) {
     r -= e.weight
-    if (r <= 0) return e.id
+    if (r < 0) return e.id
   }
   return pool[pool.length - 1].id
 }
