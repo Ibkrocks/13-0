@@ -6,8 +6,11 @@ import type {
   TeamStrength,
   SimulationResult,
   Player,
+  GroupTableRow,
+  PlayerSeasonStats,
 } from '@/types/game'
 import { POSITION_GROUPS } from '@/lib/positionUtils'
+import { attributeGoals } from '@/lib/attribution'
 import playersData from '../../data/players.json'
 
 const ALL_CLUB_SEASONS = playersData as ClubSeason[]
@@ -153,6 +156,65 @@ function simulatePenalties(myStrength: TeamStrength, opp: Opponent): boolean {
   return Math.random() < Math.max(0.3, Math.min(0.7, winProb))
 }
 
+// ─── Group standings ─────────────────────────────────────────────────────────
+
+/** Opponent-vs-opponent group match; home side gets +4 attack / +3 defense. */
+function simulateOpponentMatch(home: Opponent, away: Opponent): { homeGoals: number; awayGoals: number } {
+  const homeXG = xG(home.attack + 4, away.defense)
+  const awayXG = xG(away.attack, home.defense + 3)
+  return { homeGoals: poissonGoals(homeXG), awayGoals: poissonGoals(awayXG) }
+}
+
+type StandingAcc = {
+  team: string
+  rating: number
+  isYou: boolean
+  won: number
+  drawn: number
+  lost: number
+  goalsFor: number
+  goalsAgainst: number
+}
+
+function newAcc(team: string, rating: number, isYou: boolean): StandingAcc {
+  return { team, rating, isYou, won: 0, drawn: 0, lost: 0, goalsFor: 0, goalsAgainst: 0 }
+}
+
+function applyResult(a: StandingAcc, b: StandingAcc, aGoals: number, bGoals: number): void {
+  a.goalsFor += aGoals
+  a.goalsAgainst += bGoals
+  b.goalsFor += bGoals
+  b.goalsAgainst += aGoals
+  if (aGoals > bGoals) { a.won++; b.lost++ }
+  else if (aGoals < bGoals) { a.lost++; b.won++ }
+  else { a.drawn++; b.drawn++ }
+}
+
+/** Points → goal difference → goals for → rating, all descending. */
+function finalizeTable(accs: StandingAcc[]): GroupTableRow[] {
+  const rows: GroupTableRow[] = accs.map((a) => ({
+    team: a.team,
+    rating: a.rating,
+    isYou: a.isYou,
+    played: a.won + a.drawn + a.lost,
+    won: a.won,
+    drawn: a.drawn,
+    lost: a.lost,
+    goalsFor: a.goalsFor,
+    goalsAgainst: a.goalsAgainst,
+    goalDifference: a.goalsFor - a.goalsAgainst,
+    points: a.won * 3 + a.drawn,
+  }))
+  rows.sort(
+    (x, y) =>
+      y.points - x.points ||
+      y.goalDifference - x.goalDifference ||
+      y.goalsFor - x.goalsFor ||
+      y.rating - x.rating,
+  )
+  return rows
+}
+
 // ─── Full simulation ─────────────────────────────────────────────────────────
 
 export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
@@ -180,11 +242,12 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
     { opp: groupOpponents[2], home: true,  stage: 'group_6' },
   ]
 
-  let groupPoints = 0
+  const myAcc = newAcc('Your XI', Math.round(strength.overall), true)
+  const oppAccs = groupOpponents.map((o) => newAcc(o.name, o.rating, false))
+
   for (const { opp, home, stage } of groupSchedule) {
     const result = simulateMatch(strength, opp, home ? 1 : -1)
-    if (result.myGoals > result.oppGoals)  groupPoints += 3
-    if (result.myGoals === result.oppGoals) groupPoints += 1
+    applyResult(myAcc, oppAccs[groupOpponents.indexOf(opp)], result.myGoals, result.oppGoals)
 
     matches.push({
       stage,
@@ -192,6 +255,7 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
       opponentRating: opp.rating,
       yourGoals: result.myGoals,
       opponentGoals: result.oppGoals,
+      goals: attributeGoals(draftSlots, result.myGoals),
       extraTime: false,
       penalties: false,
       penaltyWin: null,
@@ -199,8 +263,19 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
     })
   }
 
-  // Fail to qualify if fewer than 4 points (bottom of group)
-  if (groupPoints < 4) {
+  // The other three teams play each other home and away (6 more matches)
+  for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+      if (i === j) continue
+      const r = simulateOpponentMatch(groupOpponents[i], groupOpponents[j])
+      applyResult(oppAccs[i], oppAccs[j], r.homeGoals, r.awayGoals)
+    }
+  }
+
+  const groupTable = finalizeTable([myAcc, ...oppAccs])
+
+  // Qualification: finish in the top 2 of the table
+  if (groupTable.findIndex((row) => row.isYou) > 1) {
     eliminated = true
     exitStage = 'group_6'
   }
@@ -226,6 +301,7 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
         opponentRating: opp.rating,
         yourGoals: l1.myGoals,
         opponentGoals: l1.oppGoals,
+        goals: attributeGoals(draftSlots, l1.myGoals),
         extraTime: false,
         penalties: false,
         penaltyWin: null,
@@ -264,6 +340,7 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
         opponentRating: opp.rating,
         yourGoals: l2.myGoals,
         opponentGoals: l2.oppGoals,
+        goals: attributeGoals(draftSlots, l2.myGoals),
         extraTime,
         penalties,
         penaltyWin,
@@ -303,6 +380,7 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
       opponentRating: opp.rating,
       yourGoals: f.myGoals,
       opponentGoals: f.oppGoals,
+      goals: attributeGoals(draftSlots, f.myGoals),
       extraTime,
       penalties,
       penaltyWin,
@@ -342,8 +420,37 @@ export function runSimulation(draftSlots: DraftSlot[]): SimulationResult {
       ? 'group_exit'
       : 'eliminated'
 
+  // ── Per-player season stats ───────────────────────────────────────────────
+
+  const statsById = new Map<string, PlayerSeasonStats>()
+  for (const slot of draftSlots) {
+    if (slot.player) {
+      statsById.set(slot.player.id, {
+        playerId: slot.player.id,
+        name: slot.player.name,
+        goals: 0,
+        assists: 0,
+      })
+    }
+  }
+  for (const m of matches) {
+    for (const g of m.goals) {
+      const scorer = statsById.get(g.scorerId)
+      if (scorer) scorer.goals++
+      if (g.assistId) {
+        const assister = statsById.get(g.assistId)
+        if (assister) assister.assists++
+      }
+    }
+  }
+  const playerStats = [...statsById.values()].sort(
+    (a, b) => b.goals - a.goals || b.assists - a.assists,
+  )
+
   return {
     teamStrength: strength,
+    groupTable,
+    playerStats,
     matches,
     outcome,
     exitStage,

@@ -80,6 +80,7 @@ export type MatchResult = {
   opponentRating: number      // average rating 0–99
   yourGoals: number
   opponentGoals: number
+  goals: MatchGoal[]          // your goals in order; length === yourGoals
   extraTime: boolean
   penalties: boolean
   penaltyWin: boolean | null  // null if no penalties
@@ -99,6 +100,8 @@ export type SimulationOutcome = 'champion' | 'eliminated' | 'group_exit'
 
 export type SimulationResult = {
   teamStrength: TeamStrength
+  groupTable: GroupTableRow[]      // final 4-team standings, sorted
+  playerStats: PlayerSeasonStats[] // per drafted player, goals desc then assists desc
   matches: MatchResult[]
   outcome: SimulationOutcome
   exitStage?: MatchStage        // which stage they went out at (if eliminated)
