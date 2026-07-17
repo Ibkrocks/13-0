@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { useGameStore } from '@/store/gameStore'
-import { isEligibleFor } from '@/lib/eligibility'
+import { isEligibleForSlot } from '@/lib/eligibility'
 import PlayerNode from './PlayerNode'
 
 export default function PitchView() {
@@ -15,8 +15,8 @@ export default function PitchView() {
     if (slotId === selectedSlot.slotId) return true
     const target = draftSlots.find((s) => s.slotId === slotId)
     if (!target) return false
-    if (selectedSlot.player && !isEligibleFor(selectedSlot.player, target.position)) return false
-    if (target.player && !isEligibleFor(target.player, selectedSlot.position)) return false
+    if (selectedSlot.player && !isEligibleForSlot(selectedSlot.player, target.position)) return false
+    if (target.player && !isEligibleForSlot(target.player, selectedSlot.position)) return false
     return true
   }
 

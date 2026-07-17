@@ -2,7 +2,7 @@
 import { useMemo } from 'react'
 import type { ClubSeason, Position } from '@/types/game'
 import PlayerCard, { type PickState } from './PlayerCard'
-import { getEligiblePositions } from '@/lib/eligibility'
+import { isEligibleForSlot } from '@/lib/eligibility'
 
 type Props = {
   clubSeason: ClubSeason
@@ -13,11 +13,10 @@ type Props = {
 
 export default function PlayerList({ clubSeason, emptyPositions, draftedPlayerNames, onPick }: Props) {
   const rows = useMemo(() => {
-    const emptySet = new Set(emptyPositions)
     const withState = clubSeason.players.map((player) => {
       const state: PickState = draftedPlayerNames.has(player.name)
         ? 'taken'
-        : getEligiblePositions(player).some((pos) => emptySet.has(pos))
+        : emptyPositions.some((slotPos) => isEligibleForSlot(player, slotPos))
           ? 'pickable'
           : 'ineligible'
       return { player, state }

@@ -2,7 +2,7 @@
 import { useState, useMemo } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useGameStore } from '@/store/gameStore'
-import { getEligiblePositions } from '@/lib/eligibility'
+import { isEligibleForSlot } from '@/lib/eligibility'
 import type { ClubSeason, Player } from '@/types/game'
 import SlotMachine from './SlotMachine'
 import PlayerList from './PlayerList'
@@ -39,11 +39,10 @@ export default function DraftScreen() {
   // Dead spin: nobody in the landed squad can fill any open slot
   const isDeadSpin = useMemo(() => {
     if (!landedCS) return false
-    const emptySet = new Set(emptyPositions)
     return !landedCS.players.some(
       (p) =>
         !draftedPlayerNames.has(p.name) &&
-        getEligiblePositions(p).some((pos) => emptySet.has(pos))
+        emptyPositions.some((slotPos) => isEligibleForSlot(p, slotPos))
     )
   }, [landedCS, emptyPositions, draftedPlayerNames])
 

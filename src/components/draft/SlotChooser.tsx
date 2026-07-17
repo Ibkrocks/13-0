@@ -2,7 +2,7 @@
 import { motion } from 'framer-motion'
 import type { DraftSlot, Player } from '@/types/game'
 import { POSITION_LABELS, ratingColor } from '@/lib/positionUtils'
-import { isEligibleFor } from '@/lib/eligibility'
+import { isEligibleForSlot } from '@/lib/eligibility'
 
 type Props = {
   player: Player
@@ -13,7 +13,7 @@ type Props = {
 
 export default function SlotChooser({ player, draftSlots, onChoose, onCancel }: Props) {
   const options = draftSlots.filter(
-    (s) => s.player === null && isEligibleFor(player, s.position)
+    (s) => s.player === null && isEligibleForSlot(player, s.position)
   )
 
   return (

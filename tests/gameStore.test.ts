@@ -156,3 +156,53 @@ describe('swapPositions eligibility guard', () => {
     expect(after.find((s) => s.slotId === stSlot.slotId)!.player?.id).toBe('t-st')
   })
 })
+
+describe('wingback slots', () => {
+  it('3-4-3 and 3-5-2 expose LWB/RWB slots', () => {
+    useGameStore.getState().selectFormation('3-4-3')
+    let slots = useGameStore.getState().draftSlots
+    expect(slots.filter((s) => s.position === 'LWB')).toHaveLength(1)
+    expect(slots.filter((s) => s.position === 'RWB')).toHaveLength(1)
+
+    useGameStore.getState().resetGame()
+    useGameStore.getState().selectFormation('3-5-2')
+    slots = useGameStore.getState().draftSlots
+    expect(slots.filter((s) => s.position === 'LWB')).toHaveLength(1)
+    expect(slots.filter((s) => s.position === 'RWB')).toHaveLength(1)
+  })
+
+  it('drafts a natural LB into the LWB slot', () => {
+    useGameStore.getState().selectFormation('3-4-3')
+    const lwb = useGameStore.getState().draftSlots.find((s) => s.position === 'LWB')!
+    useGameStore.getState().setCurrentSpin({ ...testClub, players: [mkPlayer('t-lb2', 'LB')] })
+    useGameStore.getState().draftPlayerToSlot('t-lb2', lwb.slotId)
+    const after = useGameStore.getState().draftSlots.find((s) => s.slotId === lwb.slotId)!
+    expect(after.player?.id).toBe('t-lb2')
+  })
+
+  it('rejects a natural LW from the LWB slot', () => {
+    useGameStore.getState().selectFormation('3-4-3')
+    const lwb = useGameStore.getState().draftSlots.find((s) => s.position === 'LWB')!
+    useGameStore.getState().setCurrentSpin({ ...testClub, players: [mkPlayer('t-lw2', 'LW')] })
+    useGameStore.getState().draftPlayerToSlot('t-lw2', lwb.slotId)
+    const after = useGameStore.getState().draftSlots.find((s) => s.slotId === lwb.slotId)!
+    expect(after.player).toBeNull()
+  })
+
+  it('blocks a reorder swap that would put a CB at wingback', () => {
+    useGameStore.getState().selectFormation('3-4-3')
+    const slots = useGameStore.getState().draftSlots
+    const lwb = slots.find((s) => s.position === 'LWB')!
+    const cb = slots.find((s) => s.position === 'CB')!
+
+    useGameStore.getState().setCurrentSpin({ ...testClub, players: [mkPlayer('t-lb3', 'LB')] })
+    useGameStore.getState().draftPlayerToSlot('t-lb3', lwb.slotId)
+    useGameStore.getState().setCurrentSpin({ ...testClub, players: [mkPlayer('t-cb3', 'CB')] })
+    useGameStore.getState().draftPlayerToSlot('t-cb3', cb.slotId)
+
+    useGameStore.getState().swapPositions(lwb.slotId, cb.slotId)
+    const after = useGameStore.getState().draftSlots
+    expect(after.find((s) => s.slotId === lwb.slotId)!.player?.id).toBe('t-lb3')
+    expect(after.find((s) => s.slotId === cb.slotId)!.player?.id).toBe('t-cb3')
+  })
+})

@@ -9,7 +9,7 @@ import type {
   SimulationResult,
 } from '@/types/game'
 import { getFormation } from '@/data/formations'
-import { isEligibleFor } from '@/lib/eligibility'
+import { isEligibleForSlot } from '@/lib/eligibility'
 
 const RESPIN_BUDGET: Record<Difficulty, number> = {
   easy: Infinity,
@@ -109,7 +109,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const idx = draftSlots.findIndex((s) => s.slotId === slotId)
     if (idx === -1) return
     if (draftSlots[idx].player !== null) return
-    if (!isEligibleFor(player, draftSlots[idx].position)) return
+    if (!isEligibleForSlot(player, draftSlots[idx].position)) return
     // Same person can appear under multiple club-seasons with different ids —
     // dedupe by name so e.g. Schweinsteiger 2012-13 and 2013-14 can't both be drafted
     if (draftSlots.some((s) => s.player?.id === playerId || s.player?.name === player.name)) return
@@ -141,8 +141,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
     const a = draftSlots[idxA]
     const b = draftSlots[idxB]
     // Both players (when present) must be able to play the other slot
-    if (a.player && !isEligibleFor(a.player, b.position)) return
-    if (b.player && !isEligibleFor(b.player, a.position)) return
+    if (a.player && !isEligibleForSlot(a.player, b.position)) return
+    if (b.player && !isEligibleForSlot(b.player, a.position)) return
 
     const updated = [...draftSlots]
     updated[idxA] = { ...a, player: b.player, clubSeason: b.clubSeason }
