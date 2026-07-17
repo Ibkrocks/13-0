@@ -30,7 +30,10 @@ The two slot kinds mean different things and get different fixes:
 - `POSITION_LABELS`: LWB → `'Left Wing-Back'`, RWB → `'Right Wing-Back'`.
 - `src/data/formations.ts`: 3-4-3's left-wide slot becomes position `LWB`
   (slot id `lwb`), right-wide becomes `RWB` (slot id `rwb`). Pitch x/y
-  coordinates unchanged. No other formation changes.
+  coordinates unchanged.
+- 3-5-2's wide slots (already named `rwb`/`lwb` in the code but typed RB/LB)
+  become `RWB`/`LWB` as well — same wingback semantics, same acceptance.
+  No other formation changes.
 
 ### Slot acceptance map
 
