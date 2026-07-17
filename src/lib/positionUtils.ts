@@ -5,6 +5,8 @@ export const POSITION_LABELS: Record<Position, string> = {
   CB: 'Centre Back',
   LB: 'Left Back',
   RB: 'Right Back',
+  LWB: 'Left Wing-Back',
+  RWB: 'Right Wing-Back',
   CDM: 'Defensive Midfielder',
   CM: 'Central Midfielder',
   CAM: 'Attacking Midfielder',
@@ -17,7 +19,7 @@ export const POSITION_LABELS: Record<Position, string> = {
 
 export const POSITION_GROUPS: Record<Position, 'GK' | 'DEF' | 'MID' | 'ATT'> = {
   GK: 'GK',
-  CB: 'DEF', LB: 'DEF', RB: 'DEF',
+  CB: 'DEF', LB: 'DEF', RB: 'DEF', LWB: 'DEF', RWB: 'DEF',
   CDM: 'MID', CM: 'MID', CAM: 'MID', LM: 'MID', RM: 'MID',
   LW: 'ATT', RW: 'ATT', ST: 'ATT',
 }

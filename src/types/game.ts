@@ -5,6 +5,7 @@ export type RatingSource = 'fifaindex' | 'fm_db' | 'estimated'
 export type Position =
   | 'GK'
   | 'CB' | 'LB' | 'RB'
+  | 'LWB' | 'RWB'          // slot-only wingbacks — no player carries these
   | 'CDM' | 'CM' | 'CAM' | 'LM' | 'RM'
   | 'LW' | 'RW' | 'ST'
 
