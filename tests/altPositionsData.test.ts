@@ -46,3 +46,22 @@ describe('altPositions.json data quality', () => {
     expect(entries.length).toBeGreaterThanOrEqual(80)
   })
 })
+
+describe('wide-mid coverage (LM/RM)', () => {
+  const eligibleFor = (p: { id: string; position: string }, pos: string) =>
+    p.position === pos ||
+    ((altPositions as Record<string, string[]>)[p.id] ?? []).includes(pos)
+
+  it('has at least 90 LM-eligible and 90 RM-eligible players', () => {
+    const all = clubs.flatMap((cs) => cs.players)
+    expect(all.filter((p) => eligibleFor(p, 'LM')).length).toBeGreaterThanOrEqual(90)
+    expect(all.filter((p) => eligibleFor(p, 'RM')).length).toBeGreaterThanOrEqual(90)
+  })
+
+  it('leaves at most 6 club-seasons without an LM- or RM-eligible player', () => {
+    const lacking = (pos: string) =>
+      clubs.filter((cs) => !cs.players.some((p) => eligibleFor(p, pos))).length
+    expect(lacking('LM')).toBeLessThanOrEqual(6)
+    expect(lacking('RM')).toBeLessThanOrEqual(6)
+  })
+})

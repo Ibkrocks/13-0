@@ -51,4 +51,12 @@ describe('players.json name consistency', () => {
     }
     expect(violations).toEqual([])
   })
+
+  it('no player naturally plays a slot-only position (LWB/RWB)', () => {
+    for (const cs of clubs) {
+      for (const p of cs.players) {
+        expect(['LWB', 'RWB'], p.id).not.toContain(p.position)
+      }
+    }
+  })
 })
