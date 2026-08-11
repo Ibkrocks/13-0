@@ -29,9 +29,10 @@ export type ClubSeason = {
 // ─── Formation types ────────────────────────────────────────────────────────
 
 export type FormationName =
-  | '4-3-3'
-  | '4-2-3-1'
-  | '4-1-2-1-2'
+  | '4-3-3 Flat' | '4-3-3 Holding' | '4-3-3 Attack'
+  | '4-2-3-1 Wide' | '4-2-3-1 Narrow' | '4-2-3-1 Wingers'
+  | '4-1-2-1-2 Narrow' | '4-1-2-1-2 Wide'
+  | '4-4-2 Flat'
   | '3-4-3'
   | '3-5-2'
   | '4-5-1'
@@ -45,7 +46,10 @@ export type PositionSlot = {
 }
 
 export type FormationDefinition = {
-  name: FormationName
+  name: FormationName        // unique full display name, e.g. '4-2-3-1 Narrow'
+  family: string             // e.g. '4-2-3-1'
+  variant: string            // e.g. 'Narrow'; single-variant families use 'Classic'
+  isDefault: boolean         // exactly one default per family (the classic look)
   slots: PositionSlot[]
 }
 
