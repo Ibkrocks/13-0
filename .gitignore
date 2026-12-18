@@ -43,3 +43,9 @@ next-env.d.ts
 # data script cache
 /scripts/.cache/
 /scripts/node_modules/
+
+# Local tooling, not part of the game
+/.superpowers/
+/.agents/
+/.claude/skills/
+/skills-lock.json

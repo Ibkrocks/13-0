@@ -16,6 +16,7 @@ export function normaliseName(name: string): string {
     .replace(/ł/gi, 'l')
     .replace(/ı/g, 'i')
     .toLowerCase()
+    .replace(/-/g, ' ')
     .replace(/[^a-z ]/g, '')
     .replace(/ue/g, 'u')
     .replace(/oe/g, 'o')
