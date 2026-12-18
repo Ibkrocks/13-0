@@ -121,7 +121,7 @@ export default function PitchView() {
       {/* Swap hint — shown when a player is selected */}
       {selectedSlotId && (
         <div className="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-black/60 backdrop-blur-sm border border-white/20 text-white text-[11px] whitespace-nowrap z-20">
-          Tap a highlighted player to swap · dimmed players can't play that position
+          Tap a highlighted player to swap · dimmed players can&apos;t play that position
         </div>
       )}
     </div>
