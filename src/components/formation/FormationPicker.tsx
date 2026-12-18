@@ -36,7 +36,9 @@ export default function FormationPicker() {
   return (
     <GameFrame className="landing">
       <header className="landing-head">
-        <div className="gf-logo landing-logo">13–0</div>
+        {/* A plain link (not next/link) so clicking it reloads the page fresh */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- a full reload is intended */}
+        <a href="/" className="gf-logo landing-logo" aria-label="13–0, reload the home page">13–0</a>
         <div className="landing-tag gf-dim">Build your dream XI. Go unbeaten.</div>
       </header>
       <div className="landing-help"><HowToPlay /></div>

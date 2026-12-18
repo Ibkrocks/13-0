@@ -266,7 +266,8 @@ button.fut[data-empty]:not(.fut-glow) { cursor: default; }
 
 /* ─── Landing (FormationPicker) ───────────────────────────────────────── */
 .landing { display: flex; flex-direction: column; gap: calc(var(--u) * 3); padding: calc(var(--u) * 4) calc(var(--u) * 4) calc(var(--u) * 6); }
-.landing-logo { font-size: calc(var(--u) * 6.4); }
+.landing-logo { font-size: calc(var(--u) * 6.4); display: inline-block; text-decoration: none; transition: filter .15s, text-shadow .15s; }
+.landing-logo:hover, .landing-logo:focus-visible { filter: brightness(1.1); text-shadow: 0 0 calc(var(--u) * 1.6) rgba(241,213,122,.55); }
 .landing-tag { font-size: calc(var(--u) * 1.15); margin-top: calc(var(--u) * .6); letter-spacing: calc(var(--u) * .08); text-transform: uppercase; white-space: nowrap; }
 .landing-fam-list, .landing-diffs { display: grid; gap: calc(var(--u) * .7); margin-top: calc(var(--u) * 1); }
 .landing-fam-list { grid-template-columns: 1fr 1fr; }
