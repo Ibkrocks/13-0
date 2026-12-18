@@ -73,14 +73,14 @@ export default function DraftScreen() {
   if (!selectedFormation) return null
 
   return (
-    <GameFrame className="draft">
-      <header className="draft-bar">
-        <span className="gf-logo draft-logo">13–0</span>
+    <GameFrame className="gf-split">
+      <header className="gf-bar">
+        <span className="gf-logo gf-bar-logo">13–0</span>
         <span>Pick <b>{Math.min(filledCount + 1, 11)}</b> of 11</span>
         <span className="gf-dim">{DIFFICULTY_NAME[difficulty]} · <b>{respinLabel}</b> re-spins left</span>
       </header>
 
-      <div className="draft-pitch-wrap">
+      <div className="gf-left">
         <DraftPitch
           formation={selectedFormation}
           draftSlots={draftSlots}
@@ -89,7 +89,7 @@ export default function DraftScreen() {
         />
       </div>
 
-      <section className="draft-panel" aria-label="Squad">
+      <section className="gf-panel" aria-label="Squad">
         <div className="phead">
           <div className="phead-grow">
             <div className="phead-club">{landedCS ? landedCS.club : 'Spin for a club'}</div>

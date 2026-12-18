@@ -9,10 +9,10 @@ type Props = {
   playerNames: Record<string, string>
 }
 
-function resultAccent(m: MatchResult): string {
-  if (m.yourGoals > m.opponentGoals) return 'text-emerald-400'
-  if (m.yourGoals < m.opponentGoals) return 'text-rose-400'
-  return 'text-zinc-400'
+export function resultClass(m: MatchResult): string {
+  if (m.yourGoals > m.opponentGoals) return 'res-w'
+  if (m.yourGoals < m.opponentGoals) return 'res-l'
+  return 'res-d'
 }
 
 function markers(m: MatchResult): string[] {
@@ -23,29 +23,28 @@ function markers(m: MatchResult): string[] {
   return out
 }
 
+/** Every match; tap one to see who scored. */
 export default function MatchList({ matches, playerNames }: Props) {
   const [expanded, setExpanded] = useState<number | null>(null)
 
   return (
-    <div className="w-full max-w-md">
-      <p className="text-zinc-600 text-xs uppercase tracking-widest mb-2">All Matches</p>
-      <div className="rounded-xl border border-zinc-800 divide-y divide-zinc-800/60">
+    <div>
+      <p className="gf-h">All matches · tap for scorers</p>
+      <div className="gf-box">
         {matches.map((m, i) => (
-          <div key={m.stage}>
+          <div key={m.stage} className="gf-match">
             <button
+              type="button"
               onClick={() => setExpanded(expanded === i ? null : i)}
-              className="w-full flex items-center gap-3 px-4 py-2.5 text-left hover:bg-white/[0.03] cursor-pointer"
+              aria-expanded={expanded === i}
+              className="gf-row"
+              style={{ width: '100%', textAlign: 'left', cursor: 'pointer', background: 'none', color: 'inherit' }}
             >
-              <div className="flex-1 min-w-0">
-                <p className="text-zinc-500 text-[10px] uppercase tracking-wide">{STAGE_LABELS[m.stage]}</p>
-                <p className="text-white text-sm font-semibold truncate">{m.opponent}</p>
-                {markers(m).length > 0 && (
-                  <p className="text-zinc-500 text-[10px]">{markers(m).join(' · ')}</p>
-                )}
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <p className="gf-row-sub">{STAGE_LABELS[m.stage]}{markers(m).length > 0 && ` · ${markers(m).join(' · ')}`}</p>
+                <p style={{ fontWeight: 700, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{m.opponent}</p>
               </div>
-              <span className={`font-mono font-bold text-base ${resultAccent(m)}`}>
-                {m.yourGoals}–{m.opponentGoals}
-              </span>
+              <span className={`gf-score ${resultClass(m)}`}>{m.yourGoals}–{m.opponentGoals}</span>
             </button>
             <AnimatePresence>
               {expanded === i && (
@@ -53,18 +52,16 @@ export default function MatchList({ matches, playerNames }: Props) {
                   initial={{ height: 0, opacity: 0 }}
                   animate={{ height: 'auto', opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
-                  className="overflow-hidden"
+                  style={{ overflow: 'hidden' }}
                 >
-                  <div className="px-4 pb-3 flex flex-col gap-1">
+                  <div className="match-goals">
                     {m.goals.length === 0 ? (
-                      <p className="text-zinc-600 text-xs">No goals scored</p>
+                      <p><span>No goals scored</span></p>
                     ) : (
                       m.goals.map((g, gi) => (
-                        <p key={gi} className="text-zinc-400 text-xs">
+                        <p key={gi}>
                           ⚽ {playerNames[g.scorerId] ?? 'Unknown'}
-                          {g.assistId && (
-                            <span className="text-zinc-600"> ({playerNames[g.assistId] ?? 'Unknown'})</span>
-                          )}
+                          {g.assistId && <span> (assist {playerNames[g.assistId] ?? 'Unknown'})</span>}
                         </p>
                       ))
                     )}

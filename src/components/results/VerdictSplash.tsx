@@ -13,23 +13,18 @@ export default function VerdictSplash({ result, condensed = false }: Props) {
 
   let kicker: string
   let headline: string
-  let accent: string
-  let glow = ''
-
+  let gold = false
   if (is13and0) {
-    kicker = 'PERFECT SEASON'
+    kicker = 'Perfect season'
     headline = '13–0'
-    accent = 'text-yellow-400'
-    glow = 'drop-shadow-[0_0_30px_rgba(250,204,21,0.45)]'
+    gold = true
   } else if (outcome === 'champion') {
-    kicker = 'CHAMPIONS OF EUROPE'
-    headline = '🏆'
-    accent = 'text-white'
-    glow = 'drop-shadow-[0_0_24px_rgba(255,255,255,0.35)]'
+    kicker = 'Champions of Europe'
+    headline = 'Champions'
+    gold = true
   } else {
-    kicker = 'KNOCKED OUT'
+    kicker = 'Knocked out'
     headline = exitLabel(exitStage ?? 'group_6')
-    accent = 'text-zinc-300'
   }
 
   return (
@@ -37,17 +32,11 @@ export default function VerdictSplash({ result, condensed = false }: Props) {
       initial={{ opacity: 0, scale: condensed ? 1 : 0.9 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ type: 'spring', stiffness: 200, damping: 20 }}
-      className="flex flex-col items-center gap-1 text-center"
+      className={`verdict ${gold ? 'gold' : ''} ${condensed ? 'small' : ''}`}
     >
-      <p className={`uppercase tracking-[0.3em] font-semibold ${condensed ? 'text-xs' : 'text-sm'} ${is13and0 ? 'text-yellow-500/80' : 'text-zinc-500'}`}>
-        {kicker}
-      </p>
-      <p className={`font-black tracking-tight ${accent} ${glow} ${condensed ? 'text-4xl' : 'text-7xl'}`}>
-        {headline}
-      </p>
-      {is13and0 && !condensed && (
-        <p className="text-zinc-400 text-sm mt-2">Thirteen games. Thirteen wins. Immortal.</p>
-      )}
+      <p className="verdict-kicker">{kicker}</p>
+      <p className="verdict-head">{headline}</p>
+      {is13and0 && !condensed && <p className="verdict-line">Thirteen games. Thirteen wins. Immortal.</p>}
     </motion.div>
   )
 }

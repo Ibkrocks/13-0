@@ -4,53 +4,48 @@ import type { KnockoutTie, KnockoutRound } from '@/lib/resultsUtils'
 
 const ALL_ROUNDS: { round: KnockoutRound; label: string }[] = [
   { round: 'R16', label: 'Round of 16' },
-  { round: 'QF', label: 'Quarter-Final' },
-  { round: 'SF', label: 'Semi-Final' },
+  { round: 'QF', label: 'Quarter-final' },
+  { round: 'SF', label: 'Semi-final' },
   { round: 'Final', label: 'Final' },
 ]
 
 type Props = {
   ties: KnockoutTie[]
-  revealedCount: number   // how many ties to show; pass ties.length in the summary
+  revealedCount: number // how many ties to show; pass ties.length in the summary
 }
 
 export default function KnockoutBracket({ ties, revealedCount }: Props) {
   return (
-    <div className="w-full max-w-md flex flex-col gap-2">
+    <div className="gf-box" style={{ width: '100%' }}>
       {ALL_ROUNDS.map(({ round, label }) => {
         const tieIndex = ties.findIndex((t) => t.round === round)
         const tie = tieIndex >= 0 && tieIndex < revealedCount ? ties[tieIndex] : null
         const neverReached = tieIndex === -1
+        const notes = tie
+          ? [
+              tie.round !== 'Final' ? `Legs ${tie.matches.map((m) => `${m.yourGoals}–${m.opponentGoals}`).join(', ')}` : '',
+              tie.decidedBy === 'pens' ? (tie.won ? 'Won on penalties' : 'Lost on penalties') : '',
+              tie.matches.some((m) => m.extraTime) ? 'After extra time' : '',
+            ].filter(Boolean).join(' · ')
+          : ''
 
         return (
-          <div
-            key={round}
-            className={`rounded-xl border px-4 py-3 ${
-              tie
-                ? tie.won
-                  ? 'border-emerald-500/30 bg-emerald-500/[0.04]'
-                  : 'border-rose-500/30 bg-rose-500/[0.04]'
-                : 'border-zinc-800/60'
-            }`}
-          >
-            <p className="text-zinc-500 text-[10px] uppercase tracking-widest mb-1">{label}</p>
-            {tie ? (
-              <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
-                <div className="flex items-center justify-between">
-                  <p className="text-white text-sm font-semibold truncate">{tie.opponent}</p>
-                  <p className={`font-mono font-bold ${tie.won ? 'text-emerald-400' : 'text-rose-400'}`}>
-                    {tie.round === 'Final' ? `${tie.aggMe}–${tie.aggOpp}` : `agg ${tie.aggMe}–${tie.aggOpp}`}
-                  </p>
-                </div>
-                <p className="text-zinc-500 text-xs mt-0.5">
-                  {tie.round !== 'Final' &&
-                    `Legs: ${tie.matches.map((m) => `${m.yourGoals}–${m.opponentGoals}`).join(', ')}`}
-                  {tie.decidedBy === 'pens' && (tie.won ? ' · won on penalties' : ' · lost on penalties')}
-                  {tie.matches.some((m) => m.extraTime) && ' · after extra time'}
-                </p>
-              </motion.div>
-            ) : (
-              <p className="text-zinc-700 text-sm">{neverReached ? '—' : '…'}</p>
+          <div key={round} className={`gf-row ${tie ? (tie.won ? 'tie-won' : 'tie-lost') : ''}`}>
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <p className="gf-row-sub">{label}</p>
+              {tie ? (
+                <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }}>
+                  <p style={{ fontWeight: 700 }}>{tie.opponent}</p>
+                  {notes && <p className="gf-row-sub">{notes}</p>}
+                </motion.div>
+              ) : (
+                <p className="gf-dim">{neverReached ? '–' : '…'}</p>
+              )}
+            </div>
+            {tie && (
+              <span className={`gf-score ${tie.won ? 'res-w' : 'res-l'}`}>
+                {tie.round === 'Final' ? '' : 'agg '}{tie.aggMe}–{tie.aggOpp}
+              </span>
             )}
           </div>
         )

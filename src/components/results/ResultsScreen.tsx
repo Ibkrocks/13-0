@@ -9,7 +9,8 @@ import KnockoutBracket from './KnockoutBracket'
 import VerdictSplash from './VerdictSplash'
 import GoldenBoot from './GoldenBoot'
 import XIRecap from './XIRecap'
-import MatchList from './MatchList'
+import MatchList, { resultClass } from './MatchList'
+import GameFrame from '@/components/ui/GameFrame'
 
 type RevealStep =
   | { kind: 'group'; index: number }
@@ -75,147 +76,94 @@ export default function ResultsScreen() {
   const revealedGroupRows =
     step.kind === 'group' ? step.index + 1 : 6
 
-  return (
-    <div
-      className="min-h-screen bg-zinc-950 flex flex-col items-center px-4 py-8 gap-6"
-      onClick={step.kind === 'summary' ? undefined : skip}
-    >
-      {step.kind !== 'summary' && (
-        <>
-          {/* Header during reveal */}
-          <div className="flex items-center justify-between w-full max-w-md">
-            <h1 className="text-white font-bold text-2xl tracking-tight">13–0</h1>
-            <p className="text-zinc-600 text-xs">tap to skip</p>
-          </div>
-
-          <div className="flex-1 flex flex-col items-center justify-center w-full gap-4">
-            <AnimatePresence mode="wait">
-              {step.kind === 'group' && (
-                <motion.div
-                  key="group-reveal"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  className="w-full max-w-md flex flex-col gap-2"
-                >
-                  <p className="text-zinc-500 text-xs uppercase tracking-widest text-center mb-2">Group Stage</p>
+  if (step.kind !== 'summary') {
+    return (
+      <GameFrame>
+        <div className="gf-center" onClick={skip} role="button" tabIndex={0} aria-label="Skip to the summary"
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') skip() }} style={{ cursor: 'pointer' }}>
+          <span className="gf-logo gf-reveal-logo">13–0</span>
+          <span className="gf-skip">Tap to skip</span>
+          <AnimatePresence mode="wait">
+            {step.kind === 'group' && (
+              <motion.div key="group-reveal" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="gf-stage">
+                <p className="gf-h" style={{ textAlign: 'center' }}>Group stage</p>
+                <div className="gf-box">
                   {groupMatches.slice(0, revealedGroupRows).map((m: MatchResult) => (
-                    <motion.div
-                      key={m.stage}
-                      initial={{ opacity: 0, x: -12 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      className="flex items-center justify-between rounded-lg border border-zinc-800 px-4 py-2"
-                    >
-                      <div>
-                        <p className="text-zinc-600 text-[10px] uppercase">{STAGE_LABELS[m.stage]}</p>
-                        <p className="text-white text-sm font-semibold">{m.opponent}</p>
+                    <motion.div key={m.stage} initial={{ opacity: 0, x: -12 }} animate={{ opacity: 1, x: 0 }} className="gf-row">
+                      <div style={{ flex: 1 }}>
+                        <p className="gf-row-sub">{STAGE_LABELS[m.stage]}</p>
+                        <p style={{ fontWeight: 700 }}>{m.opponent}</p>
                       </div>
-                      <span
-                        className={`font-mono font-bold ${
-                          m.yourGoals > m.opponentGoals
-                            ? 'text-emerald-400'
-                            : m.yourGoals < m.opponentGoals
-                              ? 'text-rose-400'
-                              : 'text-zinc-400'
-                        }`}
-                      >
-                        {m.yourGoals}–{m.opponentGoals}
-                      </span>
+                      <span className={`gf-score ${resultClass(m)}`}>{m.yourGoals}–{m.opponentGoals}</span>
                     </motion.div>
                   ))}
-                </motion.div>
-              )}
+                </div>
+              </motion.div>
+            )}
 
-              {(step.kind === 'table' || step.kind === 'through') && (
-                <motion.div
-                  key="table-reveal"
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0 }}
-                  className="w-full flex flex-col items-center gap-4"
-                >
-                  <p className="text-zinc-500 text-xs uppercase tracking-widest">Final Standings</p>
-                  <GroupTable table={simulationResult.groupTable} />
-                  {step.kind === 'through' && (
-                    <motion.p
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      className="text-emerald-400 text-sm font-semibold tracking-wide"
-                    >
-                      Through to the knockouts →
-                    </motion.p>
-                  )}
-                </motion.div>
-              )}
+            {(step.kind === 'table' || step.kind === 'through') && (
+              <motion.div key="table-reveal" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="gf-stage">
+                <p className="gf-h" style={{ textAlign: 'center' }}>Final standings</p>
+                <GroupTable table={simulationResult.groupTable} />
+                {step.kind === 'through' && (
+                  <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="gf-through">Through to the knockouts</motion.p>
+                )}
+              </motion.div>
+            )}
 
-              {step.kind === 'tie' && (
-                <motion.div
-                  key="bracket-reveal"
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0 }}
-                  className="w-full flex flex-col items-center gap-4"
-                >
-                  <p className="text-zinc-500 text-xs uppercase tracking-widest">The Knockouts</p>
-                  <KnockoutBracket ties={ties} revealedCount={step.index + 1} />
-                </motion.div>
-              )}
+            {step.kind === 'tie' && (
+              <motion.div key="bracket-reveal" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="gf-stage">
+                <p className="gf-h" style={{ textAlign: 'center' }}>The knockouts</p>
+                <KnockoutBracket ties={ties} revealedCount={step.index + 1} />
+              </motion.div>
+            )}
 
-              {step.kind === 'verdict' && (
-                <motion.div key="verdict-reveal" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-                  <VerdictSplash result={simulationResult} />
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-        </>
-      )}
+            {step.kind === 'verdict' && (
+              <motion.div key="verdict-reveal" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+                <VerdictSplash result={simulationResult} />
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </GameFrame>
+    )
+  }
 
-      {step.kind === 'summary' && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          className="w-full flex flex-col items-center gap-6"
-        >
+  const { finalRecord } = simulationResult
+  return (
+    <GameFrame className="gf-split">
+      <header className="gf-bar">
+        <span className="gf-logo gf-bar-logo">13–0</span>
+        <span><b>{finalRecord.wins}</b>W · <b>{finalRecord.draws}</b>D · <b>{finalRecord.losses}</b>L</span>
+        <span className="gf-dim">GF {finalRecord.goalsFor} · GA {finalRecord.goalsAgainst} · OVR {simulationResult.teamStrength.overall}</span>
+      </header>
+
+      <div className="gf-left">
+        {selectedFormation && (
+          <XIRecap draftSlots={draftSlots} formation={selectedFormation} stats={simulationResult.playerStats} />
+        )}
+      </div>
+
+      <section className="gf-panel" aria-label="Season summary">
+        <div className="gf-panel-scroll gf-body">
           <VerdictSplash result={simulationResult} condensed />
-
-          {/* Record strip */}
-          <div className="flex items-center gap-5 text-sm">
-            <span className="text-white font-bold">
-              {simulationResult.finalRecord.wins}W-{simulationResult.finalRecord.draws}D-{simulationResult.finalRecord.losses}L
-            </span>
-            <span className="text-zinc-500">
-              GF {simulationResult.finalRecord.goalsFor} · GA {simulationResult.finalRecord.goalsAgainst}
-            </span>
-            <span className="text-zinc-500">OVR {simulationResult.teamStrength.overall}</span>
-          </div>
-
-          <GoldenBoot stats={simulationResult.playerStats} />
-          <XIRecap
-            draftSlots={draftSlots}
-            formationName={selectedFormation?.name ?? ''}
-            stats={simulationResult.playerStats}
-          />
-          <div className="w-full max-w-md flex flex-col gap-2">
-            <p className="text-zinc-600 text-xs uppercase tracking-widest">Group Stage</p>
+          <GoldenBoot stats={simulationResult.playerStats} draftSlots={draftSlots} />
+          <div>
+            <p className="gf-h">Group stage</p>
             <GroupTable table={simulationResult.groupTable} />
           </div>
           {ties.length > 0 && (
-            <div className="w-full max-w-md flex flex-col gap-2">
-              <p className="text-zinc-600 text-xs uppercase tracking-widest">Knockout Run</p>
+            <div>
+              <p className="gf-h">Knockout run</p>
               <KnockoutBracket ties={ties} revealedCount={ties.length} />
             </div>
           )}
           <MatchList matches={simulationResult.matches} playerNames={playerNames} />
-
-          <button
-            onClick={resetGame}
-            className="w-full max-w-md py-4 rounded-2xl bg-white text-zinc-950 font-bold text-lg tracking-wide hover:bg-zinc-100 active:scale-95 transition-all cursor-pointer"
-          >
-            Play Again
-          </button>
-        </motion.div>
-      )}
-    </div>
+        </div>
+        <div className="gf-foot">
+          <button type="button" className="gf-go gf-cta" onClick={resetGame}>Play again</button>
+        </div>
+      </section>
+    </GameFrame>
   )
 }

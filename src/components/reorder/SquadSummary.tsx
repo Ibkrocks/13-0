@@ -7,11 +7,10 @@ function avg(ratings: number[]): number {
   return Math.round(ratings.reduce((a, b) => a + b, 0) / ratings.length)
 }
 
+/** Overall rating plus the DEF / MID / ATT averages of the drafted XI. */
 export default function SquadSummary() {
-  const { draftSlots, selectedFormation } = useGameStore()
-
+  const { draftSlots } = useGameStore()
   const filled = draftSlots.filter((s) => s.player !== null)
-  const players = filled.map((s) => s.player!)
 
   const byGroup = {
     DEF: filled.filter((s) => POSITION_GROUPS[s.position] === 'DEF').map((s) => s.player!.rating),
@@ -19,27 +18,12 @@ export default function SquadSummary() {
     ATT: filled.filter((s) => POSITION_GROUPS[s.position] === 'ATT').map((s) => s.player!.rating),
   }
 
-  const overall = avg(players.map((p) => p.rating))
-
   return (
-    <div className="w-full flex flex-col items-center gap-2">
-
-      {/* Formation + overall */}
-      <div className="flex items-center gap-3">
-        <span className="text-zinc-500 text-xs font-mono uppercase tracking-widest">
-          {selectedFormation?.name}
-        </span>
-        <span className="text-zinc-700 text-xs">·</span>
-        <span className="text-white font-bold text-sm">OVR {overall}</span>
-      </div>
-
-      {/* DEF / MID / ATT breakdown */}
-      <div className="flex gap-6">
+    <div style={{ display: 'grid', gap: 'calc(var(--u) * 1.6)' }}>
+      <div className="gf-ovr"><b>{avg(filled.map((s) => s.player!.rating))}</b><span>Team rating</span></div>
+      <div className="gf-stat-tiles">
         {(['DEF', 'MID', 'ATT'] as const).map((group) => (
-          <div key={group} className="flex flex-col items-center gap-0.5">
-            <span className="text-zinc-600 text-[10px] uppercase tracking-widest">{group}</span>
-            <span className="text-white font-bold text-base">{avg(byGroup[group]) || '—'}</span>
-          </div>
+          <div key={group}><b>{avg(byGroup[group]) || '–'}</b><span>{group}</span></div>
         ))}
       </div>
     </div>

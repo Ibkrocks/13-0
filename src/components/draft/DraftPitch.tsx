@@ -14,7 +14,7 @@ type Props = {
 /** Your XI so far: a card for each filled slot, an outline for each open one. */
 export default function DraftPitch({ formation, draftSlots, glowingSlotIds, onPlace }: Props) {
   return (
-    <Pitch className="draft-pitch">
+    <Pitch className="gf-fill">
       {formation.slots.map((s) => {
         const slot = draftSlots.find((d) => d.slotId === s.id)
         const filled = slot?.player && slot.clubSeason
