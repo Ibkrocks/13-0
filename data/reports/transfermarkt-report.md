@@ -2,26 +2,26 @@
 
 Squad numbers, Champions League apps, goals and assists as listed by Transfermarkt (group stage onward).
 
-**Summary:** 746/762 players matched · 742 squad numbers · 16 unmatched · 584 apps disagreements
+**Summary:** 746/762 players matched · 742 squad numbers · 16 unmatched · 584 apps updated
 
 ## AC Milan 2009-10
 
 18/18 matched · 18 squad numbers · goals 10
 
-- Apps differ: Dida — ours 6, Transfermarkt 5
-- Apps differ: Christian Abbiati — ours 2, Transfermarkt 1
-- Apps differ: Alessandro Nesta — ours 5, Transfermarkt 7
-- Apps differ: Gianluca Zambrotta — ours 6, Transfermarkt 5
-- Apps differ: Marek Jankulovski — ours 4, Transfermarkt 2
-- Apps differ: Daniele Bonera — ours 3, Transfermarkt 2
-- Apps differ: Giuseppe Favalli — ours 2, Transfermarkt 1
-- Apps differ: Clarence Seedorf — ours 7, Transfermarkt 8
-- Apps differ: Massimo Ambrosini — ours 6, Transfermarkt 8
-- Apps differ: David Beckham — ours 4, Transfermarkt 2
-- Apps differ: Mathieu Flamini — ours 4, Transfermarkt 5
-- Apps differ: Ronaldinho — ours 6, Transfermarkt 7
-- Apps differ: Alexandre Pato — ours 6, Transfermarkt 7
-- Apps differ: Filippo Inzaghi — ours 4, Transfermarkt 7
+- Apps updated: Dida — was 6, Transfermarkt 5
+- Apps updated: Christian Abbiati — was 2, Transfermarkt 1
+- Apps updated: Alessandro Nesta — was 5, Transfermarkt 7
+- Apps updated: Gianluca Zambrotta — was 6, Transfermarkt 5
+- Apps updated: Marek Jankulovski — was 4, Transfermarkt 2
+- Apps updated: Daniele Bonera — was 3, Transfermarkt 2
+- Apps updated: Giuseppe Favalli — was 2, Transfermarkt 1
+- Apps updated: Clarence Seedorf — was 7, Transfermarkt 8
+- Apps updated: Massimo Ambrosini — was 6, Transfermarkt 8
+- Apps updated: David Beckham — was 4, Transfermarkt 2
+- Apps updated: Mathieu Flamini — was 4, Transfermarkt 5
+- Apps updated: Ronaldinho — was 6, Transfermarkt 7
+- Apps updated: Alexandre Pato — was 6, Transfermarkt 7
+- Apps updated: Filippo Inzaghi — was 4, Transfermarkt 7
 - Not in our data: Marco Storari (tm 19136, 2 apps, 0 goals)
 - Not in our data: Kakhaber Kaladze (tm 3430, 2 apps, 0 goals)
 - Not in our data: Oguchi Onyewu (tm 12517, 1 apps, 0 goals)
@@ -34,18 +34,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 7
 
-- Apps differ: Christian Abbiati — ours 8, Transfermarkt 6
-- Apps differ: Alessandro Nesta — ours 6, Transfermarkt 7
-- Apps differ: Thiago Silva — ours 8, Transfermarkt 6
-- Apps differ: Ignazio Abate — ours 5, Transfermarkt 6
-- Apps differ: Marek Jankulovski — ours 3, Transfermarkt 1
-- Apps differ: Andrea Pirlo — ours 8, Transfermarkt 5
-- Apps differ: Clarence Seedorf — ours 7, Transfermarkt 8
-- Apps differ: Massimo Ambrosini — ours 5, Transfermarkt 4
-- Apps differ: Gennaro Gattuso — ours 3, Transfermarkt 5
-- Apps differ: Mathieu Flamini — ours 4, Transfermarkt 5
-- Apps differ: Robinho — ours 6, Transfermarkt 7
-- Apps differ: Alexandre Pato — ours 4, Transfermarkt 5
+- Apps updated: Christian Abbiati — was 8, Transfermarkt 6
+- Apps updated: Alessandro Nesta — was 6, Transfermarkt 7
+- Apps updated: Thiago Silva — was 8, Transfermarkt 6
+- Apps updated: Ignazio Abate — was 5, Transfermarkt 6
+- Apps updated: Marek Jankulovski — was 3, Transfermarkt 1
+- Apps updated: Andrea Pirlo — was 8, Transfermarkt 5
+- Apps updated: Clarence Seedorf — was 7, Transfermarkt 8
+- Apps updated: Massimo Ambrosini — was 5, Transfermarkt 4
+- Apps updated: Gennaro Gattuso — was 3, Transfermarkt 5
+- Apps updated: Mathieu Flamini — was 4, Transfermarkt 5
+- Apps updated: Robinho — was 6, Transfermarkt 7
+- Apps updated: Alexandre Pato — was 4, Transfermarkt 5
 - Not in our data: Marco Amelia (tm 16810, 3 apps, 0 goals)
 - Not in our data: Mario Yepes (tm 5507, 2 apps, 0 goals)
 - Not in our data: Luca Antonini (tm 6792, 6 apps, 0 goals)
@@ -57,18 +57,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 16
 
-- Apps differ: Christian Abbiati — ours 10, Transfermarkt 9
-- Apps differ: Thiago Silva — ours 10, Transfermarkt 7
-- Apps differ: Philippe Mexes — ours 5, Transfermarkt 6
-- Apps differ: Luca Antonini — ours 5, Transfermarkt 4
-- Apps differ: Daniele Bonera — ours 3, Transfermarkt 6
-- Apps differ: Massimo Ambrosini — ours 7, Transfermarkt 6
-- Apps differ: Antonio Nocerino — ours 6, Transfermarkt 10
-- Apps differ: Mark van Bommel — ours 5, Transfermarkt 6
-- Apps differ: Alberto Aquilani — ours 4, Transfermarkt 7
-- Apps differ: Zlatan Ibrahimovic — ours 10, Transfermarkt 8
-- Apps differ: Alexandre Pato — ours 3, Transfermarkt 5
-- Apps differ: Antonio Cassano — ours 5, Transfermarkt 3
+- Apps updated: Christian Abbiati — was 10, Transfermarkt 9
+- Apps updated: Thiago Silva — was 10, Transfermarkt 7
+- Apps updated: Philippe Mexes — was 5, Transfermarkt 6
+- Apps updated: Luca Antonini — was 5, Transfermarkt 4
+- Apps updated: Daniele Bonera — was 3, Transfermarkt 6
+- Apps updated: Massimo Ambrosini — was 7, Transfermarkt 6
+- Apps updated: Antonio Nocerino — was 6, Transfermarkt 10
+- Apps updated: Mark van Bommel — was 5, Transfermarkt 6
+- Apps updated: Alberto Aquilani — was 4, Transfermarkt 7
+- Apps updated: Zlatan Ibrahimovic — was 10, Transfermarkt 8
+- Apps updated: Alexandre Pato — was 3, Transfermarkt 5
+- Apps updated: Antonio Cassano — was 5, Transfermarkt 3
 - Not in our data: Marco Amelia (tm 16810, 1 apps, 0 goals)
 - Not in our data: Mattia De Sciglio (tm 88682, 2 apps, 0 goals)
 - Not in our data: Taye Taiwo (tm 28922, 4 apps, 0 goals)
@@ -84,23 +84,23 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 4
 
-- Apps differ: Christian Abbiati — ours 6, Transfermarkt 7
-- Apps differ: Marco Amelia — ours 4, Transfermarkt 1
-- Apps differ: Philippe Mexes — ours 8, Transfermarkt 6
-- Apps differ: Cristian Zapata — ours 7, Transfermarkt 5
-- Apps differ: Mattia De Sciglio — ours 6, Transfermarkt 5
-- Apps differ: Ignazio Abate — ours 5, Transfermarkt 4
-- Apps differ: Kevin Constant — ours 5, Transfermarkt 6
-- Apps differ: Daniele Bonera — ours 3, Transfermarkt 4
-- Apps differ: Riccardo Montolivo — ours 8, Transfermarkt 6
-- Apps differ: Massimo Ambrosini — ours 5, Transfermarkt 4
-- Apps differ: Antonio Nocerino — ours 5, Transfermarkt 3
-- Apps differ: Mathieu Flamini — ours 4, Transfermarkt 3
-- Apps differ: Kevin-Prince Boateng — ours 6, Transfermarkt 7
-- Apps differ: Stephan El Shaarawy — ours 7, Transfermarkt 8
-- Apps differ: Robinho — ours 5, Transfermarkt 3
-- Apps differ: Giampaolo Pazzini — ours 6, Transfermarkt 5
-- Apps differ: M'Baye Niang — ours 3, Transfermarkt 2
+- Apps updated: Christian Abbiati — was 6, Transfermarkt 7
+- Apps updated: Marco Amelia — was 4, Transfermarkt 1
+- Apps updated: Philippe Mexes — was 8, Transfermarkt 6
+- Apps updated: Cristian Zapata — was 7, Transfermarkt 5
+- Apps updated: Mattia De Sciglio — was 6, Transfermarkt 5
+- Apps updated: Ignazio Abate — was 5, Transfermarkt 4
+- Apps updated: Kevin Constant — was 5, Transfermarkt 6
+- Apps updated: Daniele Bonera — was 3, Transfermarkt 4
+- Apps updated: Riccardo Montolivo — was 8, Transfermarkt 6
+- Apps updated: Massimo Ambrosini — was 5, Transfermarkt 4
+- Apps updated: Antonio Nocerino — was 5, Transfermarkt 3
+- Apps updated: Mathieu Flamini — was 4, Transfermarkt 3
+- Apps updated: Kevin-Prince Boateng — was 6, Transfermarkt 7
+- Apps updated: Stephan El Shaarawy — was 7, Transfermarkt 8
+- Apps updated: Robinho — was 5, Transfermarkt 3
+- Apps updated: Giampaolo Pazzini — was 6, Transfermarkt 5
+- Apps updated: M'Baye Niang — was 3, Transfermarkt 2
 - Not in our data: Francesco Acerbi (tm 131075, 2 apps, 0 goals)
 - Not in our data: Djamel Mesbah (tm 17735, 1 apps, 0 goals)
 - Not in our data: Mario Yepes (tm 5507, 3 apps, 0 goals)
@@ -117,21 +117,21 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/17 matched · 16 squad numbers · goals 6
 
-- Apps differ: Christian Abbiati — ours 6, Transfermarkt 7
-- Apps differ: Philippe Mexes — ours 6, Transfermarkt 5
-- Apps differ: Mattia De Sciglio — ours 6, Transfermarkt 2
-- Apps differ: Ignazio Abate — ours 4, Transfermarkt 6
-- Apps differ: Kevin Constant — ours 4, Transfermarkt 6
-- Apps differ: Daniele Bonera — ours 3, Transfermarkt 4
-- Apps differ: Urby Emanuelson — ours 3, Transfermarkt 7
-- Apps differ: Riccardo Montolivo — ours 6, Transfermarkt 5
-- Apps differ: Nigel de Jong — ours 5, Transfermarkt 8
-- Apps differ: Andrea Poli — ours 4, Transfermarkt 8
-- Apps differ: Kaka — ours 5, Transfermarkt 6
-- Apps differ: Mario Balotelli — ours 6, Transfermarkt 8
-- Apps differ: Stephan El Shaarawy — ours 3, Transfermarkt 1
-- Apps differ: Robinho — ours 3, Transfermarkt 6
-- Apps differ: Giampaolo Pazzini — ours 3, Transfermarkt 2
+- Apps updated: Christian Abbiati — was 6, Transfermarkt 7
+- Apps updated: Philippe Mexes — was 6, Transfermarkt 5
+- Apps updated: Mattia De Sciglio — was 6, Transfermarkt 2
+- Apps updated: Ignazio Abate — was 4, Transfermarkt 6
+- Apps updated: Kevin Constant — was 4, Transfermarkt 6
+- Apps updated: Daniele Bonera — was 3, Transfermarkt 4
+- Apps updated: Urby Emanuelson — was 3, Transfermarkt 7
+- Apps updated: Riccardo Montolivo — was 6, Transfermarkt 5
+- Apps updated: Nigel de Jong — was 5, Transfermarkt 8
+- Apps updated: Andrea Poli — was 4, Transfermarkt 8
+- Apps updated: Kaka — was 5, Transfermarkt 6
+- Apps updated: Mario Balotelli — was 6, Transfermarkt 8
+- Apps updated: Stephan El Shaarawy — was 3, Transfermarkt 1
+- Apps updated: Robinho — was 3, Transfermarkt 6
+- Apps updated: Giampaolo Pazzini — was 3, Transfermarkt 2
 - **Unmatched:** Keisuke Honda (`ac-milan-2013-14-honda`)
 - Not in our data: Marco Amelia (tm 16810, 1 apps, 0 goals)
 - Not in our data: Adil Rami (tm 51118, 2 apps, 0 goals)
@@ -147,13 +147,13 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 12/15 matched · 12 squad numbers · goals 4
 
-- Apps differ: Jan Vertonghen — ours 6, Transfermarkt 5
-- Apps differ: Toby Alderweireld — ours 6, Transfermarkt 5
-- Apps differ: Vurnon Anita — ours 5, Transfermarkt 4
-- Apps differ: Oleguer — ours 3, Transfermarkt 1
-- Apps differ: Siem de Jong — ours 6, Transfermarkt 5
-- Apps differ: Christian Eriksen — ours 5, Transfermarkt 4
-- Apps differ: Eyong Enoh — ours 5, Transfermarkt 6
+- Apps updated: Jan Vertonghen — was 6, Transfermarkt 5
+- Apps updated: Toby Alderweireld — was 6, Transfermarkt 5
+- Apps updated: Vurnon Anita — was 5, Transfermarkt 4
+- Apps updated: Oleguer — was 3, Transfermarkt 1
+- Apps updated: Siem de Jong — was 6, Transfermarkt 5
+- Apps updated: Christian Eriksen — was 5, Transfermarkt 4
+- Apps updated: Eyong Enoh — was 5, Transfermarkt 6
 - **Unmatched:** Daley Blind (`ajax-2010-11-blind`)
 - **Unmatched:** Lorenzo Ebecilio (`ajax-2010-11-ebecilio`)
 - **Unmatched:** Marko Pantelic (`ajax-2010-11-pantelic`)
@@ -167,12 +167,12 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 11/13 matched · 11 squad numbers · goals 5
 
-- Apps differ: Toby Alderweireld — ours 6, Transfermarkt 5
-- Apps differ: Daley Blind — ours 4, Transfermarkt 2
-- Apps differ: Siem de Jong — ours 6, Transfermarkt 4
-- Apps differ: Miralem Sulejmani — ours 5, Transfermarkt 6
-- Apps differ: Eyong Enoh — ours 4, Transfermarkt 5
-- Apps differ: Derk Boerrigter — ours 3, Transfermarkt 4
+- Apps updated: Toby Alderweireld — was 6, Transfermarkt 5
+- Apps updated: Daley Blind — was 4, Transfermarkt 2
+- Apps updated: Siem de Jong — was 6, Transfermarkt 4
+- Apps updated: Miralem Sulejmani — was 5, Transfermarkt 6
+- Apps updated: Eyong Enoh — was 4, Transfermarkt 5
+- Apps updated: Derk Boerrigter — was 3, Transfermarkt 4
 - **Unmatched:** Luuk de Jong (`ajax-2011-12-de-jong-luuk`)
 - **Unmatched:** Mounir El Hamdaoui (`ajax-2011-12-el-hamdaoui`)
 - Not in our data: Nicolai Boilesen (tm 69642, 1 apps, 0 goals)
@@ -189,9 +189,9 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 12/14 matched · 12 squad numbers · goals 7
 
-- Apps differ: Lasse Schone — ours 6, Transfermarkt 5
-- Apps differ: Christian Poulsen — ours 4, Transfermarkt 6
-- Apps differ: Danny Hoesen — ours 4, Transfermarkt 3
+- Apps updated: Lasse Schone — was 6, Transfermarkt 5
+- Apps updated: Christian Poulsen — was 4, Transfermarkt 6
+- Apps updated: Danny Hoesen — was 4, Transfermarkt 3
 - **Unmatched:** Nigel de Jong (`ajax-2012-13-de-jong-nigel`)
 - **Unmatched:** Kolbeinn Sigthorsson (`ajax-2012-13-sigthorrson`)
 - Not in our data: Eyong Enoh (tm 47344, 4 apps, 0 goals)
@@ -205,17 +205,17 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 14 squad numbers · goals 5
 
-- Apps differ: Jasper Cillessen — ours 6, Transfermarkt 5
-- Apps differ: Niklas Moisander — ours 6, Transfermarkt 4
-- Apps differ: Joel Veltman — ours 6, Transfermarkt 3
-- Apps differ: Stefano Denswil — ours 2, Transfermarkt 6
-- Apps differ: Siem de Jong — ours 6, Transfermarkt 4
-- Apps differ: Davy Klaassen — ours 5, Transfermarkt 3
-- Apps differ: Mike van der Hoorn — ours 3, Transfermarkt 4
-- Apps differ: Christian Poulsen — ours 4, Transfermarkt 6
-- Apps differ: Thulani Serero — ours 4, Transfermarkt 5
-- Apps differ: Danny Hoesen — ours 3, Transfermarkt 2
-- Apps differ: Bojan Krkic — ours 4, Transfermarkt 2
+- Apps updated: Jasper Cillessen — was 6, Transfermarkt 5
+- Apps updated: Niklas Moisander — was 6, Transfermarkt 4
+- Apps updated: Joel Veltman — was 6, Transfermarkt 3
+- Apps updated: Stefano Denswil — was 2, Transfermarkt 6
+- Apps updated: Siem de Jong — was 6, Transfermarkt 4
+- Apps updated: Davy Klaassen — was 5, Transfermarkt 3
+- Apps updated: Mike van der Hoorn — was 3, Transfermarkt 4
+- Apps updated: Christian Poulsen — was 4, Transfermarkt 6
+- Apps updated: Thulani Serero — was 4, Transfermarkt 5
+- Apps updated: Danny Hoesen — was 3, Transfermarkt 2
+- Apps updated: Bojan Krkic — was 4, Transfermarkt 2
 - Not in our data: Kenneth Vermeer (tm 30290, 1 apps, 0 goals)
 - Not in our data: Nicolai Boilesen (tm 69642, 4 apps, 0 goals)
 - Not in our data: Lucas Andersen (tm 148344, 2 apps, 0 goals)
@@ -226,19 +226,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 20
 
-- Apps differ: Manuel Almunia — ours 8, Transfermarkt 5
-- Apps differ: Thomas Vermaelen — ours 7, Transfermarkt 9
-- Apps differ: Bacary Sagna — ours 8, Transfermarkt 6
-- Apps differ: Sol Campbell — ours 3, Transfermarkt 2
-- Apps differ: Mikael Silvestre — ours 2, Transfermarkt 3
-- Apps differ: Cesc Fabregas — ours 8, Transfermarkt 7
-- Apps differ: Alex Song — ours 7, Transfermarkt 8
-- Apps differ: Abou Diaby — ours 4, Transfermarkt 8
-- Apps differ: Denilson — ours 4, Transfermarkt 5
-- Apps differ: Samir Nasri — ours 7, Transfermarkt 6
-- Apps differ: Tomas Rosicky — ours 4, Transfermarkt 7
-- Apps differ: Robin van Persie — ours 7, Transfermarkt 3
-- Apps differ: Emmanuel Eboue — ours 4, Transfermarkt 9
+- Apps updated: Manuel Almunia — was 8, Transfermarkt 5
+- Apps updated: Thomas Vermaelen — was 7, Transfermarkt 9
+- Apps updated: Bacary Sagna — was 8, Transfermarkt 6
+- Apps updated: Sol Campbell — was 3, Transfermarkt 2
+- Apps updated: Mikael Silvestre — was 2, Transfermarkt 3
+- Apps updated: Cesc Fabregas — was 8, Transfermarkt 7
+- Apps updated: Alex Song — was 7, Transfermarkt 8
+- Apps updated: Abou Diaby — was 4, Transfermarkt 8
+- Apps updated: Denilson — was 4, Transfermarkt 5
+- Apps updated: Samir Nasri — was 7, Transfermarkt 6
+- Apps updated: Tomas Rosicky — was 4, Transfermarkt 7
+- Apps updated: Robin van Persie — was 7, Transfermarkt 3
+- Apps updated: Emmanuel Eboue — was 4, Transfermarkt 9
 - Not in our data: Vito Mannone (tm 33781, 3 apps, 0 goals)
 - Not in our data: Łukasz Fabiański (tm 29692, 2 apps, 0 goals)
 - Not in our data: Kerrea Gilbert (tm 34562, 1 apps, 0 goals)
@@ -256,20 +256,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/16 matched · 15 squad numbers · goals 17
 
-- Apps differ: Wojciech Szczesny — ours 4, Transfermarkt 2
-- Apps differ: Lukasz Fabianski — ours 4, Transfermarkt 5
-- Apps differ: Laurent Koscielny — ours 6, Transfermarkt 4
-- Apps differ: Bacary Sagna — ours 7, Transfermarkt 4
-- Apps differ: Gael Clichy — ours 7, Transfermarkt 6
-- Apps differ: Johan Djourou — ours 5, Transfermarkt 6
-- Apps differ: Cesc Fabregas — ours 7, Transfermarkt 5
-- Apps differ: Alex Song — ours 7, Transfermarkt 5
-- Apps differ: Jack Wilshere — ours 6, Transfermarkt 7
-- Apps differ: Samir Nasri — ours 7, Transfermarkt 8
-- Apps differ: Andrey Arshavin — ours 5, Transfermarkt 6
-- Apps differ: Robin van Persie — ours 7, Transfermarkt 3
-- Apps differ: Marouane Chamakh — ours 5, Transfermarkt 6
-- Apps differ: Nicklas Bendtner — ours 3, Transfermarkt 5
+- Apps updated: Wojciech Szczesny — was 4, Transfermarkt 2
+- Apps updated: Lukasz Fabianski — was 4, Transfermarkt 5
+- Apps updated: Laurent Koscielny — was 6, Transfermarkt 4
+- Apps updated: Bacary Sagna — was 7, Transfermarkt 4
+- Apps updated: Gael Clichy — was 7, Transfermarkt 6
+- Apps updated: Johan Djourou — was 5, Transfermarkt 6
+- Apps updated: Cesc Fabregas — was 7, Transfermarkt 5
+- Apps updated: Alex Song — was 7, Transfermarkt 5
+- Apps updated: Jack Wilshere — was 6, Transfermarkt 7
+- Apps updated: Samir Nasri — was 7, Transfermarkt 8
+- Apps updated: Andrey Arshavin — was 5, Transfermarkt 6
+- Apps updated: Robin van Persie — was 7, Transfermarkt 3
+- Apps updated: Marouane Chamakh — was 5, Transfermarkt 6
+- Apps updated: Nicklas Bendtner — was 3, Transfermarkt 5
 - **Unmatched:** Thomas Vermaelen (`arsenal-2010-11-vermaelen`)
 - Not in our data: Manuel Almunia (tm 16621, 2 apps, 0 goals)
 - Not in our data: Sébastien Squillaci (tm 5293, 6 apps, 1 goals)
@@ -286,18 +286,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 16 squad numbers · goals 9
 
-- Apps differ: Wojciech Szczesny — ours 8, Transfermarkt 7
-- Apps differ: Laurent Koscielny — ours 8, Transfermarkt 5
-- Apps differ: Per Mertesacker — ours 6, Transfermarkt 5
-- Apps differ: Bacary Sagna — ours 5, Transfermarkt 4
-- Apps differ: Kieran Gibbs — ours 5, Transfermarkt 4
-- Apps differ: Andre Santos — ours 4, Transfermarkt 6
-- Apps differ: Alex Song — ours 8, Transfermarkt 7
-- Apps differ: Aaron Ramsey — ours 6, Transfermarkt 5
-- Apps differ: Tomas Rosicky — ours 5, Transfermarkt 6
-- Apps differ: Robin van Persie — ours 8, Transfermarkt 7
-- Apps differ: Theo Walcott — ours 7, Transfermarkt 6
-- Apps differ: Marouane Chamakh — ours 3, Transfermarkt 4
+- Apps updated: Wojciech Szczesny — was 8, Transfermarkt 7
+- Apps updated: Laurent Koscielny — was 8, Transfermarkt 5
+- Apps updated: Per Mertesacker — was 6, Transfermarkt 5
+- Apps updated: Bacary Sagna — was 5, Transfermarkt 4
+- Apps updated: Kieran Gibbs — was 5, Transfermarkt 4
+- Apps updated: Andre Santos — was 4, Transfermarkt 6
+- Apps updated: Alex Song — was 8, Transfermarkt 7
+- Apps updated: Aaron Ramsey — was 6, Transfermarkt 5
+- Apps updated: Tomas Rosicky — was 5, Transfermarkt 6
+- Apps updated: Robin van Persie — was 8, Transfermarkt 7
+- Apps updated: Theo Walcott — was 7, Transfermarkt 6
+- Apps updated: Marouane Chamakh — was 3, Transfermarkt 4
 - Not in our data: Vito Mannone (tm 33781, 1 apps, 0 goals)
 - Not in our data: Łukasz Fabiański (tm 29692, 1 apps, 0 goals)
 - Not in our data: Ignasi Miquel (tm 70245, 1 apps, 0 goals)
@@ -316,17 +316,17 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 16 squad numbers · goals 12
 
-- Apps differ: Wojciech Szczesny — ours 8, Transfermarkt 3
-- Apps differ: Thomas Vermaelen — ours 5, Transfermarkt 7
-- Apps differ: Laurent Koscielny — ours 8, Transfermarkt 5
-- Apps differ: Per Mertesacker — ours 7, Transfermarkt 6
-- Apps differ: Bacary Sagna — ours 8, Transfermarkt 3
-- Apps differ: Kieran Gibbs — ours 5, Transfermarkt 3
-- Apps differ: Carl Jenkinson — ours 2, Transfermarkt 5
-- Apps differ: Jack Wilshere — ours 5, Transfermarkt 3
-- Apps differ: Aaron Ramsey — ours 6, Transfermarkt 7
-- Apps differ: Theo Walcott — ours 6, Transfermarkt 5
-- Apps differ: Gervinho — ours 5, Transfermarkt 6
+- Apps updated: Wojciech Szczesny — was 8, Transfermarkt 3
+- Apps updated: Thomas Vermaelen — was 5, Transfermarkt 7
+- Apps updated: Laurent Koscielny — was 8, Transfermarkt 5
+- Apps updated: Per Mertesacker — was 7, Transfermarkt 6
+- Apps updated: Bacary Sagna — was 8, Transfermarkt 3
+- Apps updated: Kieran Gibbs — was 5, Transfermarkt 3
+- Apps updated: Carl Jenkinson — was 2, Transfermarkt 5
+- Apps updated: Jack Wilshere — was 5, Transfermarkt 3
+- Apps updated: Aaron Ramsey — was 6, Transfermarkt 7
+- Apps updated: Theo Walcott — was 6, Transfermarkt 5
+- Apps updated: Gervinho — was 5, Transfermarkt 6
 - Not in our data: Vito Mannone (tm 33781, 4 apps, 0 goals)
 - Not in our data: Łukasz Fabiański (tm 29692, 1 apps, 0 goals)
 - Not in our data: Martin Angha (tm 122695, 1 apps, 0 goals)
@@ -344,19 +344,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 9
 
-- Apps differ: Wojciech Szczesny — ours 8, Transfermarkt 7
-- Apps differ: Per Mertesacker — ours 7, Transfermarkt 8
-- Apps differ: Bacary Sagna — ours 8, Transfermarkt 7
-- Apps differ: Kieran Gibbs — ours 5, Transfermarkt 6
-- Apps differ: Nacho Monreal — ours 4, Transfermarkt 6
-- Apps differ: Carl Jenkinson — ours 2, Transfermarkt 1
-- Apps differ: Aaron Ramsey — ours 7, Transfermarkt 6
-- Apps differ: Mathieu Flamini — ours 5, Transfermarkt 6
-- Apps differ: Mesut Ozil — ours 7, Transfermarkt 8
-- Apps differ: Santi Cazorla — ours 5, Transfermarkt 6
-- Apps differ: Theo Walcott — ours 3, Transfermarkt 2
-- Apps differ: Lukas Podolski — ours 3, Transfermarkt 1
-- Apps differ: Alex Oxlade-Chamberlain — ours 5, Transfermarkt 2
+- Apps updated: Wojciech Szczesny — was 8, Transfermarkt 7
+- Apps updated: Per Mertesacker — was 7, Transfermarkt 8
+- Apps updated: Bacary Sagna — was 8, Transfermarkt 7
+- Apps updated: Kieran Gibbs — was 5, Transfermarkt 6
+- Apps updated: Nacho Monreal — was 4, Transfermarkt 6
+- Apps updated: Carl Jenkinson — was 2, Transfermarkt 1
+- Apps updated: Aaron Ramsey — was 7, Transfermarkt 6
+- Apps updated: Mathieu Flamini — was 5, Transfermarkt 6
+- Apps updated: Mesut Ozil — was 7, Transfermarkt 8
+- Apps updated: Santi Cazorla — was 5, Transfermarkt 6
+- Apps updated: Theo Walcott — was 3, Transfermarkt 2
+- Apps updated: Lukas Podolski — was 3, Transfermarkt 1
+- Apps updated: Alex Oxlade-Chamberlain — was 5, Transfermarkt 2
 - Not in our data: Łukasz Fabiański (tm 29692, 2 apps, 0 goals)
 - Not in our data: Thomas Vermaelen (tm 15904, 2 apps, 0 goals)
 - Not in our data: Tomas Rosicky (tm 132, 7 apps, 0 goals)
@@ -368,23 +368,23 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 20
 
-- Apps differ: Victor Valdes — ours 8, Transfermarkt 12
-- Apps differ: Carles Puyol — ours 7, Transfermarkt 9
-- Apps differ: Gerard Pique — ours 8, Transfermarkt 11
-- Apps differ: Dani Alves — ours 8, Transfermarkt 11
-- Apps differ: Eric Abidal — ours 7, Transfermarkt 8
-- Apps differ: Maxwell — ours 3, Transfermarkt 7
-- Apps differ: Gabriel Milito — ours 2, Transfermarkt 5
-- Apps differ: Xavi — ours 7, Transfermarkt 11
-- Apps differ: Andres Iniesta — ours 7, Transfermarkt 9
-- Apps differ: Sergio Busquets — ours 8, Transfermarkt 10
-- Apps differ: Yaya Toure — ours 6, Transfermarkt 8
-- Apps differ: Seydou Keita — ours 5, Transfermarkt 10
-- Apps differ: Lionel Messi — ours 8, Transfermarkt 11
-- Apps differ: Zlatan Ibrahimovic — ours 6, Transfermarkt 10
-- Apps differ: Thierry Henry — ours 5, Transfermarkt 6
-- Apps differ: Pedro — ours 7, Transfermarkt 9
-- Apps differ: Bojan Krkic — ours 3, Transfermarkt 5
+- Apps updated: Victor Valdes — was 8, Transfermarkt 12
+- Apps updated: Carles Puyol — was 7, Transfermarkt 9
+- Apps updated: Gerard Pique — was 8, Transfermarkt 11
+- Apps updated: Dani Alves — was 8, Transfermarkt 11
+- Apps updated: Eric Abidal — was 7, Transfermarkt 8
+- Apps updated: Maxwell — was 3, Transfermarkt 7
+- Apps updated: Gabriel Milito — was 2, Transfermarkt 5
+- Apps updated: Xavi — was 7, Transfermarkt 11
+- Apps updated: Andres Iniesta — was 7, Transfermarkt 9
+- Apps updated: Sergio Busquets — was 8, Transfermarkt 10
+- Apps updated: Yaya Toure — was 6, Transfermarkt 8
+- Apps updated: Seydou Keita — was 5, Transfermarkt 10
+- Apps updated: Lionel Messi — was 8, Transfermarkt 11
+- Apps updated: Zlatan Ibrahimovic — was 6, Transfermarkt 10
+- Apps updated: Thierry Henry — was 5, Transfermarkt 6
+- Apps updated: Pedro — was 7, Transfermarkt 9
+- Apps updated: Bojan Krkic — was 3, Transfermarkt 5
 - Not in our data: Rafa Márquez (tm 2904, 4 apps, 0 goals)
 - Not in our data: Jonathan dos Santos (tm 60445, 1 apps, 0 goals)
 - Not in our data: Jeffrén (tm 53309, 2 apps, 0 goals)
@@ -393,14 +393,14 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/15 matched · 15 squad numbers · goals 28
 
-- Apps differ: Victor Valdes — ours 13, Transfermarkt 11
-- Apps differ: Eric Abidal — ours 7, Transfermarkt 8
-- Apps differ: Adriano — ours 4, Transfermarkt 6
-- Apps differ: Javier Mascherano — ours 8, Transfermarkt 11
-- Apps differ: Andres Iniesta — ours 11, Transfermarkt 10
-- Apps differ: Seydou Keita — ours 7, Transfermarkt 10
-- Apps differ: Pedro — ours 11, Transfermarkt 12
-- Apps differ: Ibrahim Afellay — ours 4, Transfermarkt 6
+- Apps updated: Victor Valdes — was 13, Transfermarkt 11
+- Apps updated: Eric Abidal — was 7, Transfermarkt 8
+- Apps updated: Adriano — was 4, Transfermarkt 6
+- Apps updated: Javier Mascherano — was 8, Transfermarkt 11
+- Apps updated: Andres Iniesta — was 11, Transfermarkt 10
+- Apps updated: Seydou Keita — was 7, Transfermarkt 10
+- Apps updated: Pedro — was 11, Transfermarkt 12
+- Apps updated: Ibrahim Afellay — was 4, Transfermarkt 6
 - Not in our data: José Manuel Pinto (tm 7537, 2 apps, 0 goals)
 - Not in our data: Marc Bartra (tm 99922, 1 apps, 0 goals)
 - Not in our data: Gabriel Milito (tm 7968, 2 apps, 0 goals)
@@ -417,19 +417,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 29
 
-- Apps differ: Victor Valdes — ours 10, Transfermarkt 11
-- Apps differ: Carles Puyol — ours 4, Transfermarkt 9
-- Apps differ: Gerard Pique — ours 10, Transfermarkt 5
-- Apps differ: Eric Abidal — ours 3, Transfermarkt 6
-- Apps differ: Adriano — ours 5, Transfermarkt 7
-- Apps differ: Javier Mascherano — ours 9, Transfermarkt 10
-- Apps differ: Xavi — ours 10, Transfermarkt 9
-- Apps differ: Andres Iniesta — ours 10, Transfermarkt 8
-- Apps differ: Thiago Alcantara — ours 4, Transfermarkt 7
-- Apps differ: Lionel Messi — ours 10, Transfermarkt 11
-- Apps differ: Alexis Sanchez — ours 10, Transfermarkt 6
-- Apps differ: David Villa — ours 5, Transfermarkt 4
-- Apps differ: Isaac Cuenca — ours 3, Transfermarkt 7
+- Apps updated: Victor Valdes — was 10, Transfermarkt 11
+- Apps updated: Carles Puyol — was 4, Transfermarkt 9
+- Apps updated: Gerard Pique — was 10, Transfermarkt 5
+- Apps updated: Eric Abidal — was 3, Transfermarkt 6
+- Apps updated: Adriano — was 5, Transfermarkt 7
+- Apps updated: Javier Mascherano — was 9, Transfermarkt 10
+- Apps updated: Xavi — was 10, Transfermarkt 9
+- Apps updated: Andres Iniesta — was 10, Transfermarkt 8
+- Apps updated: Thiago Alcantara — was 4, Transfermarkt 7
+- Apps updated: Lionel Messi — was 10, Transfermarkt 11
+- Apps updated: Alexis Sanchez — was 10, Transfermarkt 6
+- Apps updated: David Villa — was 5, Transfermarkt 4
+- Apps updated: Isaac Cuenca — was 3, Transfermarkt 7
 - Not in our data: José Manuel Pinto (tm 7537, 1 apps, 0 goals)
 - Not in our data: Marc Bartra (tm 99922, 1 apps, 0 goals)
 - Not in our data: Marc Muniesa (tm 74228, 2 apps, 0 goals)
@@ -449,21 +449,21 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/19 matched · 19 squad numbers · goals 18
 
-- Apps differ: Victor Valdes — ours 10, Transfermarkt 11
-- Apps differ: Jose Manuel Pinto — ours 2, Transfermarkt 1
-- Apps differ: Carles Puyol — ours 3, Transfermarkt 4
-- Apps differ: Jordi Alba — ours 10, Transfermarkt 9
-- Apps differ: Javier Mascherano — ours 9, Transfermarkt 8
-- Apps differ: Adriano — ours 4, Transfermarkt 6
-- Apps differ: Marc Bartra — ours 2, Transfermarkt 6
-- Apps differ: Xavi — ours 10, Transfermarkt 11
-- Apps differ: Sergio Busquets — ours 10, Transfermarkt 8
-- Apps differ: Cesc Fabregas — ours 9, Transfermarkt 8
-- Apps differ: Alex Song — ours 4, Transfermarkt 8
-- Apps differ: Lionel Messi — ours 10, Transfermarkt 11
-- Apps differ: Alexis Sanchez — ours 7, Transfermarkt 9
-- Apps differ: David Villa — ours 6, Transfermarkt 10
-- Apps differ: Cristian Tello — ours 5, Transfermarkt 4
+- Apps updated: Victor Valdes — was 10, Transfermarkt 11
+- Apps updated: Jose Manuel Pinto — was 2, Transfermarkt 1
+- Apps updated: Carles Puyol — was 3, Transfermarkt 4
+- Apps updated: Jordi Alba — was 10, Transfermarkt 9
+- Apps updated: Javier Mascherano — was 9, Transfermarkt 8
+- Apps updated: Adriano — was 4, Transfermarkt 6
+- Apps updated: Marc Bartra — was 2, Transfermarkt 6
+- Apps updated: Xavi — was 10, Transfermarkt 11
+- Apps updated: Sergio Busquets — was 10, Transfermarkt 8
+- Apps updated: Cesc Fabregas — was 9, Transfermarkt 8
+- Apps updated: Alex Song — was 4, Transfermarkt 8
+- Apps updated: Lionel Messi — was 10, Transfermarkt 11
+- Apps updated: Alexis Sanchez — was 7, Transfermarkt 9
+- Apps updated: David Villa — was 6, Transfermarkt 10
+- Apps updated: Cristian Tello — was 5, Transfermarkt 4
 - Not in our data: Martín Montoya (tm 68645, 3 apps, 0 goals)
 - Not in our data: Carles Planas (tm 66099, 1 apps, 0 goals)
 - Not in our data: Sergi Roberto (tm 85370, 1 apps, 0 goals)
@@ -475,18 +475,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/19 matched · 19 squad numbers · goals 21
 
-- Apps differ: Victor Valdes — ours 5, Transfermarkt 6
-- Apps differ: Jose Manuel Pinto — ours 5, Transfermarkt 4
-- Apps differ: Javier Mascherano — ours 8, Transfermarkt 9
-- Apps differ: Dani Alves — ours 9, Transfermarkt 8
-- Apps differ: Jordi Alba — ours 8, Transfermarkt 4
-- Apps differ: Adriano — ours 3, Transfermarkt 5
-- Apps differ: Xavi — ours 8, Transfermarkt 10
-- Apps differ: Cesc Fabregas — ours 7, Transfermarkt 9
-- Apps differ: Alex Song — ours 2, Transfermarkt 4
-- Apps differ: Neymar — ours 9, Transfermarkt 10
-- Apps differ: Alexis Sanchez — ours 6, Transfermarkt 9
-- Apps differ: Cristian Tello — ours 3, Transfermarkt 2
+- Apps updated: Victor Valdes — was 5, Transfermarkt 6
+- Apps updated: Jose Manuel Pinto — was 5, Transfermarkt 4
+- Apps updated: Javier Mascherano — was 8, Transfermarkt 9
+- Apps updated: Dani Alves — was 9, Transfermarkt 8
+- Apps updated: Jordi Alba — was 8, Transfermarkt 4
+- Apps updated: Adriano — was 3, Transfermarkt 5
+- Apps updated: Xavi — was 8, Transfermarkt 10
+- Apps updated: Cesc Fabregas — was 7, Transfermarkt 9
+- Apps updated: Alex Song — was 2, Transfermarkt 4
+- Apps updated: Neymar — was 9, Transfermarkt 10
+- Apps updated: Alexis Sanchez — was 6, Transfermarkt 9
+- Apps updated: Cristian Tello — was 3, Transfermarkt 2
 - Not in our data: Patric (tm 126729, 1 apps, 0 goals)
 - Not in our data: Carles Puyol (tm 7594, 1 apps, 0 goals)
 - Not in our data: Sergi Roberto (tm 85370, 4 apps, 0 goals)
@@ -497,20 +497,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/19 matched · 17 squad numbers · goals 19
 
-- Apps differ: Hans-Jorg Butt — ours 10, Transfermarkt 13
-- Apps differ: Philipp Lahm — ours 12, Transfermarkt 13
-- Apps differ: Martin Demichelis — ours 10, Transfermarkt 9
-- Apps differ: Daniel Van Buyten — ours 8, Transfermarkt 12
-- Apps differ: Holger Badstuber — ours 5, Transfermarkt 12
-- Apps differ: Diego Contento — ours 2, Transfermarkt 3
-- Apps differ: Franck Ribery — ours 11, Transfermarkt 7
-- Apps differ: Arjen Robben — ours 8, Transfermarkt 10
-- Apps differ: Bastian Schweinsteiger — ours 10, Transfermarkt 12
-- Apps differ: Thomas Mueller — ours 11, Transfermarkt 12
-- Apps differ: Danijel Pranjic — ours 5, Transfermarkt 9
-- Apps differ: Andreas Ottl — ours 3, Transfermarkt 4
-- Apps differ: Miroslav Klose — ours 7, Transfermarkt 8
-- Apps differ: Mario Gomez — ours 5, Transfermarkt 12
+- Apps updated: Hans-Jorg Butt — was 10, Transfermarkt 13
+- Apps updated: Philipp Lahm — was 12, Transfermarkt 13
+- Apps updated: Martin Demichelis — was 10, Transfermarkt 9
+- Apps updated: Daniel Van Buyten — was 8, Transfermarkt 12
+- Apps updated: Holger Badstuber — was 5, Transfermarkt 12
+- Apps updated: Diego Contento — was 2, Transfermarkt 3
+- Apps updated: Franck Ribery — was 11, Transfermarkt 7
+- Apps updated: Arjen Robben — was 8, Transfermarkt 10
+- Apps updated: Bastian Schweinsteiger — was 10, Transfermarkt 12
+- Apps updated: Thomas Mueller — was 11, Transfermarkt 12
+- Apps updated: Danijel Pranjic — was 5, Transfermarkt 9
+- Apps updated: Andreas Ottl — was 3, Transfermarkt 4
+- Apps updated: Miroslav Klose — was 7, Transfermarkt 8
+- Apps updated: Mario Gomez — was 5, Transfermarkt 12
 - **Unmatched:** Michael Rensing (`bayern-2009-10-rensing`)
 - **Unmatched:** Lucio (`bayern-2009-10-lucio`)
 - Not in our data: David Alaba (tm 59016, 2 apps, 0 goals)
@@ -523,18 +523,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/16 matched · 15 squad numbers · goals 15
 
-- Apps differ: Hans-Jorg Butt — ours 3, Transfermarkt 4
-- Apps differ: Thomas Kraft — ours 5, Transfermarkt 4
-- Apps differ: Holger Badstuber — ours 8, Transfermarkt 5
-- Apps differ: Daniel Van Buyten — ours 6, Transfermarkt 5
-- Apps differ: Diego Contento — ours 5, Transfermarkt 3
-- Apps differ: Franck Ribery — ours 7, Transfermarkt 4
-- Apps differ: Arjen Robben — ours 6, Transfermarkt 2
-- Apps differ: Bastian Schweinsteiger — ours 8, Transfermarkt 7
-- Apps differ: Toni Kroos — ours 6, Transfermarkt 7
-- Apps differ: Danijel Pranjic — ours 4, Transfermarkt 7
-- Apps differ: Luiz Gustavo — ours 4, Transfermarkt 2
-- Apps differ: Ivica Olic — ours 6, Transfermarkt 2
+- Apps updated: Hans-Jorg Butt — was 3, Transfermarkt 4
+- Apps updated: Thomas Kraft — was 5, Transfermarkt 4
+- Apps updated: Holger Badstuber — was 8, Transfermarkt 5
+- Apps updated: Daniel Van Buyten — was 6, Transfermarkt 5
+- Apps updated: Diego Contento — was 5, Transfermarkt 3
+- Apps updated: Franck Ribery — was 7, Transfermarkt 4
+- Apps updated: Arjen Robben — was 6, Transfermarkt 2
+- Apps updated: Bastian Schweinsteiger — was 8, Transfermarkt 7
+- Apps updated: Toni Kroos — was 6, Transfermarkt 7
+- Apps updated: Danijel Pranjic — was 4, Transfermarkt 7
+- Apps updated: Luiz Gustavo — was 4, Transfermarkt 2
+- Apps updated: Ivica Olic — was 6, Transfermarkt 2
 - **Unmatched:** Jerome Boateng (`bayern-2010-11-boateng`)
 - Not in our data: Breno (tm 52947, 3 apps, 0 goals)
 - Not in our data: Edson Braafheid (tm 16731, 1 apps, 0 goals)
@@ -549,21 +549,21 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 26
 
-- Apps differ: Manuel Neuer — ours 13, Transfermarkt 12
-- Apps differ: Philipp Lahm — ours 13, Transfermarkt 12
-- Apps differ: Jerome Boateng — ours 11, Transfermarkt 13
-- Apps differ: Diego Contento — ours 4, Transfermarkt 2
-- Apps differ: Daniel Van Buyten — ours 5, Transfermarkt 6
-- Apps differ: Rafinha — ours 4, Transfermarkt 6
-- Apps differ: Franck Ribery — ours 13, Transfermarkt 12
-- Apps differ: Arjen Robben — ours 12, Transfermarkt 8
-- Apps differ: Bastian Schweinsteiger — ours 12, Transfermarkt 9
-- Apps differ: Toni Kroos — ours 10, Transfermarkt 12
-- Apps differ: Thomas Mueller — ours 13, Transfermarkt 12
-- Apps differ: Luiz Gustavo — ours 8, Transfermarkt 10
-- Apps differ: Anatoliy Tymoschuk — ours 6, Transfermarkt 11
-- Apps differ: Mario Gomez — ours 13, Transfermarkt 12
-- Apps differ: Ivica Olic — ours 7, Transfermarkt 5
+- Apps updated: Manuel Neuer — was 13, Transfermarkt 12
+- Apps updated: Philipp Lahm — was 13, Transfermarkt 12
+- Apps updated: Jerome Boateng — was 11, Transfermarkt 13
+- Apps updated: Diego Contento — was 4, Transfermarkt 2
+- Apps updated: Daniel Van Buyten — was 5, Transfermarkt 6
+- Apps updated: Rafinha — was 4, Transfermarkt 6
+- Apps updated: Franck Ribery — was 13, Transfermarkt 12
+- Apps updated: Arjen Robben — was 12, Transfermarkt 8
+- Apps updated: Bastian Schweinsteiger — was 12, Transfermarkt 9
+- Apps updated: Toni Kroos — was 10, Transfermarkt 12
+- Apps updated: Thomas Mueller — was 13, Transfermarkt 12
+- Apps updated: Luiz Gustavo — was 8, Transfermarkt 10
+- Apps updated: Anatoliy Tymoschuk — was 6, Transfermarkt 11
+- Apps updated: Mario Gomez — was 13, Transfermarkt 12
+- Apps updated: Ivica Olic — was 7, Transfermarkt 5
 - Not in our data: Hans Jörg Butt (tm 294, 1 apps, 0 goals)
 - Not in our data: Danijel Pranjic (tm 25617, 5 apps, 0 goals)
 - Not in our data: Takashi Usami (tm 111881, 1 apps, 0 goals)
@@ -573,20 +573,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 26
 
-- Apps differ: Philipp Lahm — ours 13, Transfermarkt 12
-- Apps differ: Jerome Boateng — ours 11, Transfermarkt 9
-- Apps differ: David Alaba — ours 12, Transfermarkt 11
-- Apps differ: Daniel Van Buyten — ours 4, Transfermarkt 6
-- Apps differ: Rafinha — ours 4, Transfermarkt 2
-- Apps differ: Franck Ribery — ours 13, Transfermarkt 12
-- Apps differ: Arjen Robben — ours 12, Transfermarkt 9
-- Apps differ: Bastian Schweinsteiger — ours 11, Transfermarkt 12
-- Apps differ: Toni Kroos — ours 11, Transfermarkt 9
-- Apps differ: Javi Martinez — ours 10, Transfermarkt 11
-- Apps differ: Luiz Gustavo — ours 8, Transfermarkt 10
-- Apps differ: Xherdan Shaqiri — ours 5, Transfermarkt 7
-- Apps differ: Mario Mandzukic — ours 12, Transfermarkt 10
-- Apps differ: Mario Gomez — ours 5, Transfermarkt 7
+- Apps updated: Philipp Lahm — was 13, Transfermarkt 12
+- Apps updated: Jerome Boateng — was 11, Transfermarkt 9
+- Apps updated: David Alaba — was 12, Transfermarkt 11
+- Apps updated: Daniel Van Buyten — was 4, Transfermarkt 6
+- Apps updated: Rafinha — was 4, Transfermarkt 2
+- Apps updated: Franck Ribery — was 13, Transfermarkt 12
+- Apps updated: Arjen Robben — was 12, Transfermarkt 9
+- Apps updated: Bastian Schweinsteiger — was 11, Transfermarkt 12
+- Apps updated: Toni Kroos — was 11, Transfermarkt 9
+- Apps updated: Javi Martinez — was 10, Transfermarkt 11
+- Apps updated: Luiz Gustavo — was 8, Transfermarkt 10
+- Apps updated: Xherdan Shaqiri — was 5, Transfermarkt 7
+- Apps updated: Mario Mandzukic — was 12, Transfermarkt 10
+- Apps updated: Mario Gomez — was 5, Transfermarkt 7
 - Not in our data: Diego Contento (tm 39717, 1 apps, 0 goals)
 - Not in our data: Holger Badstuber (tm 54659, 4 apps, 0 goals)
 - Not in our data: Anatoliy Tymoshchuk (tm 14944, 4 apps, 0 goals)
@@ -596,19 +596,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 16 squad numbers · goals 24
 
-- Apps differ: Manuel Neuer — ours 11, Transfermarkt 12
-- Apps differ: Philipp Lahm — ours 10, Transfermarkt 12
-- Apps differ: Jerome Boateng — ours 8, Transfermarkt 9
-- Apps differ: Dante — ours 10, Transfermarkt 9
-- Apps differ: David Alaba — ours 10, Transfermarkt 12
-- Apps differ: Rafinha — ours 6, Transfermarkt 9
-- Apps differ: Daniel Van Buyten — ours 3, Transfermarkt 2
-- Apps differ: Franck Ribery — ours 9, Transfermarkt 10
-- Apps differ: Bastian Schweinsteiger — ours 6, Transfermarkt 8
-- Apps differ: Toni Kroos — ours 11, Transfermarkt 12
-- Apps differ: Thomas Mueller — ours 11, Transfermarkt 12
-- Apps differ: Javi Martinez — ours 6, Transfermarkt 8
-- Apps differ: Mario Gotze — ours 9, Transfermarkt 11
+- Apps updated: Manuel Neuer — was 11, Transfermarkt 12
+- Apps updated: Philipp Lahm — was 10, Transfermarkt 12
+- Apps updated: Jerome Boateng — was 8, Transfermarkt 9
+- Apps updated: Dante — was 10, Transfermarkt 9
+- Apps updated: David Alaba — was 10, Transfermarkt 12
+- Apps updated: Rafinha — was 6, Transfermarkt 9
+- Apps updated: Daniel Van Buyten — was 3, Transfermarkt 2
+- Apps updated: Franck Ribery — was 9, Transfermarkt 10
+- Apps updated: Bastian Schweinsteiger — was 6, Transfermarkt 8
+- Apps updated: Toni Kroos — was 11, Transfermarkt 12
+- Apps updated: Thomas Mueller — was 11, Transfermarkt 12
+- Apps updated: Javi Martinez — was 6, Transfermarkt 8
+- Apps updated: Mario Gotze — was 9, Transfermarkt 11
 - Not in our data: Diego Contento (tm 39717, 2 apps, 0 goals)
 - Not in our data: Mitchell Weiser (tm 119211, 1 apps, 0 goals)
 - Not in our data: Xherdan Shaqiri (tm 86792, 3 apps, 0 goals)
@@ -620,19 +620,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/17 matched · 16 squad numbers · goals 11
 
-- Apps differ: Petr Cech — ours 8, Transfermarkt 6
-- Apps differ: John Terry — ours 7, Transfermarkt 8
-- Apps differ: Alex — ours 6, Transfermarkt 2
-- Apps differ: Ashley Cole — ours 8, Transfermarkt 4
-- Apps differ: Ricardo Carvalho — ours 4, Transfermarkt 5
-- Apps differ: Yuri Zhirkov — ours 3, Transfermarkt 4
-- Apps differ: Frank Lampard — ours 8, Transfermarkt 7
-- Apps differ: Michael Ballack — ours 5, Transfermarkt 6
-- Apps differ: John Obi Mikel — ours 6, Transfermarkt 4
-- Apps differ: Michael Essien — ours 4, Transfermarkt 6
-- Apps differ: Didier Drogba — ours 8, Transfermarkt 5
-- Apps differ: Florent Malouda — ours 7, Transfermarkt 8
-- Apps differ: Salomon Kalou — ours 5, Transfermarkt 6
+- Apps updated: Petr Cech — was 8, Transfermarkt 6
+- Apps updated: John Terry — was 7, Transfermarkt 8
+- Apps updated: Alex — was 6, Transfermarkt 2
+- Apps updated: Ashley Cole — was 8, Transfermarkt 4
+- Apps updated: Ricardo Carvalho — was 4, Transfermarkt 5
+- Apps updated: Yuri Zhirkov — was 3, Transfermarkt 4
+- Apps updated: Frank Lampard — was 8, Transfermarkt 7
+- Apps updated: Michael Ballack — was 5, Transfermarkt 6
+- Apps updated: John Obi Mikel — was 6, Transfermarkt 4
+- Apps updated: Michael Essien — was 4, Transfermarkt 6
+- Apps updated: Didier Drogba — was 8, Transfermarkt 5
+- Apps updated: Florent Malouda — was 7, Transfermarkt 8
+- Apps updated: Salomon Kalou — was 5, Transfermarkt 6
 - **Unmatched:** Jose Bosingwa (`chelsea-2009-10-bosingwa`)
 - Not in our data: Ross Turnbull (tm 29159, 2 apps, 0 goals)
 - Not in our data: Hilário (tm 13886, 1 apps, 0 goals)
@@ -646,19 +646,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/15 matched · 15 squad numbers · goals 15
 
-- Apps differ: Petr Cech — ours 8, Transfermarkt 9
-- Apps differ: John Terry — ours 7, Transfermarkt 8
-- Apps differ: Alex — ours 5, Transfermarkt 4
-- Apps differ: Ashley Cole — ours 8, Transfermarkt 7
-- Apps differ: Branislav Ivanovic — ours 7, Transfermarkt 10
-- Apps differ: Frank Lampard — ours 8, Transfermarkt 4
-- Apps differ: Michael Essien — ours 3, Transfermarkt 8
-- Apps differ: Ramires — ours 7, Transfermarkt 8
-- Apps differ: Didier Drogba — ours 8, Transfermarkt 7
-- Apps differ: Nicolas Anelka — ours 7, Transfermarkt 9
-- Apps differ: Florent Malouda — ours 7, Transfermarkt 9
-- Apps differ: Salomon Kalou — ours 5, Transfermarkt 6
-- Apps differ: Yuri Zhirkov — ours 2, Transfermarkt 7
+- Apps updated: Petr Cech — was 8, Transfermarkt 9
+- Apps updated: John Terry — was 7, Transfermarkt 8
+- Apps updated: Alex — was 5, Transfermarkt 4
+- Apps updated: Ashley Cole — was 8, Transfermarkt 7
+- Apps updated: Branislav Ivanovic — was 7, Transfermarkt 10
+- Apps updated: Frank Lampard — was 8, Transfermarkt 4
+- Apps updated: Michael Essien — was 3, Transfermarkt 8
+- Apps updated: Ramires — was 7, Transfermarkt 8
+- Apps updated: Didier Drogba — was 8, Transfermarkt 7
+- Apps updated: Nicolas Anelka — was 7, Transfermarkt 9
+- Apps updated: Florent Malouda — was 7, Transfermarkt 9
+- Apps updated: Salomon Kalou — was 5, Transfermarkt 6
+- Apps updated: Yuri Zhirkov — was 2, Transfermarkt 7
 - Not in our data: Ross Turnbull (tm 29159, 1 apps, 0 goals)
 - Not in our data: Patrick van Aanholt (tm 52119, 4 apps, 0 goals)
 - Not in our data: Paulo Ferreira (tm 9832, 5 apps, 0 goals)
@@ -674,17 +674,17 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 25
 
-- Apps differ: John Terry — ours 9, Transfermarkt 8
-- Apps differ: Gary Cahill — ours 6, Transfermarkt 5
-- Apps differ: David Luiz — ours 9, Transfermarkt 11
-- Apps differ: Ashley Cole — ours 13, Transfermarkt 12
-- Apps differ: Jose Bosingwa — ours 7, Transfermarkt 11
-- Apps differ: Juan Mata — ours 10, Transfermarkt 12
-- Apps differ: Raul Meireles — ours 8, Transfermarkt 11
-- Apps differ: Didier Drogba — ours 13, Transfermarkt 8
-- Apps differ: Daniel Sturridge — ours 5, Transfermarkt 7
-- Apps differ: Salomon Kalou — ours 8, Transfermarkt 7
-- Apps differ: Florent Malouda — ours 6, Transfermarkt 9
+- Apps updated: John Terry — was 9, Transfermarkt 8
+- Apps updated: Gary Cahill — was 6, Transfermarkt 5
+- Apps updated: David Luiz — was 9, Transfermarkt 11
+- Apps updated: Ashley Cole — was 13, Transfermarkt 12
+- Apps updated: Jose Bosingwa — was 7, Transfermarkt 11
+- Apps updated: Juan Mata — was 10, Transfermarkt 12
+- Apps updated: Raul Meireles — was 8, Transfermarkt 11
+- Apps updated: Didier Drogba — was 13, Transfermarkt 8
+- Apps updated: Daniel Sturridge — was 5, Transfermarkt 7
+- Apps updated: Salomon Kalou — was 8, Transfermarkt 7
+- Apps updated: Florent Malouda — was 6, Transfermarkt 9
 - Not in our data: Alex (tm 15420, 3 apps, 0 goals)
 - Not in our data: Paulo Ferreira (tm 9832, 2 apps, 0 goals)
 - Not in our data: Ryan Bertrand (tm 40611, 1 apps, 0 goals)
@@ -696,20 +696,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/16 matched · 15 squad numbers · goals 16
 
-- Apps differ: Petr Cech — ours 8, Transfermarkt 6
-- Apps differ: John Terry — ours 5, Transfermarkt 2
-- Apps differ: Gary Cahill — ours 7, Transfermarkt 4
-- Apps differ: David Luiz — ours 7, Transfermarkt 6
-- Apps differ: Ashley Cole — ours 8, Transfermarkt 5
-- Apps differ: Branislav Ivanovic — ours 7, Transfermarkt 6
-- Apps differ: Cesar Azpilicueta — ours 4, Transfermarkt 1
-- Apps differ: Frank Lampard — ours 7, Transfermarkt 3
-- Apps differ: Ramires — ours 7, Transfermarkt 6
-- Apps differ: Oscar — ours 8, Transfermarkt 6
-- Apps differ: Juan Mata — ours 7, Transfermarkt 6
-- Apps differ: Eden Hazard — ours 8, Transfermarkt 6
-- Apps differ: Fernando Torres — ours 7, Transfermarkt 6
-- Apps differ: Victor Moses — ours 5, Transfermarkt 4
+- Apps updated: Petr Cech — was 8, Transfermarkt 6
+- Apps updated: John Terry — was 5, Transfermarkt 2
+- Apps updated: Gary Cahill — was 7, Transfermarkt 4
+- Apps updated: David Luiz — was 7, Transfermarkt 6
+- Apps updated: Ashley Cole — was 8, Transfermarkt 5
+- Apps updated: Branislav Ivanovic — was 7, Transfermarkt 6
+- Apps updated: Cesar Azpilicueta — was 4, Transfermarkt 1
+- Apps updated: Frank Lampard — was 7, Transfermarkt 3
+- Apps updated: Ramires — was 7, Transfermarkt 6
+- Apps updated: Oscar — was 8, Transfermarkt 6
+- Apps updated: Juan Mata — was 7, Transfermarkt 6
+- Apps updated: Eden Hazard — was 8, Transfermarkt 6
+- Apps updated: Fernando Torres — was 7, Transfermarkt 6
+- Apps updated: Victor Moses — was 5, Transfermarkt 4
 - **Unmatched:** Demba Ba (`chelsea-2012-13-ba`)
 - Not in our data: Paulo Ferreira (tm 9832, 1 apps, 0 goals)
 - Not in our data: Ryan Bertrand (tm 40611, 3 apps, 0 goals)
@@ -720,23 +720,23 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 16 squad numbers · goals 17
 
-- Apps differ: Petr Cech — ours 8, Transfermarkt 10
-- Apps differ: Mark Schwarzer — ours 2, Transfermarkt 3
-- Apps differ: John Terry — ours 7, Transfermarkt 11
-- Apps differ: Gary Cahill — ours 8, Transfermarkt 10
-- Apps differ: Ashley Cole — ours 6, Transfermarkt 5
-- Apps differ: Branislav Ivanovic — ours 8, Transfermarkt 11
-- Apps differ: Cesar Azpilicueta — ours 6, Transfermarkt 10
-- Apps differ: Frank Lampard — ours 7, Transfermarkt 11
-- Apps differ: Ramires — ours 7, Transfermarkt 10
-- Apps differ: John Obi Mikel — ours 4, Transfermarkt 7
-- Apps differ: Oscar — ours 8, Transfermarkt 10
-- Apps differ: Eden Hazard — ours 8, Transfermarkt 9
-- Apps differ: Willian — ours 7, Transfermarkt 11
-- Apps differ: Andre Schurrle — ours 6, Transfermarkt 10
-- Apps differ: Samuel Eto'o — ours 6, Transfermarkt 9
-- Apps differ: Fernando Torres — ours 5, Transfermarkt 9
-- Apps differ: Demba Ba — ours 4, Transfermarkt 6
+- Apps updated: Petr Cech — was 8, Transfermarkt 10
+- Apps updated: Mark Schwarzer — was 2, Transfermarkt 3
+- Apps updated: John Terry — was 7, Transfermarkt 11
+- Apps updated: Gary Cahill — was 8, Transfermarkt 10
+- Apps updated: Ashley Cole — was 6, Transfermarkt 5
+- Apps updated: Branislav Ivanovic — was 8, Transfermarkt 11
+- Apps updated: Cesar Azpilicueta — was 6, Transfermarkt 10
+- Apps updated: Frank Lampard — was 7, Transfermarkt 11
+- Apps updated: Ramires — was 7, Transfermarkt 10
+- Apps updated: John Obi Mikel — was 4, Transfermarkt 7
+- Apps updated: Oscar — was 8, Transfermarkt 10
+- Apps updated: Eden Hazard — was 8, Transfermarkt 9
+- Apps updated: Willian — was 7, Transfermarkt 11
+- Apps updated: Andre Schurrle — was 6, Transfermarkt 10
+- Apps updated: Samuel Eto'o — was 6, Transfermarkt 9
+- Apps updated: Fernando Torres — was 5, Transfermarkt 9
+- Apps updated: Demba Ba — was 4, Transfermarkt 6
 - Not in our data: Tomas Kalas (tm 148657, 1 apps, 0 goals)
 - Not in our data: Kevin De Bruyne (tm 88755, 3 apps, 0 goals)
 - Not in our data: Juan Mata (tm 44068, 2 apps, 0 goals)
@@ -746,20 +746,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 17
 
-- Apps differ: Maicon — ours 12, Transfermarkt 13
-- Apps differ: Walter Samuel — ours 11, Transfermarkt 13
-- Apps differ: Cristian Chivu — ours 10, Transfermarkt 9
-- Apps differ: Javier Zanetti — ours 12, Transfermarkt 13
-- Apps differ: Ivan Cordoba — ours 4, Transfermarkt 2
-- Apps differ: Marco Materazzi — ours 2, Transfermarkt 4
-- Apps differ: Davide Santon — ours 2, Transfermarkt 1
-- Apps differ: Wesley Sneijder — ours 13, Transfermarkt 11
-- Apps differ: Dejan Stankovic — ours 10, Transfermarkt 12
-- Apps differ: Sulley Muntari — ours 5, Transfermarkt 9
-- Apps differ: Samuel Eto'o — ours 12, Transfermarkt 13
-- Apps differ: Diego Milito — ours 12, Transfermarkt 11
-- Apps differ: Goran Pandev — ours 5, Transfermarkt 6
-- Apps differ: Mario Balotelli — ours 6, Transfermarkt 8
+- Apps updated: Maicon — was 12, Transfermarkt 13
+- Apps updated: Walter Samuel — was 11, Transfermarkt 13
+- Apps updated: Cristian Chivu — was 10, Transfermarkt 9
+- Apps updated: Javier Zanetti — was 12, Transfermarkt 13
+- Apps updated: Ivan Cordoba — was 4, Transfermarkt 2
+- Apps updated: Marco Materazzi — was 2, Transfermarkt 4
+- Apps updated: Davide Santon — was 2, Transfermarkt 1
+- Apps updated: Wesley Sneijder — was 13, Transfermarkt 11
+- Apps updated: Dejan Stankovic — was 10, Transfermarkt 12
+- Apps updated: Sulley Muntari — was 5, Transfermarkt 9
+- Apps updated: Samuel Eto'o — was 12, Transfermarkt 13
+- Apps updated: Diego Milito — was 12, Transfermarkt 11
+- Apps updated: Goran Pandev — was 5, Transfermarkt 6
+- Apps updated: Mario Balotelli — was 6, Transfermarkt 8
 - Not in our data: Patrick Vieira (tm 3183, 2 apps, 0 goals)
 - Not in our data: McDonald Mariga (tm 37124, 3 apps, 0 goals)
 - Not in our data: Ricardo Quaresma (tm 4188, 2 apps, 0 goals)
@@ -770,18 +770,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 16 squad numbers · goals 18
 
-- Apps differ: Julio Cesar — ours 8, Transfermarkt 7
-- Apps differ: Lucio — ours 7, Transfermarkt 8
-- Apps differ: Walter Samuel — ours 7, Transfermarkt 3
-- Apps differ: Cristian Chivu — ours 5, Transfermarkt 6
-- Apps differ: Andrea Ranocchia — ours 2, Transfermarkt 4
-- Apps differ: Esteban Cambiasso — ours 8, Transfermarkt 7
-- Apps differ: Wesley Sneijder — ours 8, Transfermarkt 9
-- Apps differ: Sulley Muntari — ours 4, Transfermarkt 3
-- Apps differ: Samuel Eto'o — ours 8, Transfermarkt 10
-- Apps differ: Diego Milito — ours 7, Transfermarkt 4
-- Apps differ: Goran Pandev — ours 6, Transfermarkt 7
-- Apps differ: Philippe Coutinho — ours 1, Transfermarkt 6
+- Apps updated: Julio Cesar — was 8, Transfermarkt 7
+- Apps updated: Lucio — was 7, Transfermarkt 8
+- Apps updated: Walter Samuel — was 7, Transfermarkt 3
+- Apps updated: Cristian Chivu — was 5, Transfermarkt 6
+- Apps updated: Andrea Ranocchia — was 2, Transfermarkt 4
+- Apps updated: Esteban Cambiasso — was 8, Transfermarkt 7
+- Apps updated: Wesley Sneijder — was 8, Transfermarkt 9
+- Apps updated: Sulley Muntari — was 4, Transfermarkt 3
+- Apps updated: Samuel Eto'o — was 8, Transfermarkt 10
+- Apps updated: Diego Milito — was 7, Transfermarkt 4
+- Apps updated: Goran Pandev — was 6, Transfermarkt 7
+- Apps updated: Philippe Coutinho — was 1, Transfermarkt 6
 - Not in our data: Luca Castellazzi (tm 6058, 3 apps, 0 goals)
 - Not in our data: Paolo Orlandoni (tm 21797, 1 apps, 0 goals)
 - Not in our data: Cristiano Biraghi (tm 124555, 2 apps, 0 goals)
@@ -800,18 +800,18 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 16/16 matched · 16 squad numbers · goals 9
 
-- Apps differ: Julio Cesar — ours 8, Transfermarkt 6
-- Apps differ: Maicon — ours 7, Transfermarkt 3
-- Apps differ: Walter Samuel — ours 7, Transfermarkt 6
-- Apps differ: Cristian Chivu — ours 5, Transfermarkt 6
-- Apps differ: Yuto Nagatomo — ours 6, Transfermarkt 7
-- Apps differ: Andrea Ranocchia — ours 4, Transfermarkt 2
-- Apps differ: Wesley Sneijder — ours 8, Transfermarkt 5
-- Apps differ: Dejan Stankovic — ours 6, Transfermarkt 5
-- Apps differ: Joel Obi — ours 3, Transfermarkt 7
-- Apps differ: Giampaolo Pazzini — ours 5, Transfermarkt 6
-- Apps differ: Mauro Zarate — ours 3, Transfermarkt 7
-- Apps differ: Diego Forlan — ours 4, Transfermarkt 2
+- Apps updated: Julio Cesar — was 8, Transfermarkt 6
+- Apps updated: Maicon — was 7, Transfermarkt 3
+- Apps updated: Walter Samuel — was 7, Transfermarkt 6
+- Apps updated: Cristian Chivu — was 5, Transfermarkt 6
+- Apps updated: Yuto Nagatomo — was 6, Transfermarkt 7
+- Apps updated: Andrea Ranocchia — was 4, Transfermarkt 2
+- Apps updated: Wesley Sneijder — was 8, Transfermarkt 5
+- Apps updated: Dejan Stankovic — was 6, Transfermarkt 5
+- Apps updated: Joel Obi — was 3, Transfermarkt 7
+- Apps updated: Giampaolo Pazzini — was 5, Transfermarkt 6
+- Apps updated: Mauro Zarate — was 3, Transfermarkt 7
+- Apps updated: Diego Forlan — was 4, Transfermarkt 2
 - Not in our data: Luca Castellazzi (tm 6058, 2 apps, 0 goals)
 - Not in our data: Davide Faraoni (tm 73926, 2 apps, 0 goals)
 - Not in our data: Luca Caldirola (tm 88680, 1 apps, 0 goals)
@@ -826,19 +826,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 4
 
-- Apps differ: Giorgio Chiellini — ours 6, Transfermarkt 4
-- Apps differ: Fabio Cannavaro — ours 5, Transfermarkt 3
-- Apps differ: Nicola Legrottaglie — ours 3, Transfermarkt 5
-- Apps differ: Fabio Grosso — ours 4, Transfermarkt 6
-- Apps differ: Zdenek Grygera — ours 4, Transfermarkt 1
-- Apps differ: Mauro Camoranesi — ours 5, Transfermarkt 6
-- Apps differ: Mohamed Sissoko — ours 4, Transfermarkt 2
-- Apps differ: Claudio Marchisio — ours 5, Transfermarkt 4
-- Apps differ: Christian Poulsen — ours 4, Transfermarkt 5
-- Apps differ: Felipe Melo — ours 5, Transfermarkt 6
-- Apps differ: Alessandro Del Piero — ours 6, Transfermarkt 2
-- Apps differ: Vincenzo Iaquinta — ours 4, Transfermarkt 2
-- Apps differ: Amauri — ours 3, Transfermarkt 6
+- Apps updated: Giorgio Chiellini — was 6, Transfermarkt 4
+- Apps updated: Fabio Cannavaro — was 5, Transfermarkt 3
+- Apps updated: Nicola Legrottaglie — was 3, Transfermarkt 5
+- Apps updated: Fabio Grosso — was 4, Transfermarkt 6
+- Apps updated: Zdenek Grygera — was 4, Transfermarkt 1
+- Apps updated: Mauro Camoranesi — was 5, Transfermarkt 6
+- Apps updated: Mohamed Sissoko — was 4, Transfermarkt 2
+- Apps updated: Claudio Marchisio — was 5, Transfermarkt 4
+- Apps updated: Christian Poulsen — was 4, Transfermarkt 5
+- Apps updated: Felipe Melo — was 5, Transfermarkt 6
+- Apps updated: Alessandro Del Piero — was 6, Transfermarkt 2
+- Apps updated: Vincenzo Iaquinta — was 4, Transfermarkt 2
+- Apps updated: Amauri — was 3, Transfermarkt 6
 - Not in our data: Martín Cáceres (tm 54935, 5 apps, 0 goals)
 - Not in our data: Paolo De Ceglie (tm 44709, 1 apps, 0 goals)
 - Not in our data: Tiago (tm 8538, 3 apps, 0 goals)
@@ -849,16 +849,16 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/15 matched · 15 squad numbers · goals 16
 
-- Apps differ: Giorgio Chiellini — ours 9, Transfermarkt 8
-- Apps differ: Andrea Barzagli — ours 8, Transfermarkt 9
-- Apps differ: Leonardo Bonucci — ours 8, Transfermarkt 10
-- Apps differ: Stephan Lichtsteiner — ours 9, Transfermarkt 6
-- Apps differ: Martin Caceres — ours 4, Transfermarkt 2
-- Apps differ: Arturo Vidal — ours 10, Transfermarkt 9
-- Apps differ: Paul Pogba — ours 5, Transfermarkt 8
-- Apps differ: Alessandro Matri — ours 5, Transfermarkt 9
-- Apps differ: Fabio Quagliarella — ours 4, Transfermarkt 7
-- Apps differ: Sebastian Giovinco — ours 5, Transfermarkt 7
+- Apps updated: Giorgio Chiellini — was 9, Transfermarkt 8
+- Apps updated: Andrea Barzagli — was 8, Transfermarkt 9
+- Apps updated: Leonardo Bonucci — was 8, Transfermarkt 10
+- Apps updated: Stephan Lichtsteiner — was 9, Transfermarkt 6
+- Apps updated: Martin Caceres — was 4, Transfermarkt 2
+- Apps updated: Arturo Vidal — was 10, Transfermarkt 9
+- Apps updated: Paul Pogba — was 5, Transfermarkt 8
+- Apps updated: Alessandro Matri — was 5, Transfermarkt 9
+- Apps updated: Fabio Quagliarella — was 4, Transfermarkt 7
+- Apps updated: Sebastian Giovinco — was 5, Transfermarkt 7
 - Not in our data: Luca Marrone (tm 124769, 1 apps, 0 goals)
 - Not in our data: Lúcio (tm 77, 2 apps, 0 goals)
 - Not in our data: Paolo De Ceglie (tm 44709, 1 apps, 0 goals)
@@ -873,19 +873,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/15 matched · 15 squad numbers · goals 7
 
-- Apps differ: Gianluigi Buffon — ours 8, Transfermarkt 6
-- Apps differ: Giorgio Chiellini — ours 7, Transfermarkt 5
-- Apps differ: Andrea Barzagli — ours 6, Transfermarkt 4
-- Apps differ: Leonardo Bonucci — ours 7, Transfermarkt 6
-- Apps differ: Stephan Lichtsteiner — ours 7, Transfermarkt 3
-- Apps differ: Andrea Pirlo — ours 8, Transfermarkt 5
-- Apps differ: Arturo Vidal — ours 8, Transfermarkt 6
-- Apps differ: Claudio Marchisio — ours 7, Transfermarkt 4
-- Apps differ: Paul Pogba — ours 7, Transfermarkt 6
-- Apps differ: Carlos Tevez — ours 8, Transfermarkt 6
-- Apps differ: Fernando Llorente — ours 6, Transfermarkt 5
-- Apps differ: Mirko Vucinic — ours 3, Transfermarkt 2
-- Apps differ: Sebastian Giovinco — ours 3, Transfermarkt 4
+- Apps updated: Gianluigi Buffon — was 8, Transfermarkt 6
+- Apps updated: Giorgio Chiellini — was 7, Transfermarkt 5
+- Apps updated: Andrea Barzagli — was 6, Transfermarkt 4
+- Apps updated: Leonardo Bonucci — was 7, Transfermarkt 6
+- Apps updated: Stephan Lichtsteiner — was 7, Transfermarkt 3
+- Apps updated: Andrea Pirlo — was 8, Transfermarkt 5
+- Apps updated: Arturo Vidal — was 8, Transfermarkt 6
+- Apps updated: Claudio Marchisio — was 7, Transfermarkt 4
+- Apps updated: Paul Pogba — was 7, Transfermarkt 6
+- Apps updated: Carlos Tevez — was 8, Transfermarkt 6
+- Apps updated: Fernando Llorente — was 6, Transfermarkt 5
+- Apps updated: Mirko Vucinic — was 3, Transfermarkt 2
+- Apps updated: Sebastian Giovinco — was 3, Transfermarkt 4
 - Not in our data: Angelo Ogbonna (tm 48002, 3 apps, 0 goals)
 - Not in our data: Paolo De Ceglie (tm 44709, 1 apps, 0 goals)
 - Not in our data: Federico Peluso (tm 21763, 1 apps, 0 goals)
@@ -897,20 +897,20 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 20
 
-- Apps differ: Nemanja Vidic — ours 6, Transfermarkt 7
-- Apps differ: Rio Ferdinand — ours 4, Transfermarkt 6
-- Apps differ: Patrice Evra — ours 7, Transfermarkt 9
-- Apps differ: Rafael — ours 5, Transfermarkt 4
-- Apps differ: Wes Brown — ours 3, Transfermarkt 4
-- Apps differ: Ryan Giggs — ours 6, Transfermarkt 3
-- Apps differ: Paul Scholes — ours 5, Transfermarkt 7
-- Apps differ: Michael Carrick — ours 6, Transfermarkt 8
-- Apps differ: Darren Fletcher — ours 6, Transfermarkt 7
-- Apps differ: Nani — ours 6, Transfermarkt 8
-- Apps differ: Antonio Valencia — ours 6, Transfermarkt 9
-- Apps differ: Park Ji-Sung — ours 4, Transfermarkt 6
-- Apps differ: Dimitar Berbatov — ours 5, Transfermarkt 6
-- Apps differ: Michael Owen — ours 3, Transfermarkt 6
+- Apps updated: Nemanja Vidic — was 6, Transfermarkt 7
+- Apps updated: Rio Ferdinand — was 4, Transfermarkt 6
+- Apps updated: Patrice Evra — was 7, Transfermarkt 9
+- Apps updated: Rafael — was 5, Transfermarkt 4
+- Apps updated: Wes Brown — was 3, Transfermarkt 4
+- Apps updated: Ryan Giggs — was 6, Transfermarkt 3
+- Apps updated: Paul Scholes — was 5, Transfermarkt 7
+- Apps updated: Michael Carrick — was 6, Transfermarkt 8
+- Apps updated: Darren Fletcher — was 6, Transfermarkt 7
+- Apps updated: Nani — was 6, Transfermarkt 8
+- Apps updated: Antonio Valencia — was 6, Transfermarkt 9
+- Apps updated: Park Ji-Sung — was 4, Transfermarkt 6
+- Apps updated: Dimitar Berbatov — was 5, Transfermarkt 6
+- Apps updated: Michael Owen — was 3, Transfermarkt 6
 - Not in our data: Tomasz Kuszczak (tm 1320, 2 apps, 0 goals)
 - Not in our data: Gary Neville (tm 3403, 6 apps, 0 goals)
 - Not in our data: Fábio (tm 61891, 2 apps, 0 goals)
@@ -925,21 +925,21 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 17/17 matched · 17 squad numbers · goals 13
 
-- Apps differ: Edwin van der Sar — ours 12, Transfermarkt 10
-- Apps differ: Nemanja Vidic — ours 10, Transfermarkt 9
-- Apps differ: Rio Ferdinand — ours 9, Transfermarkt 7
-- Apps differ: Patrice Evra — ours 12, Transfermarkt 10
-- Apps differ: Rafael — ours 8, Transfermarkt 7
-- Apps differ: Chris Smalling — ours 5, Transfermarkt 9
-- Apps differ: John O'Shea — ours 4, Transfermarkt 6
-- Apps differ: Wayne Rooney — ours 10, Transfermarkt 9
-- Apps differ: Ryan Giggs — ours 10, Transfermarkt 8
-- Apps differ: Michael Carrick — ours 10, Transfermarkt 11
-- Apps differ: Nani — ours 10, Transfermarkt 12
-- Apps differ: Antonio Valencia — ours 5, Transfermarkt 7
-- Apps differ: Paul Scholes — ours 4, Transfermarkt 7
-- Apps differ: Dimitar Berbatov — ours 6, Transfermarkt 7
-- Apps differ: Javier Hernandez — ours 10, Transfermarkt 9
+- Apps updated: Edwin van der Sar — was 12, Transfermarkt 10
+- Apps updated: Nemanja Vidic — was 10, Transfermarkt 9
+- Apps updated: Rio Ferdinand — was 9, Transfermarkt 7
+- Apps updated: Patrice Evra — was 12, Transfermarkt 10
+- Apps updated: Rafael — was 8, Transfermarkt 7
+- Apps updated: Chris Smalling — was 5, Transfermarkt 9
+- Apps updated: John O'Shea — was 4, Transfermarkt 6
+- Apps updated: Wayne Rooney — was 10, Transfermarkt 9
+- Apps updated: Ryan Giggs — was 10, Transfermarkt 8
+- Apps updated: Michael Carrick — was 10, Transfermarkt 11
+- Apps updated: Nani — was 10, Transfermarkt 12
+- Apps updated: Antonio Valencia — was 5, Transfermarkt 7
+- Apps updated: Paul Scholes — was 4, Transfermarkt 7
+- Apps updated: Dimitar Berbatov — was 6, Transfermarkt 7
+- Apps updated: Javier Hernandez — was 10, Transfermarkt 9
 - Not in our data: Ben Amos (tm 73472, 1 apps, 0 goals)
 - Not in our data: Tomasz Kuszczak (tm 1320, 2 apps, 0 goals)
 - Not in our data: Wes Brown (tm 3405, 2 apps, 0 goals)
@@ -956,19 +956,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 15/16 matched · 15 squad numbers · goals 8
 
-- Apps differ: David de Gea — ours 8, Transfermarkt 4
-- Apps differ: Nemanja Vidic — ours 4, Transfermarkt 2
-- Apps differ: Rio Ferdinand — ours 6, Transfermarkt 4
-- Apps differ: Patrice Evra — ours 8, Transfermarkt 5
-- Apps differ: Wayne Rooney — ours 8, Transfermarkt 4
-- Apps differ: Ryan Giggs — ours 6, Transfermarkt 3
-- Apps differ: Michael Carrick — ours 7, Transfermarkt 4
-- Apps differ: Nani — ours 7, Transfermarkt 6
-- Apps differ: Antonio Valencia — ours 7, Transfermarkt 5
-- Apps differ: Park Ji-Sung — ours 5, Transfermarkt 4
-- Apps differ: Ashley Young — ours 5, Transfermarkt 3
-- Apps differ: Javier Hernandez — ours 6, Transfermarkt 4
-- Apps differ: Danny Welbeck — ours 4, Transfermarkt 2
+- Apps updated: David de Gea — was 8, Transfermarkt 4
+- Apps updated: Nemanja Vidic — was 4, Transfermarkt 2
+- Apps updated: Rio Ferdinand — was 6, Transfermarkt 4
+- Apps updated: Patrice Evra — was 8, Transfermarkt 5
+- Apps updated: Wayne Rooney — was 8, Transfermarkt 4
+- Apps updated: Ryan Giggs — was 6, Transfermarkt 3
+- Apps updated: Michael Carrick — was 7, Transfermarkt 4
+- Apps updated: Nani — was 7, Transfermarkt 6
+- Apps updated: Antonio Valencia — was 7, Transfermarkt 5
+- Apps updated: Park Ji-Sung — was 5, Transfermarkt 4
+- Apps updated: Ashley Young — was 5, Transfermarkt 3
+- Apps updated: Javier Hernandez — was 6, Transfermarkt 4
+- Apps updated: Danny Welbeck — was 4, Transfermarkt 2
 - **Unmatched:** Rafael (`man-utd-2011-12-rafael`)
 - Not in our data: Anders Lindegaard (tm 22491, 2 apps, 0 goals)
 - Not in our data: Jonny Evans (tm 42412, 4 apps, 0 goals)
@@ -984,23 +984,23 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 10
 
-- Apps differ: David de Gea — ours 8, Transfermarkt 7
-- Apps differ: Nemanja Vidic — ours 4, Transfermarkt 2
-- Apps differ: Rio Ferdinand — ours 7, Transfermarkt 4
-- Apps differ: Patrice Evra — ours 8, Transfermarkt 5
-- Apps differ: Rafael — ours 6, Transfermarkt 7
-- Apps differ: Phil Jones — ours 5, Transfermarkt 3
-- Apps differ: Jonny Evans — ours 4, Transfermarkt 5
-- Apps differ: Wayne Rooney — ours 8, Transfermarkt 6
-- Apps differ: Robin van Persie — ours 8, Transfermarkt 6
-- Apps differ: Michael Carrick — ours 8, Transfermarkt 5
-- Apps differ: Paul Scholes — ours 3, Transfermarkt 2
-- Apps differ: Nani — ours 5, Transfermarkt 4
-- Apps differ: Antonio Valencia — ours 6, Transfermarkt 4
-- Apps differ: Ashley Young — ours 4, Transfermarkt 2
-- Apps differ: Shinji Kagawa — ours 5, Transfermarkt 3
-- Apps differ: Javier Hernandez — ours 5, Transfermarkt 6
-- Apps differ: Danny Welbeck — ours 6, Transfermarkt 7
+- Apps updated: David de Gea — was 8, Transfermarkt 7
+- Apps updated: Nemanja Vidic — was 4, Transfermarkt 2
+- Apps updated: Rio Ferdinand — was 7, Transfermarkt 4
+- Apps updated: Patrice Evra — was 8, Transfermarkt 5
+- Apps updated: Rafael — was 6, Transfermarkt 7
+- Apps updated: Phil Jones — was 5, Transfermarkt 3
+- Apps updated: Jonny Evans — was 4, Transfermarkt 5
+- Apps updated: Wayne Rooney — was 8, Transfermarkt 6
+- Apps updated: Robin van Persie — was 8, Transfermarkt 6
+- Apps updated: Michael Carrick — was 8, Transfermarkt 5
+- Apps updated: Paul Scholes — was 3, Transfermarkt 2
+- Apps updated: Nani — was 5, Transfermarkt 4
+- Apps updated: Antonio Valencia — was 6, Transfermarkt 4
+- Apps updated: Ashley Young — was 4, Transfermarkt 2
+- Apps updated: Shinji Kagawa — was 5, Transfermarkt 3
+- Apps updated: Javier Hernandez — was 5, Transfermarkt 6
+- Apps updated: Danny Welbeck — was 6, Transfermarkt 7
 - Not in our data: Anders Lindegaard (tm 22491, 1 apps, 0 goals)
 - Not in our data: Chris Smalling (tm 103427, 2 apps, 0 goals)
 - Not in our data: Alexander Büttner (tm 38003, 3 apps, 0 goals)
@@ -1016,25 +1016,25 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/19 matched · 19 squad numbers · goals 14
 
-- Apps differ: David de Gea — ours 8, Transfermarkt 10
-- Apps differ: Nemanja Vidic — ours 5, Transfermarkt 6
-- Apps differ: Rio Ferdinand — ours 3, Transfermarkt 7
-- Apps differ: Patrice Evra — ours 7, Transfermarkt 8
-- Apps differ: Rafael — ours 5, Transfermarkt 4
-- Apps differ: Phil Jones — ours 5, Transfermarkt 8
-- Apps differ: Chris Smalling — ours 4, Transfermarkt 7
-- Apps differ: Alexander Buttner — ours 2, Transfermarkt 3
-- Apps differ: Wayne Rooney — ours 8, Transfermarkt 9
-- Apps differ: Robin van Persie — ours 7, Transfermarkt 6
-- Apps differ: Michael Carrick — ours 6, Transfermarkt 7
-- Apps differ: Antonio Valencia — ours 7, Transfermarkt 10
-- Apps differ: Nani — ours 4, Transfermarkt 1
-- Apps differ: Ashley Young — ours 5, Transfermarkt 8
-- Apps differ: Marouane Fellaini — ours 3, Transfermarkt 5
-- Apps differ: Shinji Kagawa — ours 4, Transfermarkt 8
-- Apps differ: Adnan Januzaj — ours 3, Transfermarkt 2
-- Apps differ: Javier Hernandez — ours 4, Transfermarkt 5
-- Apps differ: Danny Welbeck — ours 6, Transfermarkt 5
+- Apps updated: David de Gea — was 8, Transfermarkt 10
+- Apps updated: Nemanja Vidic — was 5, Transfermarkt 6
+- Apps updated: Rio Ferdinand — was 3, Transfermarkt 7
+- Apps updated: Patrice Evra — was 7, Transfermarkt 8
+- Apps updated: Rafael — was 5, Transfermarkt 4
+- Apps updated: Phil Jones — was 5, Transfermarkt 8
+- Apps updated: Chris Smalling — was 4, Transfermarkt 7
+- Apps updated: Alexander Buttner — was 2, Transfermarkt 3
+- Apps updated: Wayne Rooney — was 8, Transfermarkt 9
+- Apps updated: Robin van Persie — was 7, Transfermarkt 6
+- Apps updated: Michael Carrick — was 6, Transfermarkt 7
+- Apps updated: Antonio Valencia — was 7, Transfermarkt 10
+- Apps updated: Nani — was 4, Transfermarkt 1
+- Apps updated: Ashley Young — was 5, Transfermarkt 8
+- Apps updated: Marouane Fellaini — was 3, Transfermarkt 5
+- Apps updated: Shinji Kagawa — was 4, Transfermarkt 8
+- Apps updated: Adnan Januzaj — was 3, Transfermarkt 2
+- Apps updated: Javier Hernandez — was 4, Transfermarkt 5
+- Apps updated: Danny Welbeck — was 6, Transfermarkt 5
 - Not in our data: Jonny Evans (tm 42412, 3 apps, 1 goals)
 - Not in our data: Anderson (tm 31645, 1 apps, 0 goals)
 - Not in our data: Ryan Giggs (tm 3406, 7 apps, 0 goals)
@@ -1045,19 +1045,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/20 matched · 19 squad numbers · goals 15
 
-- Apps differ: Pepe — ours 7, Transfermarkt 6
-- Apps differ: Raul Albiol — ours 6, Transfermarkt 8
-- Apps differ: Alvaro Arbeloa — ours 7, Transfermarkt 6
-- Apps differ: Marcelo — ours 7, Transfermarkt 6
-- Apps differ: Guti — ours 4, Transfermarkt 3
-- Apps differ: Rafael van der Vaart — ours 5, Transfermarkt 3
-- Apps differ: Kaka — ours 4, Transfermarkt 7
-- Apps differ: Fernando Gago — ours 3, Transfermarkt 2
-- Apps differ: Esteban Granero — ours 3, Transfermarkt 4
-- Apps differ: Mahamadou Diarra — ours 2, Transfermarkt 3
-- Apps differ: Cristiano Ronaldo — ours 8, Transfermarkt 6
-- Apps differ: Karim Benzema — ours 6, Transfermarkt 5
-- Apps differ: Raul — ours 5, Transfermarkt 7
+- Apps updated: Pepe — was 7, Transfermarkt 6
+- Apps updated: Raul Albiol — was 6, Transfermarkt 8
+- Apps updated: Alvaro Arbeloa — was 7, Transfermarkt 6
+- Apps updated: Marcelo — was 7, Transfermarkt 6
+- Apps updated: Guti — was 4, Transfermarkt 3
+- Apps updated: Rafael van der Vaart — was 5, Transfermarkt 3
+- Apps updated: Kaka — was 4, Transfermarkt 7
+- Apps updated: Fernando Gago — was 3, Transfermarkt 2
+- Apps updated: Esteban Granero — was 3, Transfermarkt 4
+- Apps updated: Mahamadou Diarra — was 2, Transfermarkt 3
+- Apps updated: Cristiano Ronaldo — was 8, Transfermarkt 6
+- Apps updated: Karim Benzema — was 6, Transfermarkt 5
+- Apps updated: Raul — was 5, Transfermarkt 7
 - **Unmatched:** Jerzy Dudek (`real-madrid-2009-10-dudek`)
 - Not in our data: Royston Drenthe (tm 35631, 2 apps, 1 goals)
 - Not in our data: Ruud van Nistelrooy (tm 3407, 1 apps, 0 goals)
@@ -1066,22 +1066,22 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/19 matched · 19 squad numbers · goals 24
 
-- Apps differ: Iker Casillas — ours 10, Transfermarkt 11
-- Apps differ: Sergio Ramos — ours 10, Transfermarkt 8
-- Apps differ: Pepe — ours 9, Transfermarkt 8
-- Apps differ: Ricardo Carvalho — ours 5, Transfermarkt 9
-- Apps differ: Marcelo — ours 9, Transfermarkt 12
-- Apps differ: Alvaro Arbeloa — ours 8, Transfermarkt 9
-- Apps differ: Raul Albiol — ours 3, Transfermarkt 6
-- Apps differ: Xabi Alonso — ours 9, Transfermarkt 11
-- Apps differ: Mesut Ozil — ours 10, Transfermarkt 11
-- Apps differ: Angel Di Maria — ours 8, Transfermarkt 10
-- Apps differ: Lassana Diarra — ours 4, Transfermarkt 9
-- Apps differ: Pedro Leon — ours 2, Transfermarkt 4
-- Apps differ: Cristiano Ronaldo — ours 10, Transfermarkt 12
-- Apps differ: Karim Benzema — ours 9, Transfermarkt 8
-- Apps differ: Gonzalo Higuain — ours 7, Transfermarkt 6
-- Apps differ: Emmanuel Adebayor — ours 3, Transfermarkt 6
+- Apps updated: Iker Casillas — was 10, Transfermarkt 11
+- Apps updated: Sergio Ramos — was 10, Transfermarkt 8
+- Apps updated: Pepe — was 9, Transfermarkt 8
+- Apps updated: Ricardo Carvalho — was 5, Transfermarkt 9
+- Apps updated: Marcelo — was 9, Transfermarkt 12
+- Apps updated: Alvaro Arbeloa — was 8, Transfermarkt 9
+- Apps updated: Raul Albiol — was 3, Transfermarkt 6
+- Apps updated: Xabi Alonso — was 9, Transfermarkt 11
+- Apps updated: Mesut Ozil — was 10, Transfermarkt 11
+- Apps updated: Angel Di Maria — was 8, Transfermarkt 10
+- Apps updated: Lassana Diarra — was 4, Transfermarkt 9
+- Apps updated: Pedro Leon — was 2, Transfermarkt 4
+- Apps updated: Cristiano Ronaldo — was 10, Transfermarkt 12
+- Apps updated: Karim Benzema — was 9, Transfermarkt 8
+- Apps updated: Gonzalo Higuain — was 7, Transfermarkt 6
+- Apps updated: Emmanuel Adebayor — was 3, Transfermarkt 6
 - Not in our data: Jerzy Dudek (tm 3209, 1 apps, 0 goals)
 - Not in our data: David Mateos (tm 45304, 1 apps, 0 goals)
 - Not in our data: Ezequiel Garay (tm 35939, 1 apps, 0 goals)
@@ -1094,22 +1094,22 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 34
 
-- Apps differ: Iker Casillas — ours 12, Transfermarkt 10
-- Apps differ: Sergio Ramos — ours 12, Transfermarkt 11
-- Apps differ: Pepe — ours 10, Transfermarkt 9
-- Apps differ: Marcelo — ours 10, Transfermarkt 7
-- Apps differ: Alvaro Arbeloa — ours 10, Transfermarkt 9
-- Apps differ: Fabio Coentrao — ours 6, Transfermarkt 8
-- Apps differ: Raphael Varane — ours 2, Transfermarkt 4
-- Apps differ: Raul Albiol — ours 3, Transfermarkt 5
-- Apps differ: Xabi Alonso — ours 12, Transfermarkt 10
-- Apps differ: Sami Khedira — ours 11, Transfermarkt 8
-- Apps differ: Mesut Ozil — ours 12, Transfermarkt 10
-- Apps differ: Angel Di Maria — ours 11, Transfermarkt 7
-- Apps differ: Kaka — ours 5, Transfermarkt 8
-- Apps differ: Nuri Sahin — ours 2, Transfermarkt 4
-- Apps differ: Cristiano Ronaldo — ours 12, Transfermarkt 10
-- Apps differ: Gonzalo Higuain — ours 8, Transfermarkt 12
+- Apps updated: Iker Casillas — was 12, Transfermarkt 10
+- Apps updated: Sergio Ramos — was 12, Transfermarkt 11
+- Apps updated: Pepe — was 10, Transfermarkt 9
+- Apps updated: Marcelo — was 10, Transfermarkt 7
+- Apps updated: Alvaro Arbeloa — was 10, Transfermarkt 9
+- Apps updated: Fabio Coentrao — was 6, Transfermarkt 8
+- Apps updated: Raphael Varane — was 2, Transfermarkt 4
+- Apps updated: Raul Albiol — was 3, Transfermarkt 5
+- Apps updated: Xabi Alonso — was 12, Transfermarkt 10
+- Apps updated: Sami Khedira — was 11, Transfermarkt 8
+- Apps updated: Mesut Ozil — was 12, Transfermarkt 10
+- Apps updated: Angel Di Maria — was 11, Transfermarkt 7
+- Apps updated: Kaka — was 5, Transfermarkt 8
+- Apps updated: Nuri Sahin — was 2, Transfermarkt 4
+- Apps updated: Cristiano Ronaldo — was 12, Transfermarkt 10
+- Apps updated: Gonzalo Higuain — was 8, Transfermarkt 12
 - Not in our data: Antonio Adán (tm 44062, 2 apps, 0 goals)
 - Not in our data: Ricardo Carvalho (tm 9828, 2 apps, 0 goals)
 - Not in our data: Pedro Mendes (tm 72857, 1 apps, 0 goals)
@@ -1121,19 +1121,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 19/19 matched · 19 squad numbers · goals 26
 
-- Apps differ: Diego Lopez — ours 7, Transfermarkt 6
-- Apps differ: Sergio Ramos — ours 12, Transfermarkt 9
-- Apps differ: Pepe — ours 9, Transfermarkt 11
-- Apps differ: Raphael Varane — ours 6, Transfermarkt 11
-- Apps differ: Marcelo — ours 9, Transfermarkt 2
-- Apps differ: Fabio Coentrao — ours 6, Transfermarkt 8
-- Apps differ: Michael Essien — ours 3, Transfermarkt 7
-- Apps differ: Luka Modric — ours 9, Transfermarkt 11
-- Apps differ: Sami Khedira — ours 8, Transfermarkt 11
-- Apps differ: Angel Di Maria — ours 9, Transfermarkt 11
-- Apps differ: Jose Callejon — ours 5, Transfermarkt 4
-- Apps differ: Kaka — ours 4, Transfermarkt 6
-- Apps differ: Gonzalo Higuain — ours 6, Transfermarkt 9
+- Apps updated: Diego Lopez — was 7, Transfermarkt 6
+- Apps updated: Sergio Ramos — was 12, Transfermarkt 9
+- Apps updated: Pepe — was 9, Transfermarkt 11
+- Apps updated: Raphael Varane — was 6, Transfermarkt 11
+- Apps updated: Marcelo — was 9, Transfermarkt 2
+- Apps updated: Fabio Coentrao — was 6, Transfermarkt 8
+- Apps updated: Michael Essien — was 3, Transfermarkt 7
+- Apps updated: Luka Modric — was 9, Transfermarkt 11
+- Apps updated: Sami Khedira — was 8, Transfermarkt 11
+- Apps updated: Angel Di Maria — was 9, Transfermarkt 11
+- Apps updated: Jose Callejon — was 5, Transfermarkt 4
+- Apps updated: Kaka — was 4, Transfermarkt 6
+- Apps updated: Gonzalo Higuain — was 6, Transfermarkt 9
 - Not in our data: Antonio Adán (tm 44062, 1 apps, 0 goals)
 - Not in our data: Nacho Fernández (tm 58884, 1 apps, 0 goals)
 - Not in our data: Ricardo Carvalho (tm 9828, 1 apps, 0 goals)
@@ -1145,19 +1145,19 @@ Squad numbers, Champions League apps, goals and assists as listed by Transfermar
 
 18/18 matched · 18 squad numbers · goals 40
 
-- Apps differ: Iker Casillas — ours 5, Transfermarkt 13
-- Apps differ: Diego Lopez — ours 8, Transfermarkt 1
-- Apps differ: Sergio Ramos — ours 12, Transfermarkt 11
-- Apps differ: Pepe — ours 9, Transfermarkt 11
-- Apps differ: Marcelo — ours 10, Transfermarkt 7
-- Apps differ: Fabio Coentrao — ours 4, Transfermarkt 6
-- Apps differ: Alvaro Arbeloa — ours 3, Transfermarkt 4
-- Apps differ: Xabi Alonso — ours 7, Transfermarkt 9
-- Apps differ: Luka Modric — ours 10, Transfermarkt 11
-- Apps differ: Isco — ours 8, Transfermarkt 12
-- Apps differ: Asier Illarramendi — ours 4, Transfermarkt 11
-- Apps differ: Gareth Bale — ours 10, Transfermarkt 12
-- Apps differ: Cristiano Ronaldo — ours 13, Transfermarkt 11
+- Apps updated: Iker Casillas — was 5, Transfermarkt 13
+- Apps updated: Diego Lopez — was 8, Transfermarkt 1
+- Apps updated: Sergio Ramos — was 12, Transfermarkt 11
+- Apps updated: Pepe — was 9, Transfermarkt 11
+- Apps updated: Marcelo — was 10, Transfermarkt 7
+- Apps updated: Fabio Coentrao — was 4, Transfermarkt 6
+- Apps updated: Alvaro Arbeloa — was 3, Transfermarkt 4
+- Apps updated: Xabi Alonso — was 7, Transfermarkt 9
+- Apps updated: Luka Modric — was 10, Transfermarkt 11
+- Apps updated: Isco — was 8, Transfermarkt 12
+- Apps updated: Asier Illarramendi — was 4, Transfermarkt 11
+- Apps updated: Gareth Bale — was 10, Transfermarkt 12
+- Apps updated: Cristiano Ronaldo — was 13, Transfermarkt 11
 - Not in our data: Nacho Fernández (tm 58884, 3 apps, 0 goals)
 - Not in our data: Casemiro (tm 16306, 6 apps, 0 goals)
 - Not in our data: Álvaro Morata (tm 128223, 5 apps, 1 goals)

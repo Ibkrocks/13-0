@@ -1,5 +1,5 @@
 // Write Transfermarkt squad numbers, CL goals and assists into data/raw/*.json
-// and produce data/reports/transfermarkt-report.md. Never touches apps/ratings.
+// and produce data/reports/transfermarkt-report.md. Apps are replaced with Transfermarkt's; ratings are never touched.
 //   npx tsx transfermarkt/apply.ts [--only "Real Madrid 2012-13"]
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
@@ -66,8 +66,9 @@ for (const file of readdirSync(RAW_DIR).filter((f) => f.endsWith('.json')).sort(
       p.cl_goals = tm.goals
       p.cl_assists = tm.assists
       if (tm.apps !== p.cl_appearances) {
-        section.push(`- Apps differ: ${p.name} — ours ${p.cl_appearances}, Transfermarkt ${tm.apps}`)
+        section.push(`- Apps updated: ${p.name} — was ${p.cl_appearances}, Transfermarkt ${tm.apps}`)
         totals.appsDiff++
+        p.cl_appearances = tm.apps // decided 2026-12-18: Transfermarkt is the source for apps too
       }
     }
     for (const id of unmatched) {
@@ -92,7 +93,7 @@ for (const file of readdirSync(RAW_DIR).filter((f) => f.endsWith('.json')).sort(
 
 lines.splice(4, 0,
   `**Summary:** ${totals.stats}/${totals.players} players matched · ${totals.numbers} squad numbers · ` +
-  `${totals.unmatched} unmatched · ${totals.appsDiff} apps disagreements`, '')
+  `${totals.unmatched} unmatched · ${totals.appsDiff} apps updated`, '')
 if (!only) {
   mkdirSync(join(ROOT, 'data', 'reports'), { recursive: true })
   writeFileSync(REPORT, lines.join('\n'), 'utf-8')
