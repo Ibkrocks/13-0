@@ -18,7 +18,7 @@ type Props = {
  */
 export default function DraftPitch({ formation, draftSlots, glowingSlotIds, movingSlotId, onSlotTap }: Props) {
   return (
-    <Pitch className="gf-fill">
+    <Pitch className="gf-fill gf-draft">
       {formation.slots.map((s) => {
         const slot = draftSlots.find((d) => d.slotId === s.id)
         const glow = glowingSlotIds.includes(s.id)

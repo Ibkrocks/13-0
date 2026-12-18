@@ -18,8 +18,14 @@ export default function EmptySlot({ position, glow = false, onClick }: { positio
       </g>
     </svg>
   )
-  if (glow && onClick) {
-    return <button type="button" className="fut fut-glow" onClick={onClick} aria-label={`Place in ${position}`}>{svg}</button>
+  // Stays a <button> whether lit or not, so lighting up doesn't remount it
+  if (onClick) {
+    return (
+      <button type="button" className={glow ? 'fut fut-glow' : 'fut'} data-empty="" onClick={onClick}
+        aria-label={glow ? `Place in ${position}` : `Open ${position} slot`}>
+        {svg}
+      </button>
+    )
   }
   return <div className="fut" role="img" aria-label={`Open ${position} slot`}>{svg}</div>
 }

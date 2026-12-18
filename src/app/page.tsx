@@ -23,15 +23,19 @@ export default function Home() {
   const Screen = SCREENS[phase]
 
   // Each screen starts at the top (matters on phones, where pages scroll)
-  useEffect(() => { window.scrollTo(0, 0) }, [phase])
+  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [phase])
 
   return (
     <AnimatePresence mode="wait" initial={false}>
       <motion.div
         key={phase}
-        initial={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 1.015, y: 8 }}
-        animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.32, ease: [0.22, 1, 0.36, 1] } }}
-        exit={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.985, transition: { duration: 0.18, ease: 'easeIn' } }}
+        // The new screen builds itself in with CSS (see "Motion" in globals.css);
+        // this wrapper only handles the quick exit of the old one.
+        initial={reduceMotion ? { opacity: 0 } : false}
+        animate={{ opacity: 1, scale: 1, transition: { duration: 0.25 } }}
+        exit={reduceMotion
+          ? { opacity: 0, transition: { duration: 0.15 } }
+          : { opacity: 0, scale: 0.97, filter: 'blur(3px)', transition: { duration: 0.2, ease: [0.4, 0, 1, 1] } }}
       >
         <Screen />
       </motion.div>

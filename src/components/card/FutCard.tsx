@@ -69,9 +69,12 @@ export default function FutCard({ face, size, state = 'normal', onClick, label, 
     ? <span className={`fi fi-${face.flagCode} fut-flag`} title={face.nationality} />
     : null
 
-  if (onClick && state !== 'disabled') {
+  // A tappable card stays a <button> even while greyed out, so it isn't
+  // remounted (and doesn't replay its entrance animation) when its state flips.
+  if (onClick) {
     return (
       <button type="button" className={glow ? 'fut fut-glow' : 'fut'} data-state={state} onClick={onClick}
+        disabled={state === 'disabled'}
         aria-label={label ?? `${face.fullName}, ${face.position}, rated ${face.rating}`} aria-pressed={state === 'selected'}>
         {svg}{flag}
       </button>

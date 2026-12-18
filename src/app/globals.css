@@ -11,7 +11,8 @@
 
 body {
   font-family: var(--font-inter);
-  background: #0a1324;
+  /* The navy backdrop lives here so it never fades between screens */
+  background: var(--navy-bg) fixed, #0a1324;
   color: #fafafa;
 }
 
@@ -32,7 +33,6 @@ html {
 
 .gf-page {
   min-height: 100vh;
-  background: var(--navy-bg) fixed, #0a1324;
 }
 
 .gf {
@@ -59,7 +59,6 @@ html {
     width: min(100%, calc((100vh - 30px) * 880 / 520));
     aspect-ratio: 880 / 520;
     overflow: hidden;
-    background: var(--navy-bg);
   }
 }
 
@@ -117,7 +116,8 @@ html {
 .fut { display: block; position: relative; width: 100%; background: none; border: 0; padding: 0; transition: transform .15s; }
 .fut > svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 calc(var(--u) * .35) calc(var(--u) * .5) rgba(0,0,0,.55)); }
 button.fut { cursor: pointer; }
-button.fut:hover { transform: translateY(calc(var(--u) * -.2)); }
+button.fut:not([data-empty]:not(.fut-glow)):hover { transform: translateY(calc(var(--u) * -.2)); }
+button.fut[data-empty]:not(.fut-glow) { cursor: default; }
 .fut[data-state="selected"] { transform: translateY(calc(var(--u) * -.4)) scale(1.06); z-index: 2; }
 .fut[data-state="selected"] > svg { filter: drop-shadow(0 0 calc(var(--u) * .6) #fff3b0) drop-shadow(0 0 calc(var(--u) * 1.2) rgba(255,226,122,.8)); }
 .fut[data-state="disabled"] { opacity: .32; filter: grayscale(.7); pointer-events: none; }
@@ -293,3 +293,112 @@ button.fut:hover { transform: translateY(calc(var(--u) * -.2)); }
 
 .landing-help { align-self: flex-start; } /* How to play */
 @media (min-width: 768px) { .landing-help { position: absolute; right: 3%; top: 5%; } }
+
+/* ─── Motion ──────────────────────────────────────────────────────────────
+   Each screen builds itself in: the bar drops, the pitch slides from the
+   left, the panel from the right, slots and cards pop in one after another,
+   and a gold shine sweeps across once. Animations use the separate
+   translate/scale/rotate properties (not transform) and fill "backwards"
+   only, so they never fight the hover, selected or positioning transforms.
+   Skipped entirely for people who ask for reduced motion. */
+
+@keyframes gf-in-down { from { opacity: 0; translate: 0 -110%; } }
+@keyframes gf-in-left { from { opacity: 0; translate: -7% 0; } }
+@keyframes gf-in-right { from { opacity: 0; translate: 7% 0; } }
+@keyframes gf-in-up { from { opacity: 0; translate: 0 calc(var(--u) * 3); } }
+@keyframes gf-rise { from { opacity: 0; translate: 0 calc(var(--u) * 2); scale: .96; } }
+@keyframes gf-pop { 0% { opacity: 0; scale: .55; } 70% { opacity: 1; scale: 1.08; } 100% { scale: 1; } }
+@keyframes gf-deal { from { opacity: 0; translate: 0 calc(var(--u) * 4); rotate: -7deg; scale: .85; } }
+@keyframes gf-place { 0% { scale: 1.45; opacity: 0; filter: brightness(2) drop-shadow(0 0 calc(var(--u) * 2) #ffe27a); } 60% { scale: .95; opacity: 1; } 100% { scale: 1; } }
+@keyframes gf-sweep { from { translate: -120% 0; } to { translate: 120% 0; } }
+@keyframes gf-fade { from { opacity: 0; } } /* plain fade-in */
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --ease-out: cubic-bezier(.22, 1, .36, 1); }
+
+  /* Gold shine across each new screen */
+  .gf { overflow-x: clip; }
+  .gf::after {
+    content: ''; position: absolute; inset: 0; z-index: 40; pointer-events: none;
+    background: linear-gradient(105deg, transparent 38%, rgba(255,236,170,.16) 48%, rgba(255,250,225,.28) 50%, rgba(255,236,170,.16) 52%, transparent 62%);
+    translate: -120% 0;
+    animation: gf-sweep .95s .15s cubic-bezier(.45, 0, .2, 1) forwards;
+  }
+
+  /* Split screens: draft, squad review, results summary */
+  .gf-bar { animation: gf-in-down .5s var(--ease-out) backwards; }
+  .gf-left { animation: gf-in-left .6s .06s var(--ease-out) backwards; }
+  .gf-panel { animation: gf-in-right .6s .12s var(--ease-out) backwards; }
+
+  /* Landing */
+  .landing-head { animation: gf-in-left .55s var(--ease-out) backwards; }
+  .landing-help { animation: gf-fade .5s .3s backwards; }
+  .landing-fams .gf-label, .landing-right .gf-label { animation: gf-fade .5s .1s backwards; }
+  .landing-fam-list > * { animation: gf-in-left .5s var(--ease-out) backwards; }
+  .landing-pitch-wrap { animation: gf-rise .65s .08s var(--ease-out) backwards; }
+  .landing-diffs > * { animation: gf-in-right .5s var(--ease-out) backwards; }
+  .landing-go { animation: gf-rise .55s .45s var(--ease-out) backwards; }
+  .landing-fam-list > :nth-child(1) { animation-delay: .06s; }
+  .landing-fam-list > :nth-child(2) { animation-delay: .1s; }
+  .landing-fam-list > :nth-child(3) { animation-delay: .14s; }
+  .landing-fam-list > :nth-child(4) { animation-delay: .18s; }
+  .landing-fam-list > :nth-child(5) { animation-delay: .22s; }
+  .landing-fam-list > :nth-child(6) { animation-delay: .26s; }
+  .landing-fam-list > :nth-child(7) { animation-delay: .3s; }
+  .landing-diffs > :nth-child(1) { animation-delay: .16s; }
+  .landing-diffs > :nth-child(2) { animation-delay: .22s; }
+  .landing-diffs > :nth-child(3) { animation-delay: .28s; }
+
+  /* Pitch slots pop in one after another, keeper first (they're listed GK→ST) */
+  .gf-pitch > .gf-slot { animation: gf-pop .45s var(--ease-out) backwards; }
+  .gf-pitch > .gf-slot:nth-child(2) { animation-delay: .2s; }
+  .gf-pitch > .gf-slot:nth-child(3) { animation-delay: .24s; }
+  .gf-pitch > .gf-slot:nth-child(4) { animation-delay: .28s; }
+  .gf-pitch > .gf-slot:nth-child(5) { animation-delay: .32s; }
+  .gf-pitch > .gf-slot:nth-child(6) { animation-delay: .36s; }
+  .gf-pitch > .gf-slot:nth-child(7) { animation-delay: .4s; }
+  .gf-pitch > .gf-slot:nth-child(8) { animation-delay: .44s; }
+  .gf-pitch > .gf-slot:nth-child(9) { animation-delay: .48s; }
+  .gf-pitch > .gf-slot:nth-child(10) { animation-delay: .52s; }
+  .gf-pitch > .gf-slot:nth-child(11) { animation-delay: .56s; }
+  .gf-pitch > .gf-slot:nth-child(12) { animation-delay: .6s; }
+
+  /* A card placed (or moved) into a slot lands with a flash */
+  .gf-draft .gf-slot > button.fut[aria-pressed] > svg { animation: gf-place .5s var(--ease-out) backwards; }
+
+  /* Landed squad cards are dealt into the panel */
+  .squad-grid > * { animation: gf-deal .45s var(--ease-out) backwards; }
+  .squad-grid > :nth-child(1) { animation-delay: .02s; }
+  .squad-grid > :nth-child(2) { animation-delay: .05s; }
+  .squad-grid > :nth-child(3) { animation-delay: .08s; }
+  .squad-grid > :nth-child(4) { animation-delay: .11s; }
+  .squad-grid > :nth-child(5) { animation-delay: .14s; }
+  .squad-grid > :nth-child(6) { animation-delay: .17s; }
+  .squad-grid > :nth-child(7) { animation-delay: .2s; }
+  .squad-grid > :nth-child(8) { animation-delay: .23s; }
+  .squad-grid > :nth-child(9) { animation-delay: .26s; }
+  .squad-grid > :nth-child(10) { animation-delay: .29s; }
+  .squad-grid > :nth-child(11) { animation-delay: .32s; }
+  .squad-grid > :nth-child(12) { animation-delay: .35s; }
+  .squad-grid > :nth-child(13) { animation-delay: .38s; }
+  .squad-grid > :nth-child(14) { animation-delay: .41s; }
+  .squad-grid > :nth-child(15) { animation-delay: .44s; }
+  .squad-grid > :nth-child(n+16) { animation-delay: .47s; }
+  .det, .hint { animation: gf-in-up .35s var(--ease-out) backwards; }
+
+  /* Golden Boot cards rise in turn */
+  .boot-item { animation: gf-rise .5s var(--ease-out) backwards; }
+  .boot-item:nth-child(1) { animation-delay: .35s; }
+  .boot-item:nth-child(2) { animation-delay: .45s; }
+  .boot-item:nth-child(3) { animation-delay: .55s; }
+
+  /* Centred screens (simulation) build top to bottom */
+  .gf-center > * { animation: gf-in-up .5s var(--ease-out) backwards; }
+  .gf-center > :nth-child(2) { animation-delay: .08s; }
+  .gf-center > :nth-child(3) { animation-delay: .16s; }
+  .gf-center > :nth-child(4) { animation-delay: .24s; }
+
+  /* Pop-ups */
+  .gf-modal-back { animation: gf-fade .2s backwards; }
+  .gf-modal { animation: gf-rise .3s var(--ease-out) backwards; }
+}
