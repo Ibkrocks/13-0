@@ -2,21 +2,127 @@
 
 :root {
   --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+  --gold: #f1d57a;
+  --gold-light: #fbeaa0;
+  --gold-deep: #d9ae47;
+  --ink-dim: #9fb0cf;
+  --navy-bg: radial-gradient(ellipse at 50% 0%, #27467a 0%, #13233f 50%, #0a1324 100%);
 }
 
 body {
   font-family: var(--font-inter);
-  background: #0a0a0a;
+  background: #0a1324;
   color: #fafafa;
 }
 
-/* Smooth scrolling */
 html {
   scroll-behavior: smooth;
 }
 
-/* Selection color */
 ::selection {
   background: rgba(255, 255, 255, 0.15);
   color: #fff;
 }
+
+/* ─── FIFA 17-style game screens ──────────────────────────────────────────
+   GameFrame is an 880:520 container on desktop. Everything inside sizes in
+   --u (1% of the frame width), so the whole screen scales with the window.
+   Below 768px the frame is full width and screens stack; --u grows so text
+   stays readable. */
+
+.gf-page {
+  min-height: 100vh;
+  background: var(--navy-bg) fixed, #0a1324;
+}
+
+.gf {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  font-family: var(--font-game), 'Arial Narrow', sans-serif;
+  color: #e8eefb;
+  user-select: none;
+  --u: 2.4cqw;
+}
+
+@media (min-width: 768px) {
+  .gf-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .gf {
+    --u: 1cqw;
+    width: min(100%, calc((100vh - 30px) * 880 / 520));
+    aspect-ratio: 880 / 520;
+    overflow: hidden;
+    background: var(--navy-bg);
+  }
+}
+
+.gf * { box-sizing: border-box; }
+
+.gf-logo { font-weight: 700; color: var(--gold); letter-spacing: calc(var(--u) * .1); line-height: .9; text-shadow: 0 calc(var(--u) * .3) var(--u) rgba(0,0,0,.5); }
+.gf-dim { color: var(--ink-dim); }
+.gf-label { font-size: calc(var(--u) * 1.25); letter-spacing: calc(var(--u) * .3); text-transform: uppercase; color: var(--ink-dim); }
+
+.gf-tile {
+  border-radius: calc(var(--u) * .5); background: rgba(8,16,34,.7);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); cursor: pointer;
+  transition: background .15s, box-shadow .15s; text-align: left; color: inherit;
+}
+.gf-tile:hover { background: rgba(30,52,92,.8); }
+.gf-tile[aria-pressed="true"] { background: linear-gradient(135deg, #f6e3a1, var(--gold-deep)); color: #2b1f05; box-shadow: 0 0 calc(var(--u) * 1.2) rgba(241,213,122,.45); }
+.gf-tile[aria-pressed="true"] .gf-dim { color: #5a4310; }
+
+.gf-chip {
+  font-size: calc(var(--u) * 1.3); font-weight: 700; letter-spacing: calc(var(--u) * .15); text-transform: uppercase;
+  padding: calc(var(--u) * .55) calc(var(--u) * 1.2); border-radius: calc(var(--u) * .4); cursor: pointer;
+  color: #cfd9ec; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); background: rgba(8,16,34,.6);
+}
+.gf-chip[aria-pressed="true"] { color: #2b1f05; background: var(--gold); box-shadow: none; }
+
+.gf-go {
+  display: flex; align-items: center; justify-content: center; border-radius: calc(var(--u) * .5);
+  font-weight: 700; letter-spacing: calc(var(--u) * .3); text-transform: uppercase; color: #2b1f05; white-space: nowrap; cursor: pointer;
+  background: linear-gradient(180deg, var(--gold-light), var(--gold-deep));
+  box-shadow: 0 calc(var(--u) * .4) calc(var(--u) * 1.4) rgba(241,213,122,.35), inset 0 calc(var(--u) * -.3) 0 rgba(0,0,0,.15);
+  transition: transform .1s, filter .15s;
+}
+.gf-go:hover { filter: brightness(1.06); }
+.gf-go:active { transform: translateY(1px); }
+
+.gf-btn {
+  font-size: calc(var(--u) * 1.3); font-weight: 700; letter-spacing: calc(var(--u) * .14); text-transform: uppercase; white-space: nowrap;
+  padding: calc(var(--u) * .7) calc(var(--u) * 1.2); border-radius: calc(var(--u) * .4); color: var(--gold);
+  border: 1px solid rgba(241,213,122,.6); background: rgba(241,213,122,.08); cursor: pointer;
+}
+.gf-btn:hover { background: rgba(241,213,122,.18); }
+
+/* Pitch */
+.gf-pitch {
+  position: relative; border-radius: calc(var(--u) * .8); overflow: hidden;
+  background:
+    repeating-linear-gradient(180deg, rgba(255,255,255,.035) 0 12.5%, rgba(0,0,0,.05) 12.5% 25%),
+    radial-gradient(ellipse at 50% 30%, #2f8a4a 0%, #1f6b38 55%, #134a27 100%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.25), 0 var(--u) calc(var(--u) * 2) rgba(0,0,0,.45);
+}
+.gf-pitch > svg.lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gf-slot { position: absolute; transform: translate(-50%, -50%); transition: left .35s ease, top .35s ease; }
+
+/* Cards */
+.fut { display: block; position: relative; width: 100%; background: none; border: 0; padding: 0; transition: transform .15s; }
+.fut > svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 calc(var(--u) * .35) calc(var(--u) * .5) rgba(0,0,0,.55)); }
+button.fut { cursor: pointer; }
+button.fut:hover { transform: translateY(calc(var(--u) * -.2)); }
+.fut[data-state="selected"] { transform: translateY(calc(var(--u) * -.4)) scale(1.06); z-index: 2; }
+.fut[data-state="selected"] > svg { filter: drop-shadow(0 0 calc(var(--u) * .6) #fff3b0) drop-shadow(0 0 calc(var(--u) * 1.2) rgba(255,226,122,.8)); }
+.fut[data-state="disabled"] { opacity: .32; filter: grayscale(.7); pointer-events: none; }
+.fut-glow > svg { filter: drop-shadow(0 0 calc(var(--u) * .7) #ffe27a) drop-shadow(0 0 calc(var(--u) * 1.4) rgba(255,226,122,.7)); }
+.fut-flag { position: absolute; left: 21%; top: 47%; width: 14%; aspect-ratio: 4 / 3; transform: translateX(-50%); box-shadow: 0 0 0 1px rgba(0,0,0,.3); }
+
+.gf-scroll::-webkit-scrollbar { width: calc(var(--u) * .6); }
+.gf-scroll::-webkit-scrollbar-thumb { background: rgba(241,213,122,.45); border-radius: var(--u); }
