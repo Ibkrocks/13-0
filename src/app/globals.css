@@ -126,3 +126,30 @@ button.fut:hover { transform: translateY(calc(var(--u) * -.2)); }
 
 .gf-scroll::-webkit-scrollbar { width: calc(var(--u) * .6); }
 .gf-scroll::-webkit-scrollbar-thumb { background: rgba(241,213,122,.45); border-radius: var(--u); }
+
+/* ─── Landing (FormationPicker) ───────────────────────────────────────── */
+.landing { display: flex; flex-direction: column; gap: calc(var(--u) * 3); padding: calc(var(--u) * 4) calc(var(--u) * 4) calc(var(--u) * 6); }
+.landing-logo { font-size: calc(var(--u) * 6.4); }
+.landing-tag { font-size: calc(var(--u) * 1.15); margin-top: calc(var(--u) * .6); letter-spacing: calc(var(--u) * .08); text-transform: uppercase; white-space: nowrap; }
+.landing-fam-list, .landing-diffs { display: grid; gap: calc(var(--u) * .7); margin-top: calc(var(--u) * 1); }
+.landing-fam-list { grid-template-columns: 1fr 1fr; }
+.landing-fam { padding: calc(var(--u) * .8) calc(var(--u) * 1.3); display: flex; justify-content: space-between; align-items: baseline; }
+.landing-diff { padding: var(--u) calc(var(--u) * 1.3); }
+.landing-nm { font-size: calc(var(--u) * 2); font-weight: 700; letter-spacing: calc(var(--u) * .1); }
+.landing-upper { text-transform: uppercase; letter-spacing: calc(var(--u) * .15); }
+.landing-sub { font-size: calc(var(--u) * 1.15); letter-spacing: calc(var(--u) * .1); text-transform: uppercase; }
+.landing-pitch { width: 100%; aspect-ratio: 0.93; }
+.landing-chips { display: flex; gap: calc(var(--u) * .8); justify-content: center; margin-top: calc(var(--u) * 1.6); flex-wrap: wrap; }
+.landing-go { width: 100%; height: calc(var(--u) * 8); font-size: calc(var(--u) * 2.2); margin-top: calc(var(--u) * 2); }
+
+@media (min-width: 768px) {
+  .landing { display: block; padding: 0; }
+  .landing-head { position: absolute; left: 3%; top: 5%; }
+  .landing-fams { position: absolute; left: 3%; top: 22.5%; width: 22%; }
+  .landing-fam-list { grid-template-columns: 1fr; }
+  .landing-pitch-wrap { position: absolute; left: 28%; top: 5%; width: 44%; height: 80%; }
+  .landing-pitch { height: 100%; aspect-ratio: auto; }
+  .landing-chips { position: absolute; left: 0; right: 0; top: 104.5%; margin: 0; }
+  .landing-right { position: absolute; right: 3%; top: 22.5%; width: 22%; height: 64.5%; display: flex; flex-direction: column; }
+  .landing-go { margin-top: auto; height: calc(var(--u) * 5.3); font-size: calc(var(--u) * 2); }
+}

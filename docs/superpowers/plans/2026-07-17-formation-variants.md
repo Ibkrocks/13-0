@@ -409,6 +409,8 @@ git commit -m "feat: 12 formations with family/variant metadata"
 
 ### Task 2: Picker rework — family cards with variant toggles
 
+> **Superseded** by `2026-11-17-fut-ui-redesign.md` Task 10 (squad-preview landing page).
+
 **Files:**
 - Modify: `src/components/formation/FormationPicker.tsx` (full rewrite)
 
