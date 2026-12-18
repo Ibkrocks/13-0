@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Hide the Next.js dev-tools badge (it only ever shows in `npm run dev`)
+  devIndicators: false,
 };
 
 export default nextConfig;
