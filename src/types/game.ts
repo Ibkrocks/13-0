@@ -17,6 +17,10 @@ export type Player = {
   rating: number
   cl_appearances: number
   rating_source: RatingSource
+  // Season facts from Transfermarkt (group stage onward). Absent = unknown.
+  squad_number?: number
+  cl_goals?: number
+  cl_assists?: number
 }
 
 export type ClubSeason = {

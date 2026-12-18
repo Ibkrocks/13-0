@@ -33,6 +33,10 @@ export const PlayerSchema = z.object({
   rating: z.number().int().min(1).max(99),
   cl_appearances: z.number().int().min(1),
   rating_source: RatingSourceEnum,
+  // Season facts from Transfermarkt (group stage onward). Absent = unknown.
+  squad_number: z.number().int().min(1).max(99).optional(),
+  cl_goals: z.number().int().min(0).optional(),
+  cl_assists: z.number().int().min(0).optional(),
 });
 
 // ── Club-season schema ─────────────────────────────────────────
