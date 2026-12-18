@@ -16,53 +16,47 @@ export default function SlotMachine({ onLanded, disabled }: Props) {
   const [displayLabel, setDisplayLabel] = useState<string>('')
   const [result, setResult] = useState<ClubSeason | null>(null)
   const allLabels = useRef(getAllClubSeasonLabels())
-  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null)
+  // One spin at a time. A ref (not state) so a second click in the same
+  // frame, e.g. on the Spin button while it fades out, can't start another.
+  const spinningRef = useRef(false)
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
-  useEffect(() => () => { if (intervalRef.current) clearInterval(intervalRef.current) }, [])
+  useEffect(() => () => {
+    if (timerRef.current) clearTimeout(timerRef.current)
+    timerRef.current = null
+  }, [])
 
   const spin = () => {
-    if (disabled || spinState !== 'idle') return
+    if (disabled || spinningRef.current) return
+    spinningRef.current = true
 
     const target = getRandomClubSeason()
-    const targetLabel = `${target.club} · ${target.season}`
-
     setSpinState('spinning')
     setResult(null)
 
-    // Acceleration schedule: [intervalMs, count] pairs. Fast → medium → slow → stop
-    const schedule: [number, number][] = [
-      [50, 12],
-      [100, 6],
-      [180, 4],
-      [300, 3],
+    // Delay before each label flip: fast → medium → slow → stop
+    const delays = [
+      ...Array<number>(12).fill(50),
+      ...Array<number>(6).fill(100),
+      ...Array<number>(4).fill(180),
+      ...Array<number>(3).fill(300),
     ]
-
-    let scheduleIndex = 0
-    let iterationsLeft = schedule[0][1]
+    let step = 0
 
     const tick = () => {
-      const labels = allLabels.current
-      setDisplayLabel(labels[Math.floor(Math.random() * labels.length)])
-      iterationsLeft--
-
-      if (iterationsLeft <= 0) {
-        scheduleIndex++
-        if (scheduleIndex >= schedule.length) {
-          if (intervalRef.current) clearInterval(intervalRef.current)
-          setDisplayLabel(targetLabel)
-          setResult(target)
-          setSpinState('landed')
-          onLanded(target)
-          return
-        }
-        if (intervalRef.current) clearInterval(intervalRef.current)
-        const [nextMs, nextCount] = schedule[scheduleIndex]
-        iterationsLeft = nextCount
-        intervalRef.current = setInterval(tick, nextMs)
+      if (step < delays.length) {
+        const labels = allLabels.current
+        setDisplayLabel(labels[Math.floor(Math.random() * labels.length)])
+        timerRef.current = setTimeout(tick, delays[step++])
+        return
       }
+      timerRef.current = null
+      setDisplayLabel(`${target.club} · ${target.season}`)
+      setResult(target)
+      setSpinState('landed')
+      onLanded(target)
     }
-
-    intervalRef.current = setInterval(tick, schedule[0][0])
+    tick()
   }
 
   return (

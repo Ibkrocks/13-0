@@ -22,9 +22,10 @@ type Props = {
   state?: 'normal' | 'selected' | 'disabled'
   onClick?: () => void
   label?: string
+  glow?: boolean // lit up as a place to move a player to
 }
 
-export default function FutCard({ face, size, state = 'normal', onClick, label }: Props) {
+export default function FutCard({ face, size, state = 'normal', onClick, label, glow = false }: Props) {
   const gradId = `fut-${face.tier}`
   const ink = INK[face.tier]
   const name = face.name.toUpperCase()
@@ -70,7 +71,7 @@ export default function FutCard({ face, size, state = 'normal', onClick, label }
 
   if (onClick && state !== 'disabled') {
     return (
-      <button type="button" className="fut" data-state={state} onClick={onClick}
+      <button type="button" className={glow ? 'fut fut-glow' : 'fut'} data-state={state} onClick={onClick}
         aria-label={label ?? `${face.fullName}, ${face.position}, rated ${face.rating}`} aria-pressed={state === 'selected'}>
         {svg}{flag}
       </button>

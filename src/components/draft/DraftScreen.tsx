@@ -1,7 +1,7 @@
 'use client'
 import { useState, useMemo } from 'react'
 import { useGameStore } from '@/store/gameStore'
-import { pickState, eligibleOpenSlotIds } from '@/lib/draftUi'
+import { pickState, eligibleOpenSlotIds, moveTargetIds } from '@/lib/draftUi'
 import { cardFace } from '@/lib/cardFace'
 import type { ClubSeason, Position } from '@/types/game'
 import GameFrame from '@/components/ui/GameFrame'
@@ -22,11 +22,14 @@ export default function DraftScreen() {
     respinsLeft,
     spendRespin,
     clearSpin,
+    swapPositions,
   } = useGameStore()
 
   const [landedCS, setLandedCS] = useState<ClubSeason | null>(null)
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [machineKey, setMachineKey] = useState(0)
+  // A placed player picked up to move to another slot
+  const [movingSlotId, setMovingSlotId] = useState<string | null>(null)
 
   const filledCount = draftSlots.filter((s) => s.player !== null).length
   const respinLabel = Number.isFinite(respinsLeft) ? String(respinsLeft) : '∞'
@@ -38,14 +41,18 @@ export default function DraftScreen() {
   )
 
   const selected = landedCS?.players.find((p) => p.id === selectedId) ?? null
-  const glowingSlotIds = selected ? eligibleOpenSlotIds(selected, draftSlots) : []
-  const canFill: Position[] = glowingSlotIds
+  const placeSlotIds = selected ? eligibleOpenSlotIds(selected, draftSlots) : []
+  const moveSlotIds = movingSlotId ? moveTargetIds(movingSlotId, draftSlots) : []
+  const glowingSlotIds = movingSlotId ? moveSlotIds : placeSlotIds
+  const moving = draftSlots.find((s) => s.slotId === movingSlotId)?.player ?? null
+  const canFill: Position[] = placeSlotIds
     .map((id) => draftSlots.find((s) => s.slotId === id)!.position)
     .filter((p, i, all) => all.indexOf(p) === i)
 
   const resetMachine = () => {
     setLandedCS(null)
     setSelectedId(null)
+    setMovingSlotId(null)
     setMachineKey((k) => k + 1)
   }
 
@@ -54,10 +61,31 @@ export default function DraftScreen() {
     setCurrentSpin(cs)
   }
 
-  const handlePlace = (slotId: string) => {
-    if (!selected || !glowingSlotIds.includes(slotId)) return
-    draftPlayerToSlot(selected.id, slotId)
-    resetMachine()
+  const handleSelectSquadPlayer = (playerId: string) => {
+    setMovingSlotId(null)
+    setSelectedId(playerId)
+  }
+
+  const handleSlotTap = (slotId: string) => {
+    // Moving a placed player: tap him again to cancel, a lit slot to move/swap
+    if (movingSlotId) {
+      if (slotId === movingSlotId) return setMovingSlotId(null)
+      if (moveSlotIds.includes(slotId)) {
+        swapPositions(movingSlotId, slotId)
+        return setMovingSlotId(null)
+      }
+    }
+    const slot = draftSlots.find((s) => s.slotId === slotId)
+    // Placing the selected squad player in a lit open slot
+    if (!slot?.player) {
+      if (!selected || !placeSlotIds.includes(slotId)) return
+      draftPlayerToSlot(selected.id, slotId)
+      resetMachine()
+      return
+    }
+    // Tapping a placed player picks him up to move
+    setSelectedId(null)
+    setMovingSlotId(slotId)
   }
 
   const handleRespin = () => {
@@ -85,7 +113,8 @@ export default function DraftScreen() {
           formation={selectedFormation}
           draftSlots={draftSlots}
           glowingSlotIds={glowingSlotIds}
-          onPlace={handlePlace}
+          movingSlotId={movingSlotId}
+          onSlotTap={handleSlotTap}
         />
       </div>
 
@@ -107,6 +136,7 @@ export default function DraftScreen() {
         {landedCS && isDeadSpin && (
           <div className="dead">
             <p>No one at <b>{landedCS.club}</b> can fill your open slots.</p>
+            <p className="gf-dim" style={{ fontSize: 'calc(var(--u) * 1.3)' }}>Move a player on the pitch to make room, or take a free re-spin.</p>
             <button type="button" className="gf-go dead-go" onClick={handleDeadSpin}>Free re-spin</button>
           </div>
         )}
@@ -117,14 +147,19 @@ export default function DraftScreen() {
               clubSeason={landedCS}
               draftSlots={draftSlots}
               selectedId={selectedId}
-              onSelect={setSelectedId}
+              onSelect={handleSelectSquadPlayer}
             />
-            {selected ? (
-              <DetailStrip face={cardFace(selected, landedCS)} canFill={canFill} />
-            ) : (
-              <div className="hint">Tap a player to see where he fits</div>
-            )}
+            {selected && <DetailStrip face={cardFace(selected, landedCS)} canFill={canFill} />}
+            {!selected && !moving && <div className="hint">Tap a player to see where he fits · tap your XI to move them</div>}
           </>
+        )}
+
+        {moving && (
+          <div className="hint" aria-live="polite">
+            {moveSlotIds.length > 0
+              ? `Moving ${moving.name} — tap a glowing slot, or tap him again to cancel`
+              : `${moving.name} has nowhere else to go — tap him again to cancel`}
+          </div>
         )}
       </section>
     </GameFrame>

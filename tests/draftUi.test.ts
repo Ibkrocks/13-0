@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import type { DraftSlot, Player, Position } from '@/types/game'
-import { pickState, eligibleOpenSlotIds } from '@/lib/draftUi'
+import { pickState, eligibleOpenSlotIds, moveTargetIds } from '@/lib/draftUi'
 
 const player = (id: string, name: string, position: Position): Player => ({
   id, name, nationality: 'X', position, rating: 85, cl_appearances: 5, rating_source: 'fifaindex',
@@ -39,5 +39,33 @@ describe('eligibleOpenSlotIds', () => {
   it('never returns a filled slot', () => {
     const slots = [slot('lw', 'LW', player('o', 'Other', 'LW')), slot('rw', 'RW')]
     expect(eligibleOpenSlotIds(ronaldo, slots)).toEqual(['rw'])
+  })
+})
+
+describe('moveTargetIds', () => {
+  // Messi 2010-11: RW, alternates CAM and ST
+  const messi = player('barcelona-2010-11-messi', 'Lionel Messi', 'RW')
+
+  it('lets a placed player move to an empty slot he can play', () => {
+    const slots = [slot('rw', 'RW', messi), slot('cam', 'CAM'), slot('cb1', 'CB')]
+    expect(moveTargetIds('rw', slots)).toEqual(['cam'])
+  })
+
+  it('offers a swap only when both players can play the other slot', () => {
+    const st = player('st-guy', 'Some Striker', 'ST')
+    const cb = player('cb-guy', 'Some Centreback', 'CB')
+    const slots = [slot('rw', 'RW', messi), slot('st', 'ST', st), slot('cb1', 'CB', cb)]
+    // Messi can play ST, but the striker can't play RW, so no swap
+    expect(moveTargetIds('rw', slots)).toEqual([])
+  })
+
+  it('swaps when each can play the other position', () => {
+    const muller = player('bayern-2010-11-mueller', 'Thomas Muller', 'RW') // RW, alts CAM/ST/RM
+    const slots = [slot('rw', 'RW', messi), slot('cam', 'CAM', muller)]
+    expect(moveTargetIds('rw', slots)).toEqual(['cam'])
+  })
+
+  it('returns nothing for an empty slot', () => {
+    expect(moveTargetIds('cam', [slot('cam', 'CAM')])).toEqual([])
   })
 })
