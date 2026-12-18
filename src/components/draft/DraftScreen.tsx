@@ -5,6 +5,8 @@ import { pickState, eligibleOpenSlotIds, moveTargetIds } from '@/lib/draftUi'
 import { cardFace } from '@/lib/cardFace'
 import type { ClubSeason, Position } from '@/types/game'
 import GameFrame from '@/components/ui/GameFrame'
+import HomeButton from '@/components/ui/HomeButton'
+import HowToPlay from '@/components/ui/HowToPlay'
 import SlotMachine from './SlotMachine'
 import DraftPitch from './DraftPitch'
 import SquadPanel from './SquadPanel'
@@ -103,9 +105,12 @@ export default function DraftScreen() {
   return (
     <GameFrame className="gf-split">
       <header className="gf-bar">
-        <span className="gf-logo gf-bar-logo">13–0</span>
+        <HomeButton confirm={filledCount > 0} />
         <span>Pick <b>{Math.min(filledCount + 1, 11)}</b> of 11</span>
-        <span className="gf-dim">{DIFFICULTY_NAME[difficulty]} · <b>{respinLabel}</b> re-spins left</span>
+        <span className="gf-bar-right">
+          <span className="gf-dim">{DIFFICULTY_NAME[difficulty]} · <b>{respinLabel}</b> re-spins left</span>
+          <HowToPlay compact />
+        </span>
       </header>
 
       <div className="gf-left">
@@ -131,7 +136,13 @@ export default function DraftScreen() {
           )}
         </div>
 
-        {!landedCS && <SlotMachine key={machineKey} onLanded={handleLanded} />}
+        {!landedCS && (
+          <SlotMachine
+            key={machineKey}
+            onLanded={handleLanded}
+            tip={filledCount > 0 && !moving ? <><b>Tip</b>Tap a player on your pitch to move him to another position.</> : undefined}
+          />
+        )}
 
         {landedCS && isDeadSpin && (
           <div className="dead">

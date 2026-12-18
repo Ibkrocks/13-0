@@ -11,6 +11,7 @@ import GoldenBoot from './GoldenBoot'
 import XIRecap from './XIRecap'
 import MatchList, { resultClass } from './MatchList'
 import GameFrame from '@/components/ui/GameFrame'
+import HomeButton from '@/components/ui/HomeButton'
 
 type RevealStep =
   | { kind: 'group'; index: number }
@@ -133,7 +134,7 @@ export default function ResultsScreen() {
   return (
     <GameFrame className="gf-split">
       <header className="gf-bar">
-        <span className="gf-logo gf-bar-logo">13–0</span>
+        <HomeButton confirm={false} />
         <span><b>{finalRecord.wins}</b>W · <b>{finalRecord.draws}</b>D · <b>{finalRecord.losses}</b>L</span>
         <span className="gf-dim">GF {finalRecord.goalsFor} · GA {finalRecord.goalsAgainst} · OVR {simulationResult.teamStrength.overall}</span>
       </header>

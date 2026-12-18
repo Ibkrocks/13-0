@@ -1,5 +1,5 @@
 'use client'
-import { useState, useRef, useEffect } from 'react'
+import { useState, useRef, useEffect, type ReactNode } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { getRandomClubSeason, getAllClubSeasonLabels } from '@/lib/spinLogic'
 import type { ClubSeason } from '@/types/game'
@@ -7,11 +7,12 @@ import type { ClubSeason } from '@/types/game'
 type Props = {
   onLanded: (cs: ClubSeason) => void
   disabled?: boolean
+  tip?: ReactNode // shown under the machine
 }
 
 type SpinState = 'idle' | 'spinning' | 'landed'
 
-export default function SlotMachine({ onLanded, disabled }: Props) {
+export default function SlotMachine({ onLanded, disabled, tip }: Props) {
   const [spinState, setSpinState] = useState<SpinState>('idle')
   const [displayLabel, setDisplayLabel] = useState<string>('')
   const [result, setResult] = useState<ClubSeason | null>(null)
@@ -100,6 +101,7 @@ export default function SlotMachine({ onLanded, disabled }: Props) {
         </AnimatePresence>
       </div>
       <p className="gf-dim sm-hint">Spin for a random Champions League squad</p>
+      {tip && <p className="gf-tip">{tip}</p>}
     </div>
   )
 }

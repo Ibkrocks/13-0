@@ -7,6 +7,7 @@ import type { Difficulty } from '@/types/game'
 import GameFrame from '@/components/ui/GameFrame'
 import Pitch, { PitchSlot } from '@/components/pitch/Pitch'
 import EmptySlot from '@/components/card/EmptySlot'
+import HowToPlay from '@/components/ui/HowToPlay'
 
 const DIFFICULTIES: { id: Difficulty; name: string; sub: string }[] = [
   { id: 'easy', name: 'Easy', sub: 'Unlimited re-spins' },
@@ -38,6 +39,7 @@ export default function FormationPicker() {
         <div className="gf-logo landing-logo">13–0</div>
         <div className="landing-tag gf-dim">Build your dream XI. Go unbeaten.</div>
       </header>
+      <div className="landing-help"><HowToPlay /></div>
 
       <section className="landing-fams" aria-labelledby="fam-label">
         <div id="fam-label" className="gf-label">Formation</div>

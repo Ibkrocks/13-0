@@ -4,6 +4,7 @@ import { useGameStore } from '@/store/gameStore'
 import { isEligibleForSlot } from '@/lib/eligibility'
 import { cardFace } from '@/lib/cardFace'
 import GameFrame from '@/components/ui/GameFrame'
+import HomeButton from '@/components/ui/HomeButton'
 import Pitch, { PitchSlot } from '@/components/pitch/Pitch'
 import FutCard from '@/components/card/FutCard'
 import SquadSummary from './SquadSummary'
@@ -36,7 +37,7 @@ export default function ReorderScreen() {
   return (
     <GameFrame className="gf-split">
       <header className="gf-bar">
-        <span className="gf-logo gf-bar-logo">13–0</span>
+        <HomeButton />
         <span>Squad review</span>
         <span className="gf-dim">{selectedFormation.name}</span>
       </header>
