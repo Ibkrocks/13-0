@@ -1,17 +1,22 @@
 'use client'
 import { useState, useMemo } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
 import { useGameStore } from '@/store/gameStore'
-import { isEligibleForSlot } from '@/lib/eligibility'
-import type { ClubSeason, Player } from '@/types/game'
+import { pickState, eligibleOpenSlotIds } from '@/lib/draftUi'
+import { cardFace } from '@/lib/cardFace'
+import type { ClubSeason, Position } from '@/types/game'
+import GameFrame from '@/components/ui/GameFrame'
 import SlotMachine from './SlotMachine'
-import PlayerList from './PlayerList'
-import SlotChooser from './SlotChooser'
-import DraftProgress from './DraftProgress'
+import DraftPitch from './DraftPitch'
+import SquadPanel from './SquadPanel'
+import DetailStrip from './DetailStrip'
+
+const DIFFICULTY_NAME = { easy: 'Easy', normal: 'Normal', hard: 'Hard' } as const
 
 export default function DraftScreen() {
   const {
     draftSlots,
+    selectedFormation,
+    difficulty,
     setCurrentSpin,
     draftPlayerToSlot,
     respinsLeft,
@@ -20,35 +25,27 @@ export default function DraftScreen() {
   } = useGameStore()
 
   const [landedCS, setLandedCS] = useState<ClubSeason | null>(null)
-  const [chosenPlayer, setChosenPlayer] = useState<Player | null>(null)
+  const [selectedId, setSelectedId] = useState<string | null>(null)
   const [machineKey, setMachineKey] = useState(0)
 
   const filledCount = draftSlots.filter((s) => s.player !== null).length
+  const respinLabel = Number.isFinite(respinsLeft) ? String(respinsLeft) : '∞'
 
-  // Dedupe by name, not id — the same person has a different id per club-season
-  const draftedPlayerNames = useMemo(
-    () => new Set(draftSlots.filter((s) => s.player !== null).map((s) => s.player!.name)),
-    [draftSlots]
+  // Dead spin: nobody in the landed squad can fill an open slot (drafted names excluded)
+  const isDeadSpin = useMemo(
+    () => !!landedCS && !landedCS.players.some((p) => pickState(p, draftSlots) === 'pickable'),
+    [landedCS, draftSlots]
   )
 
-  const emptyPositions = useMemo(
-    () => draftSlots.filter((s) => s.player === null).map((s) => s.position),
-    [draftSlots]
-  )
-
-  // Dead spin: nobody in the landed squad can fill any open slot
-  const isDeadSpin = useMemo(() => {
-    if (!landedCS) return false
-    return !landedCS.players.some(
-      (p) =>
-        !draftedPlayerNames.has(p.name) &&
-        emptyPositions.some((slotPos) => isEligibleForSlot(p, slotPos))
-    )
-  }, [landedCS, emptyPositions, draftedPlayerNames])
+  const selected = landedCS?.players.find((p) => p.id === selectedId) ?? null
+  const glowingSlotIds = selected ? eligibleOpenSlotIds(selected, draftSlots) : []
+  const canFill: Position[] = glowingSlotIds
+    .map((id) => draftSlots.find((s) => s.slotId === id)!.position)
+    .filter((p, i, all) => all.indexOf(p) === i)
 
   const resetMachine = () => {
     setLandedCS(null)
-    setChosenPlayer(null)
+    setSelectedId(null)
     setMachineKey((k) => k + 1)
   }
 
@@ -57,14 +54,9 @@ export default function DraftScreen() {
     setCurrentSpin(cs)
   }
 
-  const handlePickPlayer = (playerId: string) => {
-    const player = landedCS?.players.find((p) => p.id === playerId)
-    if (player) setChosenPlayer(player)
-  }
-
-  const handleChooseSlot = (slotId: string) => {
-    if (!chosenPlayer) return
-    draftPlayerToSlot(chosenPlayer.id, slotId)
+  const handlePlace = (slotId: string) => {
+    if (!selected || !glowingSlotIds.includes(slotId)) return
+    draftPlayerToSlot(selected.id, slotId)
     resetMachine()
   }
 
@@ -78,103 +70,63 @@ export default function DraftScreen() {
     resetMachine()
   }
 
+  if (!selectedFormation) return null
+
   return (
-    <div className="min-h-screen bg-zinc-950 flex flex-col items-center px-4 py-8 gap-6">
+    <GameFrame className="draft">
+      <header className="draft-bar">
+        <span className="gf-logo draft-logo">13–0</span>
+        <span>Pick <b>{Math.min(filledCount + 1, 11)}</b> of 11</span>
+        <span className="gf-dim">{DIFFICULTY_NAME[difficulty]} · <b>{respinLabel}</b> re-spins left</span>
+      </header>
 
-      {/* Header */}
-      <div className="flex items-center justify-between w-full max-w-md">
-        <h1 className="text-white font-bold text-2xl tracking-tight">13–0</h1>
-        <p className="text-zinc-500 text-sm font-mono">
-          {filledCount} / {draftSlots.length} drafted
-        </p>
+      <div className="draft-pitch-wrap">
+        <DraftPitch
+          formation={selectedFormation}
+          draftSlots={draftSlots}
+          glowingSlotIds={glowingSlotIds}
+          onPlace={handlePlace}
+        />
       </div>
 
-      {/* Prompt */}
-      <div className="text-center">
-        <p className="text-zinc-400 text-xs uppercase tracking-widest mb-1">Drafting</p>
-        <p className="text-white font-bold text-3xl">
-          {landedCS ? landedCS.club : 'Spin for a club'}
-        </p>
-        <p className="text-zinc-600 text-xs font-mono mt-1">
-          {landedCS ? `${landedCS.season} · ${landedCS.country}` : `${draftSlots.length - filledCount} slots to fill`}
-        </p>
-      </div>
+      <section className="draft-panel" aria-label="Squad">
+        <div className="phead">
+          <div className="phead-grow">
+            <div className="phead-club">{landedCS ? landedCS.club : 'Spin for a club'}</div>
+            <div className="phead-sub">
+              {landedCS ? `${landedCS.season} · ${landedCS.country}` : `${draftSlots.length - filledCount} slots to fill`}
+            </div>
+          </div>
+          {landedCS && !isDeadSpin && respinsLeft > 0 && (
+            <button type="button" className="gf-btn" onClick={handleRespin}>Re-spin ({respinLabel})</button>
+          )}
+        </div>
 
-      {/* Slot machine — hidden once we're placing a player */}
-      {!chosenPlayer && (
-        <SlotMachine key={machineKey} onLanded={handleLanded} disabled={!!landedCS} />
-      )}
+        {!landedCS && <SlotMachine key={machineKey} onLanded={handleLanded} />}
 
-      {/* After landing: dead spin notice OR squad list OR slot chooser */}
-      <AnimatePresence mode="wait">
         {landedCS && isDeadSpin && (
-          <motion.div
-            key="dead-spin"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 8 }}
-            className="flex flex-col items-center gap-3"
-          >
-            <p className="text-zinc-400 text-sm text-center">
-              No one at <span className="text-white font-semibold">{landedCS.club}</span> can
-              fill your open slots — free re-spin.
-            </p>
-            <button
-              onClick={handleDeadSpin}
-              className="px-8 py-3 rounded-xl bg-white text-zinc-950 font-bold tracking-wide cursor-pointer hover:bg-zinc-100 active:scale-95 transition-all"
-            >
-              Spin again (free)
-            </button>
-          </motion.div>
+          <div className="dead">
+            <p>No one at <b>{landedCS.club}</b> can fill your open slots.</p>
+            <button type="button" className="gf-go dead-go" onClick={handleDeadSpin}>Free re-spin</button>
+          </div>
         )}
 
-        {landedCS && !isDeadSpin && !chosenPlayer && (
-          <motion.div
-            key="squad"
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: 8 }}
-            className="w-full flex flex-col items-center gap-3"
-          >
-            <p className="text-zinc-400 text-sm">
-              Pick a player for one of your open slots
-            </p>
-
-            <PlayerList
+        {landedCS && !isDeadSpin && (
+          <>
+            <SquadPanel
               clubSeason={landedCS}
-              emptyPositions={emptyPositions}
-              draftedPlayerNames={draftedPlayerNames}
-              onPick={handlePickPlayer}
+              draftSlots={draftSlots}
+              selectedId={selectedId}
+              onSelect={setSelectedId}
             />
-
-            {/* Optional re-spin */}
-            {respinsLeft > 0 && (
-              <button
-                onClick={handleRespin}
-                className="text-zinc-400 text-xs underline underline-offset-4 hover:text-white cursor-pointer"
-              >
-                Re-spin ({Number.isFinite(respinsLeft) ? `${respinsLeft} left` : '∞'})
-              </button>
+            {selected ? (
+              <DetailStrip face={cardFace(selected, landedCS)} canFill={canFill} />
+            ) : (
+              <div className="hint">Tap a player to see where he fits</div>
             )}
-          </motion.div>
+          </>
         )}
-
-        {chosenPlayer && (
-          <SlotChooser
-            key="slot-chooser"
-            player={chosenPlayer}
-            draftSlots={draftSlots}
-            onChoose={handleChooseSlot}
-            onCancel={() => setChosenPlayer(null)}
-          />
-        )}
-      </AnimatePresence>
-
-      {/* Draft progress tracker */}
-      <div className="mt-auto pt-4 w-full flex flex-col items-center gap-2">
-        <p className="text-zinc-600 text-xs uppercase tracking-widest">Your XI</p>
-        <DraftProgress slots={draftSlots} />
-      </div>
-    </div>
+      </section>
+    </GameFrame>
   )
 }
